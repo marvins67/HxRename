@@ -132,8 +132,12 @@ class Firmware:
             elif m==0x28267e5e:
                 require(4*le(b,20)==len(b), f'Taille graphes {e.index}')
 
-    def unchanged_digest(self):
-        return hashlib.sha256(memoryview(self.data)[self.entries[1].off:]).digest()
+    def unchanged_digest(self, exclude=()):
+        h=hashlib.sha256()
+        for e in self.entries[1:]:
+            if e.index not in exclude:
+                h.update(memoryview(self.data)[e.off:e.p+e.n])
+        return h.digest()
 
     def update_app(self, b):
         e=self.entries[0]
@@ -144,6 +148,30 @@ class Firmware:
         a,c=self.sums(e)
         putbe(self.data,e.off+20,a)
         putbe(self.data,e.off+24,c)
+
+    def update_modern_mic(self):
+        e=self.entries[4]
+        b=bytearray(self.decoded(e))
+        original=bytes(b)
+        p=0x1201c
+        old,new=b'57 Dynamic',b'Shure SM57'
+        require(e.n==0xcc3bc and le(b,0)==0x4023245e and le(b,8)==e.n,
+                'Base des descripteurs inattendue')
+        start,n=le(b,12),le(b,20)
+        require((start,n)==(0x200,0x19a77) and start<=p<p+len(old)<start+n,
+                'Zone texte des descripteurs inattendue')
+        require(b[p-4:p+len(old)+13]==b'Mic\0' + old + b'\0' + b'421 Dynamic\0'
+                and b.count(old+b'\0')==1 and len(old)==len(new), 'Libelle micro moderne inattendu')
+        b[p:p+len(old)]=new
+        putle(b,16,crc(b,start,n))
+        require(b[:16]==original[:16] and b[20:p]==original[20:p]
+                and b[p+len(old):]==original[p+len(old):], 'Modification hors champ Entry 4')
+        putbe(self.data,e.off+44,crc(b))
+        self.data[e.p:e.p+e.n]=swap4(b)
+        a,c=self.sums(e)
+        putbe(self.data,e.off+20,a)
+        putbe(self.data,e.off+24,c)
+        return bytes(b)
 
     def pack(self, level):
         c=zlib.compress(self.data,level)
@@ -400,7 +428,7 @@ def parser():
     p=argparse.ArgumentParser(description='HxRenameLT — renommage expérimental du Helix LT 3.80.0 uniquement.')
     p.add_argument('--version',action='version',version=VERSION)
     sub=p.add_subparsers(dest='cmd',required=True)
-    for cmd,help in [('verify','Vérifier le firmware'),('roundtrip','Vérifier la reconstruction bit à bit de l’original'),('locate','Rechercher un libellé dans les 16 entrées'),('extract','Extraire les 16 entrées'),('analyze','Simuler les renommages'),('patch','Générer le firmware renommé'),('canary','Générer un firmware de test (un seul libellé)'),('canary2','Générer le deuxième firmware de test (cinq modèles)')]:
+    for cmd,help in [('verify','Vérifier le firmware'),('roundtrip','Vérifier la reconstruction bit à bit de l’original'),('locate','Rechercher un libellé dans les 16 entrées'),('extract','Extraire les 16 entrées'),('analyze','Simuler les renommages'),('patch','Générer le firmware renommé'),('canary','Générer un firmware de test (un seul libellé)'),('canary2','Générer le deuxième firmware de test (cinq modèles)'),('canary3','Canary2 + micro des cabs modernes')]:
         s=sub.add_parser(cmd,help=help)
         s.add_argument('source',type=pathlib.Path,help='Firmware HXF')
         if cmd=='locate': s.add_argument('name',help='Libellé ASCII exact à rechercher')
@@ -453,8 +481,11 @@ def run(a):
         return
     if a.cmd=='canary':
         p=canary_plan(im,t)
-    elif a.cmd=='canary2':
+    elif a.cmd in ('canary2','canary3'):
         p=canary2_plan(im,t)
+        if a.cmd=='canary3':
+            p.report.append(('entry4-micro-moderne','',addr(0x1201c),'57 Dynamic','Shure SM57','Shure SM57','renomme'))
+            print('Entry 4 : un champ de 10 octets, longueur inchangée')
     else:
         cat,mic=read_csv(a.catalog),read_csv(a.controls)
         p=make_plan(im,t,cat,mic,a.only,a.menus_only)
@@ -473,8 +504,10 @@ def run(a):
     require(any(p.allowed),'Aucune modification ; aucun firmware généré')
     rp=pathlib.Path(str(a.dest)+'.csv')
     require(not rp.exists(),f'Rapport existe déjà : {rp}')
-    unchanged=fw.unchanged_digest()
+    exclude=(4,) if a.cmd=='canary3' else ()
+    unchanged=fw.unchanged_digest(exclude)
     fw.update_app(p.modified)
+    modern=fw.update_modern_mic() if exclude else None
     # Le CRC interne de l'application est le seul champ non textuel modifié dans celle-ci.
     require(all(x==y or allowed or 8<=i<12 for i,(x,y,allowed) in enumerate(zip(p.original,p.modified,p.allowed))), 'Modification non autorisée après CRC')
     # Les entrées stock ont déjà été vérifiées. Une seconde vérification
@@ -483,7 +516,9 @@ def run(a):
     check=Firmware(result)
     check.verify()
     require(fw.data==check.data,'Relecture HXF différente')
-    require(unchanged==check.unchanged_digest(),'Entrées 1-15 modifiées')
+    require(unchanged==check.unchanged_digest(exclude),'Entrées non ciblées modifiées')
+    if modern is not None:
+        require(modern==check.decoded(check.entries[4]),'Entry 4 relue différente')
     require(p.modified==check.decoded(check.entries[0]),'Application relue différente')
     Tables(Image(check.decoded(check.entries[0])),stock=False)
     write_pair(a.dest,result,rp,report)

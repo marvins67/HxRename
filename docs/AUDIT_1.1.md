@@ -83,4 +83,15 @@ Premier canary : MD5 fd11178b46bd615a9eb6da4f919f4614. L'utilisateur a reproduit
 ### Deuxième canary
 
 Commande : `python3 HxRenameLT.py canary2 Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST2.hxf`.
-Généré à partir du firmware officiel, jamais du premier canary. Xenomorph Fuzz Mono conserve son renommage de menu uniquement ; Minotaur (mono/stéréo), Brit 2204 (ampli/préampli), 4x12 Cali V30 et 57 Dynamic testent les autres champs. 7 noms courts, 11 noms de menus, 2 champs micros ; 20 champs, 278 octets différents dans Entry 0 CRC compris ; zéro collision nouvelle. Toutes les autres entrées identiques. Génération et comparaison indépendante (CRC/Fletcher/MD5, différence binaire et valeurs des champs) réussies hors matériel. MD5 c5f275c40c5276c59f6de063e0356b97. Test matériel du canary2 à effectuer.
+Généré à partir du firmware officiel, jamais du premier canary. Xenomorph Fuzz Mono conserve son renommage de menu uniquement ; Minotaur (mono/stéréo), Brit 2204 (ampli/préampli), 4x12 Cali V30 et 57 Dynamic testent les autres champs. 7 noms courts, 11 noms de menus, 2 champs micros ; 20 champs, 278 octets différents dans Entry 0 CRC compris ; zéro collision nouvelle. Toutes les autres entrées identiques. Génération et comparaison indépendante (CRC/Fletcher/MD5, différence binaire et valeurs des champs) réussies hors matériel. MD5 c5f275c40c5276c59f6de063e0356b97. Test matériel du canary2 : installation, démarrage, effets mono/stéréo, noms courts, amplis, préamplis, enceintes, audio et redémarrage validés. Microphone renommé sur les cabs Legacy, mais le paramètre MIC des cabs modernes affiche encore 57 Dynamic.
+
+### Troisième canary — microphones modernes
+
+Dans l'Entry 4 décodée (magic 0x4023245e, taille 0xcc3bc), la zone texte commence à 0x200 et mesure 0x19a77 octets. À 0x1201c, la chaîne 57 Dynamic est précédée de Mic et suivie de 421 Dynamic, 7 Dynamic, 906 Dynamic, etc. Une liste abrégée distincte commence par 57 Dyn à 0x120cd. Elle n'est pas modifiée.
+
+Canary3 : reconstruit le canary2 à partir du stock, puis remplace uniquement 57 Dynamic par Shure SM57 (10 octets, sans déplacer de données). CRC interne DB à 0x10 recalculé sur [0x200,0x19c77), CRC d'entrée, Fletcher et MD5 de l'archive recalculés. Entry 0 strictement identique au canary2 ; 14 octets différents dans l'Entry 4 (dont 4 CRC), 14 autres entrées identiques au stock. Vérification indépendante des trois firmwares générés réussie. MD5 572b93e5af9405deb17bc87c70af8c88. Le comportement matériel reste à tester. Le vérificateur CLI requiert explicitement --canary3 pour permettre cette modification de l'Entry 4 ; le patch complet reste inchangé.
+
+```sh
+python3 HxRenameLT.py canary3 Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST3.hxf
+python3 verify_hxf.py Helix_LT_TEST3.hxf --stock Helix_LT_v3.80.0_0x7d01f5efb.hxf --canary3
+```

@@ -105,13 +105,26 @@ def permitted(image):
     return slots
 
 
-def compare(stock, modified):
+def compare(stock, modified, canary3=False):
     raw0,e0,archive0=inspect(stock)
     raw1,e1,archive1=inspect(modified)
     need(archive0==archive1,'En-tête L6IA modifié')
     need(hashlib.md5(raw0).hexdigest()==STOCK,'Référence non officielle')
     need(raw0[:4]+raw0[8:40]+raw0[56:100]==raw1[:4]+raw1[8:40]+raw1[56:100],'Métadonnées HXF modifiées')
-    need(e0[1:]==e1[1:],'Entrées 1..15 modifiées')
+    if canary3:
+        need(all(e0[i]==e1[i] for i in range(1,16) if i!=4),'Entrées non ciblées modifiées')
+        need(hashlib.sha256(e1[0][0]).hexdigest()=='56237b57038056ccea423be3bd1d2268a5c542a15ffb79cd46617dab42071da9','Entry 0 différente du canary2')
+        old,new=e0[4][1],e1[4][1]
+        h0,h1=e0[4][0][:548],e1[4][0][:548]
+        need(h0[:20]+h0[28:44]+h0[48:]==h1[:20]+h1[28:44]+h1[48:],'Métadonnées Entry 4 modifiées')
+        expected=bytearray(old)
+        need(old[0x1201c:0x12027]==b'57 Dynamic\0','Micro moderne stock inattendu')
+        expected[0x1201c:0x12026]=b'Shure SM57'
+        struct.pack_into('<I',expected,16,zlib.crc32(expected[0x200:0x19c77]))
+        need(expected==new,'Entry 4 différente du changement autorisé')
+        print('Entry 4 : un champ moderne ; 14 octets texte/CRC ; 14 autres entrées intactes.')
+    else:
+        need(e0[1:]==e1[1:],'Entrées 1..15 modifiées')
     a,b=e0[0][1],e1[0][1]
     need(len(a)==len(b)==0x178008,'Taille application')
     # L'en-tête L6IA de l'Entry 0 ne peut changer que ses deux Fletcher et son CRC.
@@ -127,16 +140,22 @@ def compare(stock, modified):
             name,_,pad=b[p:p+n].partition(b'\0')
             need(bool(name) and all(32<=c<127 for c in name) and not any(pad) and (n==16 or len(name)<n),f'Champ invalide {p:#x}')
     need(all(x==y or ok for x,y,ok in zip(a,b,allowed)),'Modification hors champs autorisés')
-    print(f'Comparaison OK : {changed} champs ; {sum(x!=y for x,y in zip(a,b))} octets Entry 0 ; entrées 1..15 identiques.')
+    if canary3:
+        need(changed==20,'Nombre de champs Entry 0 inattendu')
+        print(f'Comparaison OK : {changed} champs Entry 0 + 1 champ Entry 4 ; Entry 0 identique au canary2.')
+    else:
+        print(f'Comparaison OK : {changed} champs ; {sum(x!=y for x,y in zip(a,b))} octets Entry 0 ; entrées 1..15 identiques.')
 
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('firmware',type=pathlib.Path)
     p.add_argument('--stock',type=pathlib.Path,help='Comparer au firmware LT officiel et vérifier les champs modifiés')
+    p.add_argument('--canary3',action='store_true',help='Autoriser uniquement la modification Entry 4 du troisième test (avec --stock)')
     a=p.parse_args()
+    if a.canary3 and not a.stock: p.error('--canary3 exige --stock')
     try:
-        if a.stock: compare(a.stock,a.firmware)
+        if a.stock: compare(a.stock,a.firmware,a.canary3)
         else: inspect(a.firmware)
     except (ValueError,OSError,struct.error,zlib.error) as e:
         print('ERREUR :',e,file=sys.stderr); return 1

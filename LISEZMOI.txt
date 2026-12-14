@@ -123,3 +123,13 @@ Portage du HxRenameLT Java 1.0 réalisé précédemment à partir du firmware fo
 Format HXF/L6IA et exemple canary : https://github.com/andreidevs/helix-lt-nam
 Voir docs/AUDIT_1.1.md pour les résultats, les limites et les références locales.
 Projet non affilié à Line 6.
+
+Test matériel : canary2 validé pour les noms des effets, amplis,
+préamplis, enceintes et microphones Legacy. Microphones modernes à tester.
+
+Troisième test (canary2 + un nom de microphone moderne dans Entry 4) :
+python3 HxRenameLT.py canary3 Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST3.hxf
+python3 verify_hxf.py Helix_LT_TEST3.hxf --stock Helix_LT_v3.80.0_0x7d01f5efb.hxf --canary3
+MD5 attendu : 572b93e5af9405deb17bc87c70af8c88
+Firmware expérimental : test matériel encore nécessaire. Le patch complet
+ne modifie pas encore la base des microphones modernes.

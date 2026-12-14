@@ -5,7 +5,7 @@
 Analyse statique de l'original Helix_LT_v3.80.0_0x7d01f5efb.hxf fourni par l'utilisateur.
 MD5 officiel : 7505704bd858864e38147e776b3cb7b2.
 MD5 L6IA : f449ef308e61ee82ef48cf63d4052d7b.
-Aucun firmware, ni extrait binaire, n'est distribué. Aucun test matériel.
+Aucun firmware, ni extrait binaire, n'est distribué dans le dépôt. Les résultats matériels du canary sont consignés en fin de document.
 Les informations propres au HX Stomp ne doivent pas être transposées au LT sans vérification.
 
 ## Structure et tables
@@ -75,3 +75,12 @@ Copies non modifiées à vocation documentaire (pas de dépendances d'exécution
 - [stage_main.py](helix-floor-nam-lite/helix-floor/floor/stage_main.py), [floor_hxf.py](helix-floor-nam-lite/helix-floor/floor/floor_hxf.py) : structures communes avec le Floor. Révision 29aea8169d93151b25db61bf1140969de9d7b916 ; les adresses Floor ne doivent pas être réutilisées directement.
 
 Sources : https://github.com/andreidevs/helix-lt-nam et https://github.com/savedadodo/helix-floor-nam-lite.
+
+## Validation matérielle — 14 décembre 2026
+
+Premier canary : MD5 fd11178b46bd615a9eb6da4f919f4614. L'utilisateur a reproduit la génération et la vérification indépendante sur macOS (1 champ, 14 octets d'Entry 0, entrées 1..15 identiques). Mode de récupération 6+12 : « Entered Update Mode! ». Installation via Line 6 Updater en mode Offline ; métadonnées affichées comme indisponibles, progression normale, « Updating Helix Firmware » sur le LT. Après démarrage, Xeno LT TEST apparaît dans Distortion Mono et le son est correct selon l'utilisateur. Validation matérielle du premier canary, pas du patch intégral.
+
+### Deuxième canary
+
+Commande : `python3 HxRenameLT.py canary2 Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST2.hxf`.
+Généré à partir du firmware officiel, jamais du premier canary. Xenomorph Fuzz Mono conserve son renommage de menu uniquement ; Minotaur (mono/stéréo), Brit 2204 (ampli/préampli), 4x12 Cali V30 et 57 Dynamic testent les autres champs. 7 noms courts, 11 noms de menus, 2 champs micros ; 20 champs, 278 octets différents dans Entry 0 CRC compris ; zéro collision nouvelle. Toutes les autres entrées identiques. Génération et comparaison indépendante (CRC/Fletcher/MD5, différence binaire et valeurs des champs) réussies hors matériel. MD5 c5f275c40c5276c59f6de063e0356b97. Test matériel du canary2 à effectuer.

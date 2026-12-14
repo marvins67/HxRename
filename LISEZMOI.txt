@@ -8,7 +8,8 @@ Exclusivement Helix LT, firmware ORIGINAL 3.80.0 :
 Les autres versions et appareils sont refusés pour le patch. Le programme
 ne flashe pas le pédalier. Aucun firmware n'est fourni dans le dépôt.
 
-ATTENTION : outil expérimental, non testé sur le matériel. Un firmware
+ATTENTION : outil expérimental, premier canary validé sur le matériel,
+mais patch complet et canary2 non validés sur le pédalier. Un firmware
 modifié peut empêcher le démarrage et compromettre la garantie. Sauvegardez
 vos presets et IR et conservez le firmware officiel. Vérifiez la procédure
 de récupération auprès de Line 6 avant tout essai. Commencez par le canary,
@@ -30,6 +31,9 @@ python3 HxRenameLT.py analyze Helix_LT_v3.80.0_0x7d01f5efb.hxf rapport.csv
 
 Créer un firmware de test minimal (Xenomorph Fuzz -> Xeno LT TEST) :
 python3 HxRenameLT.py canary Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST.hxf
+
+Créer le deuxième firmware de test (cinq modèles, 20 champs) :
+python3 HxRenameLT.py canary2 Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST2.hxf
 
 Créer un firmware renommé :
 python3 HxRenameLT.py patch Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_RENAME.hxf
@@ -109,7 +113,9 @@ Les deux images passent la comparaison indépendante ; un fichier modifié
 hors champs autorisés avec des checksums valides a été rejeté.
 Canary : 14 octets d'application différents, CRC interne compris.
 Patch : 21 275 octets d'application différents, CRC interne compris.
-Tests sur Python 3.13 sous Linux ; pas de test sur macOS ni pédalier réel.
+Premier canary reproduit sur macOS et validé sur Helix LT le 14/12/2026
+(affichage et son corrects). Canary2 vérifié hors matériel ; MD5
+c5f275c40c5276c59f6de063e0356b97. Voir docs/AUDIT_1.1.md.
 
 RÉFÉRENCES
 ----------

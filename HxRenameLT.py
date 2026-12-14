@@ -349,6 +349,35 @@ def canary_plan(im,t):
     return p
 
 
+def canary2_plan(im,t):
+    """Test matériel 2 : cinq libellés, uniquement les variantes stock prévues."""
+    p=Plan(im.b)
+    models={
+        'Minotaur': ({628,2702}, Mapping('Klon Centaur','Klon Centaur')),
+        'Brit 2204': ({3476,3478}, Mapping('Marshall JCM-800','Marshall JCM-800')),
+        '4x12 Cali V30': ({2109,3209,3250}, Mapping('Mesa Boogie 4x12 V30','Mesa 4x12 V30')),
+    }
+    for name,(ids,mapping) in models.items():
+        require({i for i,n in t.browser_names.items() if n==name}==ids,
+                f'Identifiants inattendus : {name}')
+    require([s.id for s in t.browser if s.id==1515 and s.old=='Xenomorph Fuzz']==[1515],
+            'Canary Xenomorph inattendu')
+    require(len([s for s in t.mics if s.old=='57 Dynamic' and s.id==3164])==2,
+            'Canary micro inattendu')
+    for s in t.short_names+t.browser:
+        name=t.browser_names.get(s.id,s.old)
+        mapping=models[name][1] if name in models and s.id in models[name][0] else None
+        if s.table.startswith('menu-') and s.id==1515:
+            mapping=Mapping('Xeno LT TEST')
+        p.row(s,mapping)
+    for s in t.mics:
+        p.row(s,Mapping('Shure SM57') if s.id==3164 and s.old=='57 Dynamic' else None)
+    require(p.counts=={'court':7,'menu':11,'micro-1':1,'micro-2':1},
+            f'Nombre de champs inattendu : {dict(p.counts)}')
+    p.assert_diff()
+    return p
+
+
 def write_new(path,b):
     with path.open('xb') as f: f.write(b)
 
@@ -371,7 +400,7 @@ def parser():
     p=argparse.ArgumentParser(description='HxRenameLT — renommage expérimental du Helix LT 3.80.0 uniquement.')
     p.add_argument('--version',action='version',version=VERSION)
     sub=p.add_subparsers(dest='cmd',required=True)
-    for cmd,help in [('verify','Vérifier le firmware'),('roundtrip','Vérifier la reconstruction bit à bit de l’original'),('locate','Rechercher un libellé dans les 16 entrées'),('extract','Extraire les 16 entrées'),('analyze','Simuler les renommages'),('patch','Générer le firmware renommé'),('canary','Générer un firmware de test (un seul libellé)')]:
+    for cmd,help in [('verify','Vérifier le firmware'),('roundtrip','Vérifier la reconstruction bit à bit de l’original'),('locate','Rechercher un libellé dans les 16 entrées'),('extract','Extraire les 16 entrées'),('analyze','Simuler les renommages'),('patch','Générer le firmware renommé'),('canary','Générer un firmware de test (un seul libellé)'),('canary2','Générer le deuxième firmware de test (cinq modèles)')]:
         s=sub.add_parser(cmd,help=help)
         s.add_argument('source',type=pathlib.Path,help='Firmware HXF')
         if cmd=='locate': s.add_argument('name',help='Libellé ASCII exact à rechercher')
@@ -424,6 +453,8 @@ def run(a):
         return
     if a.cmd=='canary':
         p=canary_plan(im,t)
+    elif a.cmd=='canary2':
+        p=canary2_plan(im,t)
     else:
         cat,mic=read_csv(a.catalog),read_csv(a.controls)
         p=make_plan(im,t,cat,mic,a.only,a.menus_only)

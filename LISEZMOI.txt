@@ -1,0 +1,92 @@
+HxRenameLT 1.0 — Python
+======================
+Outil autonome en ligne de commande, Python 3.9 ou supérieur.
+Aucun module externe, aucune connexion Internet, aucun besoin de Java.
+Exclusivement Helix LT, firmware ORIGINAL 3.80.0 :
+  Helix_LT_v3.80.0_0x7d01f5efb.hxf
+  MD5 : 7505704bd858864e38147e776b3cb7b2
+Les autres versions et appareils sont refusés pour le patch. Le programme
+ne flashe pas le pédalier. Aucun firmware n'est fourni dans le dépôt.
+
+ATTENTION : outil expérimental, non testé sur le matériel. Un firmware
+modifié peut empêcher le démarrage et compromettre la garantie. Sauvegardez
+vos presets et IR et conservez le firmware officiel. Vérifiez la procédure
+de récupération auprès de Line 6 avant tout essai. Commencez par le canary,
+qui ne modifie qu'un libellé, avant de tenter le patch complet.
+
+UTILISATION (Terminal macOS)
+---------------------------
+Clonez le dépôt et ouvrez le Terminal dans le dossier HxRename.
+Copiez le firmware original dans ce dossier ou indiquez son chemin absolu.
+
+Vérifier l'original :
+python3 HxRenameLT.py verify Helix_LT_v3.80.0_0x7d01f5efb.hxf
+
+Simuler les modifications sans créer de firmware :
+python3 HxRenameLT.py analyze Helix_LT_v3.80.0_0x7d01f5efb.hxf rapport.csv
+
+Créer un firmware de test minimal (Xenomorph Fuzz -> Xeno LT TEST) :
+python3 HxRenameLT.py canary Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST.hxf
+
+Créer un firmware renommé :
+python3 HxRenameLT.py patch Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_RENAME.hxf
+
+Vérifier le firmware généré :
+python3 HxRenameLT.py verify Helix_LT_RENAME.hxf
+
+Extraire les 16 entrées réordonnées dans un nouveau dossier :
+python3 HxRenameLT.py extract Helix_LT_v3.80.0_0x7d01f5efb.hxf extracted
+
+Ne modifier que Minotaur :
+python3 HxRenameLT.py patch Helix_LT_v3.80.0_0x7d01f5efb.hxf Minotaur.hxf --only "Minotaur"
+
+Autres options : --menus-only, --catalog chemin.csv, --controls chemin.csv.
+Les chemins CSV par défaut sont relatifs au script et non au dossier courant.
+--only accepte aussi le nom du CSV en cas d'alias reconnu.
+Les sorties existantes ne sont jamais écrasées. Un CSV accompagne chaque HXF.
+
+PERSONNALISATION
+----------------
+Les deux CSV originaux sont conservés sans changement dans txt/.
+Format UTF-8 : ancien nom;nouveau nom;nom court facultatif
+Exemple : Teemah!;Paul Cochrane Timmy;Timmy Overdrive
+Longueurs fixes : nom court 16 octets (peut occuper tout le champ), nom de
+menu 25 caractères + NUL, micro 19 caractères + NUL. Conversion ASCII
+et troncature automatique si nécessaire, signalée dans le rapport. Le
+nom du menu est relié au nom court par identifiant du modèle. 7 alias
+LT/Native gérés ; correspondance exacte prioritaire. Un CSV en doublon
+conserve la première valeur. Les micros non reconnus restent intacts.
+
+STRUCTURE ET CONTRÔLES
+----------------------
+FORM/L6FF -> zlib -> L6IA (16 entrées, 90 276 584 octets).
+Seule l'Entry 0 est modifiée (application principale). Les entrées 1 à 15,
+y compris copie de secours, DSP, base de données et presets, sont conservées.
+Il est donc possible que certains libellés originaux subsistent, y compris
+sur HX Edit. Les offsets sont spécifiques au firmware 3.80.0.
+Contrôles du MD5 original avant patch, CRC32 et sommes de type Fletcher des
+16 entrées, tailles et tables. Recalcul CRC interne, CRC entrée, Fletcher,
+MD5 de l'archive et longueurs HXF. Relecture complète avant écriture ; contrôle
+que seuls les champs de noms et les contrôles d'intégrité sont modifiés.
+Compression zlib niveau 9 (canary) ou 6 (patch), comme en Java.
+
+RÉSULTATS
+---------
+295/298 correspondances catalogue et 10/17 micros. 544 noms courts,
+775 menus, 20 champs micros, soit 1 339 champs modifiés. 419 noms courts
+et 201 menus tronqués avec le CSV original. Le rapport détaillé peut être généré avec la commande analyze ci-dessus.
+Non retrouvés : Grammatico Brt, Grammatico Jump, Grammatico Nrm.
+Micros non retrouvés : 40 Dynamic, 47 Cond FET, 52 Dynamic, 84 Ribbon,
+88 Dynamic, 906 Dynamic, D6 Dynamic. Aucun rapprochement forcé.
+Patch Python comparé à Java : HXF identique octet pour octet dans notre
+ environnement (MD5 fed9a3473b9f9c130e525d2f275ea782). Le flux zlib peut
+ varier selon sa version ; les données décompressées sont la référence.
+Canary : 14 octets d'application différents, CRC interne compris.
+Patch : 21 275 octets d'application différents, CRC interne compris.
+Tests sur Python 3.13 sous Linux ; pas de test sur macOS ni pédalier réel.
+
+RÉFÉRENCES
+----------
+Portage du HxRenameLT Java 1.0 réalisé précédemment à partir du firmware fourni.
+Format HXF/L6IA et exemple canary : https://github.com/andreidevs/helix-lt-nam
+Projet non affilié à Line 6.

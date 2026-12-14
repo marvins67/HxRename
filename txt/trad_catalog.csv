@@ -90,7 +90,7 @@ Pitch Vibrato;BOSS VB-2;BOSS VB2
 Dimension;Roland Dimension D;Roland Dimen D
 Analog Chorus;BOSS CE-1;BOSS CE1
 Tri Chorus;Dytronics Tri-Stereo;Dytron Tri Chor
-Analog Flanger;MXR Flanger;MXR Flanger
+Analog Flanger;MXR Flanger Inspired;MXR Flanger
 Jet Flanger;A/DA Flanger;A/DA Flanger
 AC Flanger;MXR Flanger;MXR Flanger
 80A Flanger;A/DA Flanger;A/DA Flanger
@@ -150,9 +150,9 @@ Tweed Blues Brt;Fender Bassman (Brt);Fnd Bassman Brt
 Fullerton Nrm;Fender Tweed Deluxe (Nrm);Fnd Tweed DX Nrm
 Fullerton Brt;Fender Tweed Deluxe (Brt);Fnd Tweed DX Brt
 Fullerton Jump;Fender Tweed Deluxe (Jmp);Fnd Tweed DX Jmp
-Grammatico Nrm;Grammatico LaGrange (Nrm);Gr LaGrange Nrm
-Grammatico Brt;Grammatico LaGrange (Brt);Gr LaGrange Brt
-Grammatico Jump;Grammatico LaGrange (Jmp);Gr LaGrange Jmp
+GrammaticoLG Nrm;Grammatico LaGrange (Nrm);Gr LaGrange Nrm
+GrammaticoLG Brt;Grammatico LaGrange (Brt);Gr LaGrange Brt
+GrammaticoLG Jump;Grammatico LaGrange (Jmp);Gr LaGrange Jmp
 US Small Tweed;Fender Champ;Fnd Champ
 US Deluxe Nrm;Fender Deluxe Rev (Nrm);Fnd DX Rev Nrm
 US Deluxe Vib;Fender Deluxe Rev (Vib);Fnd DX Rev Vib
@@ -224,9 +224,9 @@ Tweed Blues Brt;Fender Bassman (Brt);Fnd Bassman Brt
 Fullerton Nrm;Fender Tweed Deluxe (Nrm);Fnd Tweed DX Nrm
 Fullerton Brt;Fender Tweed Deluxe (Brt);Fnd Tweed DX Brt
 Fullerton Jump;Fender Tweed Deluxe (Jmp);Fnd Tweed DX Jmp
-Grammatico Nrm;Grammatico LaGrange (Nrm);G LaGrange Nrm
-Grammatico Brt;Grammatico LaGrange (Brt);G LaGrange Brt
-Grammatico Jump;Grammatico LaGrange (Jmp);G LaGrange Jmp
+GrammaticoLG Nrm;Grammatico LaGrange (Nrm);G LaGrange Nrm
+GrammaticoLG Brt;Grammatico LaGrange (Brt);G LaGrange Brt
+GrammaticoLG Jump;Grammatico LaGrange (Jmp);G LaGrange Jmp
 US Small Tweed;Fender Champ;Fnd Champ
 US Deluxe Nrm;Fender Deluxe Rev (Nrm);Fnd DX Rev Nrm
 US Deluxe Vib;Fender Deluxe Rev (Vib);Fnd DX Rev Vib
@@ -380,8 +380,8 @@ Mandarin Bass200;Orange AD200 Mk3 Bass Amp;Orange AD200
 2x15 US Dripman;2x15 Fender Bassman D130;2x15 Fnd BssD130
 US Super Nrm;Fender Super Reverb (Nrm);Fnd SuperRev Nrm
 US Super Vib;Fender Super Reverb (Vib);Fnd SuperRev Vib
-German Xtra Blue;Bogner Ecstasy 101B EL34;Bogner Ecsta Blu
-German Xtra Red;Bogner Ecstasy 101B EL34;Bogner Ecsta Red
+German Xtra Blue;Bogner Ecstasy EL34 Blue;Bogner Ecsta Blu
+German Xtra Red;Bogner Ecstasy EL34 Red;Bogner Ecsta Red
 EV Panama Blue;EVH 5150III 100 6L6 Blue;EVH 5150III Blu
 EV Panama Red;EVH 5150III 100 6L6 Red;EVH 5150III Red
 4x10 US Super;Fender Super Reverb;Fnd Super Reverb

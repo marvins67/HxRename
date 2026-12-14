@@ -107,7 +107,7 @@ def permitted(image):
     return slots
 
 
-def compare(stock, modified, canary3=False, modern_mics=False):
+def compare(stock, modified, canary3=False, modern_mics=False, short_models=False):
     raw0,e0,archive0=inspect(stock)
     raw1,e1,archive1=inspect(modified)
     need(archive0==archive1,'En-tête L6IA modifié')
@@ -143,6 +143,8 @@ def compare(stock, modified, canary3=False, modern_mics=False):
     for p,n in permitted(a):
         need(not any(allowed[p:p+n]),'Champs chevauchants')
         allowed[p:p+n]=b'\1'*n
+        if short_models and n==26:
+            need(len(b[p:p+n].split(b'\0',1)[0])<=16,f'Nom de menu trop long {p:#x}')
         if a[p:p+n]!=b[p:p+n]:
             changed+=1
             name,_,pad=b[p:p+n].partition(b'\0')
@@ -164,10 +166,11 @@ def main():
     mode=p.add_mutually_exclusive_group()
     mode.add_argument('--canary3',action='store_true',help='Autoriser uniquement la modification Entry 4 du troisième test (avec --stock)')
     mode.add_argument('--modern-mics',action='store_true',help='Autoriser les zones MIC de la version 1.2 (avec --stock)')
+    p.add_argument('--short-models',action='store_true',help='Vérifier la limite de 16 octets des noms de menus (1.2.1, avec --stock)')
     a=p.parse_args()
-    if (a.canary3 or a.modern_mics) and not a.stock: p.error('Le mode Entry 4 exige --stock')
+    if (a.canary3 or a.modern_mics or a.short_models) and not a.stock: p.error('Ce mode exige --stock')
     try:
-        if a.stock: compare(a.stock,a.firmware,a.canary3,a.modern_mics)
+        if a.stock: compare(a.stock,a.firmware,a.canary3,a.modern_mics,a.short_models)
         else: inspect(a.firmware)
     except (ValueError,OSError,struct.error,zlib.error) as e:
         print('ERREUR :',e,file=sys.stderr); return 1

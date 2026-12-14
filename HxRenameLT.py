@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HxRenameLT 1.2 — Python 3.9+, Helix LT 3.80.0 uniquement."""
+"""HxRenameLT 1.2.1 — Python 3.9+, Helix LT 3.80.0 uniquement."""
 import argparse
 import array
 import collections
@@ -16,7 +16,7 @@ from dataclasses import dataclass
 
 import modern_mics
 
-VERSION = '1.2 (Python)'
+VERSION = '1.2.1 (Python)'
 STOCK_MD5 = '7505704bd858864e38147e776b3cb7b2'
 SIZE, APP_SIZE = 0x56182e8, 0x178008
 TABLE_PTR, LIST_PTR, LIST_CNT = 0x280e0824, 0x2813abb8, 0x2813ace8
@@ -317,12 +317,12 @@ class Plan:
         self.cat_used,self.mic_used=set(),set()
         self.counts=collections.Counter()
 
-    def row(self,s,m,selected=True):
+    def row(self,s,m,selected=True,short_menu=False):
         result,status,full=s.old,'sans_correspondance',''
         if m is not None:
             full=m.full
-            want=ascii_name(m.short if s.table=='court' and m.short else m.full)
-            maximum=16 if s.table=='court' else s.n-1
+            want=ascii_name(m.short if (s.table=='court' or short_menu) and m.short else m.full)
+            maximum=16 if s.table=='court' or short_menu else s.n-1
             result=want[:maximum].rstrip()
             status='identique' if result==s.old else 'tronque' if len(want)>maximum else 'renomme'
             if not selected:
@@ -371,7 +371,7 @@ def make_plan(im,t,cat,mic,only=None,menus_only=False):
     for s in t.browser:
         k=key(cat,s.old,True)
         if k is not None: p.cat_used.add(k)
-        p.row(s,cat.get(k),only is None or only in (s.old,k))
+        p.row(s,cat.get(k),only is None or only in (s.old,k),short_menu=True)
     for s in t.mics:
         k=key(mic,s.old)
         if k is not None: p.mic_used.add(k)

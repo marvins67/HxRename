@@ -24,3 +24,9 @@ python3 verify_hxf.py Helix_LT_RENAME_1.2.hxf --stock Helix_LT_v3.80.0_0x7d01f5e
 ```
 
 **Patch complet expérimental, non validé matériellement.** Aucun HXF ni extrait binaire distribué dans le dépôt. Conserver le firmware officiel et la sauvegarde HX Edit.
+
+## Correctif 1.2.1 — noms courts dans les menus
+
+Le test matériel de la 1.2 confirme le démarrage et le renommage des effets et amplis, mais des fragments de catégories et des caractères parasites apparaissent après certains noms longs dans les listes. La cause exacte dans la routine graphique n'est pas établie. L'utilisateur choisit d'utiliser les noms courts partout pour les modèles, sans modifier les CSV. Les commandes patch/analyze utilisent donc la colonne 3 (ou colonne 2 si absente, limitée à 16) également dans les menus. Le champ menu reste de 26 octets ; les autres données ne changent pas. Les trois canaries et les microphones gardent leurs règles antérieures.
+
+Génération depuis le firmware officiel et vérification indépendante réussies : 295/295 catalogue, 17/17 micros, 543 noms courts, 771 menus, 54 champs micros, 1 368 champs modifiés. 33 alertes de collisions (28 courts, 5 menus), zéro troncature. Tous les 1 056 noms de menus ont au plus 16 octets. L'Entry 4 et les 15 entrées autres que l'Entry 0 sont identiques à celles du patch 1.2 (14 entrées identiques au stock). MD5 HXF 3dd652830edd97d2429cb1bfa193b4c9. Nouvelle option de vérification --short-models. Validation matérielle du correctif à effectuer.

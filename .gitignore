@@ -1,0 +1,9 @@
+*.hxf
+*.HXF
+*.l6ia
+*.bin
+__pycache__/
+*.py[cod]
+.DS_Store
+extracted/
+rapport_*.csv

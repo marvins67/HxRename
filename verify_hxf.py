@@ -9,6 +9,8 @@ import zlib
 from array import array
 from operator import mul
 
+from verify_modern import compare_modern
+
 STOCK = '7505704bd858864e38147e776b3cb7b2'
 
 
@@ -105,7 +107,7 @@ def permitted(image):
     return slots
 
 
-def compare(stock, modified, canary3=False):
+def compare(stock, modified, canary3=False, modern_mics=False):
     raw0,e0,archive0=inspect(stock)
     raw1,e1,archive1=inspect(modified)
     need(archive0==archive1,'En-tête L6IA modifié')
@@ -123,6 +125,12 @@ def compare(stock, modified, canary3=False):
         struct.pack_into('<I',expected,16,zlib.crc32(expected[0x200:0x19c77]))
         need(expected==new,'Entry 4 différente du changement autorisé')
         print('Entry 4 : un champ moderne ; 14 octets texte/CRC ; 14 autres entrées intactes.')
+    elif modern_mics:
+        need(all(e0[i]==e1[i] for i in range(1,16) if i!=4),'Entrées non ciblées modifiées')
+        h0,h1=e0[4][0][:548],e1[4][0][:548]
+        need(h0[:20]+h0[28:44]+h0[48:]==h1[:20]+h1[28:44]+h1[48:],'Métadonnées Entry 4 modifiées')
+        modern_count=compare_modern(e0[4][1],e1[4][1])
+        print(f'Entry 4 : {modern_count} libellés MIC modifiés ; autres chaînes et identifiants préservés.')
     else:
         need(e0[1:]==e1[1:],'Entrées 1..15 modifiées')
     a,b=e0[0][1],e1[0][1]
@@ -143,6 +151,8 @@ def compare(stock, modified, canary3=False):
     if canary3:
         need(changed==20,'Nombre de champs Entry 0 inattendu')
         print(f'Comparaison OK : {changed} champs Entry 0 + 1 champ Entry 4 ; Entry 0 identique au canary2.')
+    elif modern_mics:
+        print(f'Comparaison OK : {changed} champs Entry 0 + {modern_count} champs Entry 4 ; 14 autres entrées intactes.')
     else:
         print(f'Comparaison OK : {changed} champs ; {sum(x!=y for x,y in zip(a,b))} octets Entry 0 ; entrées 1..15 identiques.')
 
@@ -151,11 +161,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('firmware',type=pathlib.Path)
     p.add_argument('--stock',type=pathlib.Path,help='Comparer au firmware LT officiel et vérifier les champs modifiés')
-    p.add_argument('--canary3',action='store_true',help='Autoriser uniquement la modification Entry 4 du troisième test (avec --stock)')
+    mode=p.add_mutually_exclusive_group()
+    mode.add_argument('--canary3',action='store_true',help='Autoriser uniquement la modification Entry 4 du troisième test (avec --stock)')
+    mode.add_argument('--modern-mics',action='store_true',help='Autoriser les zones MIC de la version 1.2 (avec --stock)')
     a=p.parse_args()
-    if a.canary3 and not a.stock: p.error('--canary3 exige --stock')
+    if (a.canary3 or a.modern_mics) and not a.stock: p.error('Le mode Entry 4 exige --stock')
     try:
-        if a.stock: compare(a.stock,a.firmware,a.canary3)
+        if a.stock: compare(a.stock,a.firmware,a.canary3,a.modern_mics)
         else: inspect(a.firmware)
     except (ValueError,OSError,struct.error,zlib.error) as e:
         print('ERREUR :',e,file=sys.stderr); return 1

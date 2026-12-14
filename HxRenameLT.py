@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HxRenameLT 1.1 — Python 3.9+, Helix LT 3.80.0 uniquement."""
+"""HxRenameLT 1.2 — Python 3.9+, Helix LT 3.80.0 uniquement."""
 import argparse
 import array
 import collections
@@ -14,7 +14,9 @@ import unicodedata
 import zlib
 from dataclasses import dataclass
 
-VERSION = '1.1 (Python)'
+import modern_mics
+
+VERSION = '1.2 (Python)'
 STOCK_MD5 = '7505704bd858864e38147e776b3cb7b2'
 SIZE, APP_SIZE = 0x56182e8, 0x178008
 TABLE_PTR, LIST_PTR, LIST_CNT = 0x280e0824, 0x2813abb8, 0x2813ace8
@@ -172,6 +174,16 @@ class Firmware:
         putbe(self.data,e.off+20,a)
         putbe(self.data,e.off+24,c)
         return bytes(b)
+
+    def update_modern(self, b):
+        e=self.entries[4]
+        require(len(b)==e.n and le(b,8)==e.n,'Taille Entry 4 modifiée')
+        require(crc(b,le(b,12),le(b,20))==le(b,16),'CRC interne Entry 4')
+        putbe(self.data,e.off+44,crc(b))
+        self.data[e.p:e.p+e.n]=swap4(b)
+        a,c=self.sums(e)
+        putbe(self.data,e.off+20,a)
+        putbe(self.data,e.off+24,c)
 
     def pack(self, level):
         c=zlib.compress(self.data,level)
@@ -479,6 +491,7 @@ def run(a):
         for e in fw.entries: write_new(a.dest/f'entry{e.index:02d}.sw4.bin',fw.decoded(e))
         print('Extraction :',a.dest)
         return
+    modern=None
     if a.cmd=='canary':
         p=canary_plan(im,t)
     elif a.cmd in ('canary2','canary3'):
@@ -489,9 +502,19 @@ def run(a):
     else:
         cat,mic=read_csv(a.catalog),read_csv(a.controls)
         p=make_plan(im,t,cat,mic,a.only,a.menus_only)
+        stock4=fw.decoded(fw.entries[4])
+        candidate,rows,used=modern_mics.plan(stock4,mic,ascii_name,a.only,a.menus_only)
+        p.report.extend(rows)
+        p.mic_used.update(used)
+        for row in rows:
+            p.counts[row[0]]+=1
+        if rows:
+            require(candidate!=stock4,'Entry 4 sans modification')
+            modern=candidate
+        print(f'Micros modernes : {len(rows)} champs modifiés ; aucune croissance de la base')
         for title,used,m in [('catalogue',p.cat_used,cat),('micros',p.mic_used,mic)]:
             print(f'Correspondances {title} : {len(used)}/{len(m)} ; non retrouvées : {sorted(m.keys()-used)}')
-    print('Champs modifiés :',dict(p.counts),'; octets autorisés :',sum(p.allowed),flush=True)
+    print('Champs modifiés :',dict(p.counts),'; octets autorisés Entry 0 :',sum(p.allowed),flush=True)
     warnings=p.collisions()
     for table,name,old in warnings:
         print(f'ATTENTION collision {table}: {name!r} <- {old}',file=sys.stderr)
@@ -501,13 +524,16 @@ def run(a):
         write_new(a.dest,report)
         print('Rapport :',a.dest)
         return
-    require(any(p.allowed),'Aucune modification ; aucun firmware généré')
+    require(any(p.allowed) or modern is not None,'Aucune modification ; aucun firmware généré')
     rp=pathlib.Path(str(a.dest)+'.csv')
     require(not rp.exists(),f'Rapport existe déjà : {rp}')
-    exclude=(4,) if a.cmd=='canary3' else ()
+    exclude=(4,) if a.cmd=='canary3' or modern is not None else ()
     unchanged=fw.unchanged_digest(exclude)
     fw.update_app(p.modified)
-    modern=fw.update_modern_mic() if exclude else None
+    if a.cmd=='canary3':
+        modern=fw.update_modern_mic()
+    elif modern is not None:
+        fw.update_modern(modern)
     # Le CRC interne de l'application est le seul champ non textuel modifié dans celle-ci.
     require(all(x==y or allowed or 8<=i<12 for i,(x,y,allowed) in enumerate(zip(p.original,p.modified,p.allowed))), 'Modification non autorisée après CRC')
     # Les entrées stock ont déjà été vérifiées. Une seconde vérification

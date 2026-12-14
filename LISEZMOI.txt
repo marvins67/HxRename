@@ -1,4 +1,4 @@
-HxRenameLT 1.1 — Python
+HxRenameLT 1.2 — Python
 ======================
 Outil autonome en ligne de commande, Python 3.9 ou supérieur.
 Aucun module externe, aucune connexion Internet, aucun besoin de Java.
@@ -8,8 +8,8 @@ Exclusivement Helix LT, firmware ORIGINAL 3.80.0 :
 Les autres versions et appareils sont refusés pour le patch. Le programme
 ne flashe pas le pédalier. Aucun firmware n'est fourni dans le dépôt.
 
-ATTENTION : outil expérimental, premier canary validé sur le matériel,
-mais patch complet et canary2 non validés sur le pédalier. Un firmware
+ATTENTION : outil expérimental, les trois canaries sont validés sur le
+Helix LT réel. Le patch complet 1.2 reste à tester sur le pédalier. Un firmware
 modifié peut empêcher le démarrage et compromettre la garantie. Sauvegardez
 vos presets et IR et conservez le firmware officiel. Vérifiez la procédure
 de récupération auprès de Line 6 avant tout essai. Commencez par le canary,
@@ -42,7 +42,7 @@ Vérifier le firmware généré :
 python3 HxRenameLT.py verify Helix_LT_RENAME.hxf
 
 Vérification indépendante et comparaison des octets avec l'original :
-python3 verify_hxf.py Helix_LT_RENAME.hxf --stock Helix_LT_v3.80.0_0x7d01f5efb.hxf
+python3 verify_hxf.py Helix_LT_RENAME.hxf --stock Helix_LT_v3.80.0_0x7d01f5efb.hxf --modern-mics
 Sans --stock, seuls les contrôles d'intégrité et de structure sont effectués.
 
 Localiser les occurrences d'une chaîne ASCII (recherche de sous-chaîne) :
@@ -61,12 +61,19 @@ Les sorties existantes ne sont jamais écrasées. Un CSV accompagne chaque HXF.
 
 PERSONNALISATION
 ----------------
-Les deux CSV originaux sont conservés sans changement dans txt/.
+Le catalogue validé par l'utilisateur et le CSV des micros sont conservés
+sans changement dans txt/.
 Format UTF-8 : ancien nom;nouveau nom;nom court facultatif
 Exemple : Teemah!;Paul Cochrane Timmy;Timmy Overdrive
 Longueurs fixes : nom court 16 octets (peut occuper tout le champ), nom de
 menu 25 caractères + NUL, micro 19 caractères + NUL. Conversion ASCII
-et troncature automatique si nécessaire, signalée dans le rapport. Le
+et troncature automatique si nécessaire pour les champs de l'Entry 0,
+signalée dans le rapport. Pour l'Entry 4, les 17 libellés longs proviennent
+du CSV des micros (19 caractères maximum par précaution), les noms courts
+(8 maximum) sont ceux de la 3e colonne facultative ou les abréviations
+de modèle prévues dans modern_mics.py. Les deux zones restent de taille fixe.
+Si un nom personnalisé ou une sélection --only dépasse leur capacité,
+le programme refuse de générer le firmware. --menus-only exclut les micros. Le
 nom du menu est relié au nom court par identifiant du modèle. 7 alias
 LT/Native gérés ; correspondance exacte prioritaire. Un CSV en doublon
 conserve la première valeur. Les micros non reconnus restent intacts.
@@ -78,8 +85,11 @@ d'origine. Examiner ces avertissements avant installation.
 STRUCTURE ET CONTRÔLES
 ----------------------
 FORM/L6FF -> zlib -> L6IA (16 entrées, 90 276 584 octets).
-Seule l'Entry 0 est modifiée (application principale). Les entrées 1 à 15,
-y compris la copie de l'application, le DSP et la base de modèles, sont conservées.
+Le patch complet modifie l'Entry 0 (application principale) et deux zones
+de chaînes MIC de l'Entry 4 (base des modèles). Les 14 autres entrées, dont
+la copie de l'application et le DSP, restent intactes. Les indices et les
+identifiants CRC de chaînes d'origine sont conservés ; seules les longueurs,
+offsets locaux et textes nécessaires sont actualisés. Aucune croissance.
 Il est donc possible que certains libellés originaux subsistent, y compris
 sur HX Edit. Les offsets sont spécifiques au firmware 3.80.0.
 Contrôles du MD5 original avant patch, CRC32 et sommes de type Fletcher des
@@ -95,27 +105,21 @@ verify_hxf.py utilise un parseur et un calcul Fletcher pondéré distincts.
 Avec --stock, il vérifie aussi que seuls les champs autorisés et les sommes
 de contrôle changent.
 
-RÉSULTATS
----------
-295/298 correspondances catalogue et 10/17 micros. 544 noms courts,
-775 menus, 20 champs micros, soit 1 339 champs modifiés. 419 noms courts
-et 201 menus tronqués avec le CSV original. Le rapport détaillé peut être généré avec la commande analyze ci-dessus.
-Non retrouvés : Grammatico Brt, Grammatico Jump, Grammatico Nrm.
-Micros non retrouvés : 40 Dynamic, 47 Cond FET, 52 Dynamic, 84 Ribbon,
-88 Dynamic, 906 Dynamic, D6 Dynamic. Aucun rapprochement forcé.
-Version 1.1 : 79 groupes de collisions nouvelles signalés avec les CSV stock.
-Roundtrip de l'original bit à bit validé.
-MD5 patch complet : 1e900c2aee83322d4afece8a7172d6c3
-MD5 canary : fd11178b46bd615a9eb6da4f919f4614
+RÉSULTATS 1.2 (contrôles hors matériel)
+------------------------------------
+Catalogue : 295/295 correspondances ; 543 noms courts, 775 menus.
+Micros : 17/17 correspondances dans l'ensemble du firmware ; 20 champs
+Legacy (10 modèles, deux tables), 17 noms longs modernes et 17 courts.
+Total : 1 338 champs Entry 0 + 34 Entry 4 = 1 372 champs.
+Aucune troncature ; 29 collisions acceptées par l'utilisateur.
+Les 6 modèles Legacy sans correspondance exacte restent inchangés.
+MD5 patch complet : 276b2cb83ead78d671f2a9ee1b513e86
 Le flux zlib peut varier selon sa version ; les données décompressées sont
-la référence. Le changement de niveau zlib explique le MD5 différent de 1.0.
-Les deux images passent la comparaison indépendante ; un fichier modifié
-hors champs autorisés avec des checksums valides a été rejeté.
-Canary : 14 octets d'application différents, CRC interne compris.
-Patch : 21 275 octets d'application différents, CRC interne compris.
-Premier canary reproduit sur macOS et validé sur Helix LT le 14/12/2026
-(affichage et son corrects). Canary2 vérifié hors matériel ; MD5
-c5f275c40c5276c59f6de063e0356b97. Voir docs/AUDIT_1.1.md.
+la référence. Comparaison indépendante réussie ; 14 entrées intactes.
+Canary3 reproduit avec le même MD5 572b93e5af9405deb17bc87c70af8c88.
+Les trois canaries ont été validés sur le matériel. L'édition de chaînes
+de longueur différente et des noms abrégés reste à valider sur Helix LT.
+Voir docs/AUDIT_1.2.md.
 
 RÉFÉRENCES
 ----------
@@ -125,11 +129,11 @@ Voir docs/AUDIT_1.1.md pour les résultats, les limites et les références loca
 Projet non affilié à Line 6.
 
 Test matériel : canary2 validé pour les noms des effets, amplis,
-préamplis, enceintes et microphones Legacy. Microphones modernes à tester.
+préamplis, enceintes et microphones Legacy. Canary3 valide le SM57 moderne.
 
 Troisième test (canary2 + un nom de microphone moderne dans Entry 4) :
 python3 HxRenameLT.py canary3 Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_TEST3.hxf
 python3 verify_hxf.py Helix_LT_TEST3.hxf --stock Helix_LT_v3.80.0_0x7d01f5efb.hxf --canary3
 MD5 attendu : 572b93e5af9405deb17bc87c70af8c88
-Firmware expérimental : test matériel encore nécessaire. Le patch complet
-ne modifie pas encore la base des microphones modernes.
+Les trois canaries restent disponibles et inchangés dans la version 1.2.
+Le patch complet modifie maintenant les 17 noms de microphones modernes.

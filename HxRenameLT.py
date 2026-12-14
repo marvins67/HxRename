@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HxRenameLT 1.2.1 — Python 3.9+, Helix LT 3.80.0 uniquement."""
+"""HxRenameLT 1.2.2 — Python 3.9+, Helix LT 3.80.0 uniquement."""
 import argparse
 import array
 import collections
@@ -16,7 +16,7 @@ from dataclasses import dataclass
 
 import modern_mics
 
-VERSION = '1.2.1 (Python)'
+VERSION = '1.2.2 (Python)'
 STOCK_MD5 = '7505704bd858864e38147e776b3cb7b2'
 SIZE, APP_SIZE = 0x56182e8, 0x178008
 TABLE_PTR, LIST_PTR, LIST_CNT = 0x280e0824, 0x2813abb8, 0x2813ace8

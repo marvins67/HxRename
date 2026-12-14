@@ -1,4 +1,4 @@
-HxRenameLT 1.2.1 — Python
+HxRenameLT 1.2.2 — Python
 ======================
 Outil autonome en ligne de commande, Python 3.9 ou supérieur.
 Aucun module externe, aucune connexion Internet, aucun besoin de Java.
@@ -9,7 +9,9 @@ Les autres versions et appareils sont refusés pour le patch. Le programme
 ne flashe pas le pédalier. Aucun firmware n'est fourni dans le dépôt.
 
 ATTENTION : outil expérimental, les trois canaries sont validés sur le
-Helix LT réel. Le patch complet 1.2 a démarré mais les noms longs dans les listes présentent des défauts d'affichage. Le correctif 1.2.1 reste à tester sur le pédalier. Un firmware
+Helix LT réel. La version complète 1.2.1 est validée sur le pédalier ;
+certains noms de microphones dépassaient de leur zone d'affichage.
+La version 1.2.2 raccourcit ces noms et reste à tester sur le matériel. Un firmware
 modifié peut empêcher le démarrage et compromettre la garantie. Sauvegardez
 vos presets et IR et conservez le firmware officiel. Vérifiez la procédure
 de récupération auprès de Line 6 avant tout essai. Commencez par le canary,
@@ -73,7 +75,8 @@ et troncature automatique si nécessaire pour les champs de l'Entry 0,
 signalée dans le rapport. Pour l'Entry 4, les 17 libellés longs proviennent
 du CSV des micros (19 caractères maximum par précaution), les noms courts
 (8 maximum) sont ceux de la 3e colonne facultative ou les abréviations
-de modèle prévues dans modern_mics.py. Les deux zones restent de taille fixe.
+de modèle prévues dans modern_mics.py, même lorsque la colonne 2 est
+personnalisée (correctif 1.2.2). Les deux zones restent de taille fixe.
 Si un nom personnalisé ou une sélection --only dépasse leur capacité,
 le programme refuse de générer le firmware. --menus-only exclut les micros. Le
 nom du menu est relié au nom court par identifiant du modèle. 7 alias
@@ -107,20 +110,23 @@ verify_hxf.py utilise un parseur et un calcul Fletcher pondéré distincts.
 Avec --stock, il vérifie aussi que seuls les champs autorisés et les sommes
 de contrôle changent.
 
-RÉSULTATS 1.2.1 (contrôles hors matériel)
+RÉSULTATS 1.2.2 (contrôles hors matériel)
 --------------------------------------
 Catalogue : 295/295 correspondances ; 543 noms courts, 771 menus renommés.
 Micros : 17/17 correspondances ; 20 champs Legacy, 34 champs modernes.
 Total : 1 334 champs Entry 0 + 34 Entry 4 = 1 368 champs.
-Aucune troncature avec les CSV actuels. 33 alertes de collision (28 courts,
-5 menus). Le CSV reste inchangé ; les noms courts peuvent être identiques.
-Les 1 056 libellés de menu ne dépassent pas 16 octets, comme l'original.
-MD5 patch complet : 3dd652830edd97d2429cb1bfa193b4c9
+Aucune troncature ; 33 alertes de collision (28 courts, 5 menus).
+Les 1 056 libellés de menu ne dépassent pas 16 octets.
+Les noms longs des micros modernes ne dépassent pas 13 caractères.
+Par rapport à la 1.2.1, seuls 6 champs Legacy (3 micros dans 2 tables)
+et 7 libellés modernes changent, ainsi que leurs données de stockage
+et les sommes de contrôle. Les 17 abréviations sont identiques.
+Les 14 autres entrées restent strictement identiques.
+MD5 patch complet : a4d3f976899bcbff44e0d8a06310a1c0
 Le flux zlib peut varier selon sa version ; les données décompressées sont
-la référence. Comparaison indépendante réussie ; 14 entrées intactes.
-Entry 4 et toutes les entrées autres que 0 identiques à la version 1.2.
-Le correctif d'affichage reste à valider sur Helix LT.
-Voir docs/AUDIT_1.2.md.
+la référence. Comparaison indépendante réussie.
+La version 1.2.1 est validée sur le matériel selon les tests de l'utilisateur.
+La version 1.2.2 reste à tester sur Helix LT. Voir docs/AUDIT_1.2.md.
 
 RÉFÉRENCES
 ----------

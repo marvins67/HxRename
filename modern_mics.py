@@ -55,7 +55,7 @@ def plan(b, mappings, normalize, only=None, menus_only=False):
     replacements={}
     used=set()
     report=[]
-    for i,j,old,shortold,default,shortdefault in MICS:
+    for i,j,old,shortold,_default,shortdefault in MICS:
         need(rec[i][3]==old.encode() and rec[j][3]==shortold.encode(),'Table MIC inattendue')
         m=mappings.get(old)
         if m is None:
@@ -64,7 +64,8 @@ def plan(b, mappings, normalize, only=None, menus_only=False):
         if menus_only or (only is not None and only!=old):
             continue
         full=normalize(m.full)
-        short=normalize(m.short) if m.short else shortdefault if full==default else full
+        # A custom display label must not replace the separate short label.
+        short=normalize(m.short) if m.short else shortdefault
         for index,value,kind,orig,maximum in ((i,full,'micro-moderne',old,19),(j,short,'micro-moderne-court',shortold,8)):
             raw=value.encode('ascii')
             need(0<len(raw)<=maximum, f'Micro {old}: {kind} dépasse {maximum} caractères (préciser le nom court dans le CSV)')

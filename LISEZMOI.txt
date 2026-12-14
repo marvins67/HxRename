@@ -1,4 +1,4 @@
-HxRenameLT 1.0 — Python
+HxRenameLT 1.1 — Python
 ======================
 Outil autonome en ligne de commande, Python 3.9 ou supérieur.
 Aucun module externe, aucune connexion Internet, aucun besoin de Java.
@@ -22,6 +22,9 @@ Copiez le firmware original dans ce dossier ou indiquez son chemin absolu.
 Vérifier l'original :
 python3 HxRenameLT.py verify Helix_LT_v3.80.0_0x7d01f5efb.hxf
 
+Contrôler la reconstruction à l'identique du firmware officiel :
+python3 HxRenameLT.py roundtrip Helix_LT_v3.80.0_0x7d01f5efb.hxf
+
 Simuler les modifications sans créer de firmware :
 python3 HxRenameLT.py analyze Helix_LT_v3.80.0_0x7d01f5efb.hxf rapport.csv
 
@@ -33,6 +36,13 @@ python3 HxRenameLT.py patch Helix_LT_v3.80.0_0x7d01f5efb.hxf Helix_LT_RENAME.hxf
 
 Vérifier le firmware généré :
 python3 HxRenameLT.py verify Helix_LT_RENAME.hxf
+
+Vérification indépendante et comparaison des octets avec l'original :
+python3 verify_hxf.py Helix_LT_RENAME.hxf --stock Helix_LT_v3.80.0_0x7d01f5efb.hxf
+Sans --stock, seuls les contrôles d'intégrité et de structure sont effectués.
+
+Localiser les occurrences d'une chaîne ASCII (recherche de sous-chaîne) :
+python3 HxRenameLT.py locate Helix_LT_v3.80.0_0x7d01f5efb.hxf "57 Dynamic"
 
 Extraire les 16 entrées réordonnées dans un nouveau dossier :
 python3 HxRenameLT.py extract Helix_LT_v3.80.0_0x7d01f5efb.hxf extracted
@@ -56,19 +66,30 @@ et troncature automatique si nécessaire, signalée dans le rapport. Le
 nom du menu est relié au nom court par identifiant du modèle. 7 alias
 LT/Native gérés ; correspondance exacte prioritaire. Un CSV en doublon
 conserve la première valeur. Les micros non reconnus restent intacts.
+Depuis la version 1.1, les collisions nouvelles entre libellés différents
+dans une même table sont signalées dans la console et le CSV (statut
++collision). Elles ne bloquent pas le patch et ne changent pas les CSV
+d'origine. Examiner ces avertissements avant installation.
 
 STRUCTURE ET CONTRÔLES
 ----------------------
 FORM/L6FF -> zlib -> L6IA (16 entrées, 90 276 584 octets).
 Seule l'Entry 0 est modifiée (application principale). Les entrées 1 à 15,
-y compris copie de secours, DSP, base de données et presets, sont conservées.
+y compris la copie de l'application, le DSP et la base de modèles, sont conservées.
 Il est donc possible que certains libellés originaux subsistent, y compris
 sur HX Edit. Les offsets sont spécifiques au firmware 3.80.0.
 Contrôles du MD5 original avant patch, CRC32 et sommes de type Fletcher des
 16 entrées, tailles et tables. Recalcul CRC interne, CRC entrée, Fletcher,
 MD5 de l'archive et longueurs HXF. Relecture complète avant écriture ; contrôle
 que seuls les champs de noms et les contrôles d'intégrité sont modifiés.
-Compression zlib niveau 9 (canary) ou 6 (patch), comme en Java.
+Compression zlib niveau 9 dans tous les cas, comme le firmware officiel.
+Vérification supplémentaire des métadonnées produit et du type des 16 entrées ;
+contrôle des cinq pointeurs de la Table 1, de sa fin et des 823 identifiants
+communs aux Tables 1 et 2. Une passe Fletcher/CRC redondante a été supprimée :
+l'original et le fichier final relu sont toujours vérifiés intégralement.
+verify_hxf.py utilise un parseur et un calcul Fletcher pondéré distincts.
+Avec --stock, il vérifie aussi que seuls les champs autorisés et les sommes
+de contrôle changent.
 
 RÉSULTATS
 ---------
@@ -78,9 +99,14 @@ et 201 menus tronqués avec le CSV original. Le rapport détaillé peut être g�
 Non retrouvés : Grammatico Brt, Grammatico Jump, Grammatico Nrm.
 Micros non retrouvés : 40 Dynamic, 47 Cond FET, 52 Dynamic, 84 Ribbon,
 88 Dynamic, 906 Dynamic, D6 Dynamic. Aucun rapprochement forcé.
-Patch Python comparé à Java : HXF identique octet pour octet dans notre
- environnement (MD5 fed9a3473b9f9c130e525d2f275ea782). Le flux zlib peut
- varier selon sa version ; les données décompressées sont la référence.
+Version 1.1 : 79 groupes de collisions nouvelles signalés avec les CSV stock.
+Roundtrip de l'original bit à bit validé.
+MD5 patch complet : 1e900c2aee83322d4afece8a7172d6c3
+MD5 canary : fd11178b46bd615a9eb6da4f919f4614
+Le flux zlib peut varier selon sa version ; les données décompressées sont
+la référence. Le changement de niveau zlib explique le MD5 différent de 1.0.
+Les deux images passent la comparaison indépendante ; un fichier modifié
+hors champs autorisés avec des checksums valides a été rejeté.
 Canary : 14 octets d'application différents, CRC interne compris.
 Patch : 21 275 octets d'application différents, CRC interne compris.
 Tests sur Python 3.13 sous Linux ; pas de test sur macOS ni pédalier réel.
@@ -89,4 +115,5 @@ RÉFÉRENCES
 ----------
 Portage du HxRenameLT Java 1.0 réalisé précédemment à partir du firmware fourni.
 Format HXF/L6IA et exemple canary : https://github.com/andreidevs/helix-lt-nam
+Voir docs/AUDIT_1.1.md pour les résultats, les limites et les références locales.
 Projet non affilié à Line 6.

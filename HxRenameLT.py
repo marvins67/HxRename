@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HxRenameLT 1.0 — Python 3.9+, Helix LT 3.80.0 uniquement."""
+"""HxRenameLT 1.1 — Python 3.9+, Helix LT 3.80.0 uniquement."""
 import argparse
 import array
 import collections
@@ -14,11 +14,13 @@ import unicodedata
 import zlib
 from dataclasses import dataclass
 
-VERSION = '1.0 (Python)'
+VERSION = '1.1 (Python)'
 STOCK_MD5 = '7505704bd858864e38147e776b3cb7b2'
 SIZE, APP_SIZE = 0x56182e8, 0x178008
 TABLE_PTR, LIST_PTR, LIST_CNT = 0x280e0824, 0x2813abb8, 0x2813ace8
 MODEL_COUNT, LIST_SLOTS = 823, 76
+TAB1_PTRS = (0x2813B708, 0x2813B754, 0x2813B76C, 0x2813B860, 0x2813B918)
+TAB1_END_PTR = 0x2813B750
 MIC1, MIC2 = 0xae524, 0x13f658
 STOCK_MICS = ('57 Dynamic','409 Dynamic','421 Dynamic','30 Dynamic','20 Dynamic',
               '121 Ribbon','160 Ribbon','4038 Ribbon','414 Cond','84 Cond','67 Cond',
@@ -85,6 +87,9 @@ class Firmware:
                 and raw[72:76]==b'dinf' and be(raw,76)==16 and raw[96:100]==b'data'
                 and be(raw,100)==len(raw)-104, 'Structure HXF LT inattendue')
         require(be(raw,36)==SIZE and be(raw,92)==SIZE, 'Taille décompressée inattendue')
+        require(raw[20:36] == bytes.fromhex('00010000020101000021000400000001')
+                and raw[56:72] == bytes(16) and raw[80:92] == bytes.fromhex('000000000201010000000000'),
+                'En-tête produit Helix LT inattendu')
         self.prefix = bytes(raw[:104])
         z = zlib.decompressobj()
         self.data = bytearray(z.decompress(memoryview(raw)[104:], SIZE+1))
@@ -103,6 +108,7 @@ class Firmware:
             self.entries.append(Entry(i,o,p,n))
             o = p+n
         require(o==len(d), 'Fin archive invalide')
+        require([be(d,e.off+8) for e in self.entries] == [2,3]+[6]*14, 'Types des entrées LT inattendus')
 
     def decoded(self, e):
         return swap4(memoryview(self.data)[e.p:e.p+e.n])
@@ -197,6 +203,13 @@ class Tables:
             require(id not in ids,'ID modèle double')
             ids.add(id)
             self.short_names.append(Slot('court',id,p+4,16,label(b,p+4,16)))
+        # Table 1: identifiants de modèles, preset ID et coût DSP (12 octets).
+        va = im.read(TAB1_PTRS[0])
+        require(va == 0x2813BBA4 and all(im.read(a)==va for a in TAB1_PTRS)
+                and im.read(TAB1_END_PTR)==va+12*MODEL_COUNT, 'Pointeurs Table 1 invalides')
+        tab1 = im.fo(va,12*MODEL_COUNT)
+        ids1 = [le(b,tab1+12*i) for i in range(MODEL_COUNT)]
+        require(len(set(ids1))==MODEL_COUNT and set(ids1)==ids, 'Identifiants Tables 1/2 divergents')
         offsets=set()
         for i in range(LIST_SLOTS):
             lp,n=im.read(LIST_PTR+i*4),im.read(LIST_CNT+i*4)
@@ -284,6 +297,22 @@ class Plan:
     def assert_diff(self):
         require(all(a==b or allowed for a,b,allowed in zip(self.original,self.modified,self.allowed)), 'Octet modifié hors champs')
 
+    def collisions(self):
+        """Nouvelles collisions de libellés, sans confondre doublons stock et variantes mono/stéréo."""
+        groups=collections.defaultdict(list)
+        for i,(table,id,off,old,new,full,status) in enumerate(self.report):
+            groups[(table,new.casefold())].append(i)
+        warnings=[]
+        for (table,name),indices in groups.items():
+            rows=[self.report[i] for i in indices]
+            if len({r[3].casefold() for r in rows})<2 or not any(r[3]!=r[4] for r in rows):
+                continue
+            warnings.append((table,rows[0][4],sorted({r[3] for r in rows})))
+            for i in indices:
+                r=self.report[i]
+                self.report[i]=(*r[:-1],r[-1]+'+collision')
+        return warnings
+
     def report_bytes(self):
         out=io.StringIO(newline='')
         w=csv.writer(out,delimiter=';',lineterminator='\n')
@@ -342,10 +371,11 @@ def parser():
     p=argparse.ArgumentParser(description='HxRenameLT — renommage expérimental du Helix LT 3.80.0 uniquement.')
     p.add_argument('--version',action='version',version=VERSION)
     sub=p.add_subparsers(dest='cmd',required=True)
-    for cmd,help in [('verify','Vérifier le firmware'),('extract','Extraire les 16 entrées'),('analyze','Simuler les renommages'),('patch','Générer le firmware renommé'),('canary','Générer un firmware de test (un seul libellé)')]:
+    for cmd,help in [('verify','Vérifier le firmware'),('roundtrip','Vérifier la reconstruction bit à bit de l’original'),('locate','Rechercher un libellé dans les 16 entrées'),('extract','Extraire les 16 entrées'),('analyze','Simuler les renommages'),('patch','Générer le firmware renommé'),('canary','Générer un firmware de test (un seul libellé)')]:
         s=sub.add_parser(cmd,help=help)
         s.add_argument('source',type=pathlib.Path,help='Firmware HXF')
-        if cmd!='verify': s.add_argument('dest',type=pathlib.Path,help='Nouvelle sortie (jamais écrasée)')
+        if cmd=='locate': s.add_argument('name',help='Libellé ASCII exact à rechercher')
+        elif cmd not in ('verify','roundtrip'): s.add_argument('dest',type=pathlib.Path,help='Nouvelle sortie (jamais écrasée)')
         if cmd in ('analyze','patch'):
             s.add_argument('--catalog',type=pathlib.Path,default=BASE/'txt/trad_catalog.csv')
             s.add_argument('--controls',type=pathlib.Path,default=BASE/'txt/trad_controls.csv')
@@ -358,10 +388,16 @@ def run(a):
     raw=a.source.read_bytes()
     digest=md5(raw).hex()
     print('MD5 entrée :',digest,flush=True)
-    if a.cmd!='verify':
+    if a.cmd not in ('verify','locate'):
         require(digest==STOCK_MD5,'Seul le firmware ORIGINAL Helix LT 3.80.0 est accepté')
-        require(not a.dest.exists(),f'Sortie existe déjà : {a.dest}')
+        if a.cmd!='roundtrip': require(not a.dest.exists(),f'Sortie existe déjà : {a.dest}')
     fw=Firmware(raw)
+    if a.cmd=='roundtrip':
+        fw.verify()
+        result=fw.pack(9)
+        require(result==raw, f'Roundtrip non identique (zlib {zlib.ZLIB_RUNTIME_VERSION}, MD5 {md5(result).hex()})')
+        print('Roundtrip bit à bit OK :',digest)
+        return
     del raw
     fw.verify()
     print('Intégrité : 16 entrées OK (CRC32 / Fletcher / MD5)',flush=True)
@@ -369,6 +405,18 @@ def run(a):
     t=Tables(im,stock=digest==STOCK_MD5)
     print(f'Tables : {len(t.short_names)} courts, {len(t.browser)} menus, {len(t.mics)} champs micros')
     if a.cmd=='verify': return
+    if a.cmd=='locate':
+        needle=a.name.encode('ascii')
+        require(bool(needle),'Libellé vide')
+        slots={s.p:s.table for s in t.short_names+t.browser+t.mics}
+        for e in fw.entries:
+            b=fw.decoded(e)
+            start=0
+            while (p:=b.find(needle,start))!=-1:
+                kind=slots.get(p,'autre occurrence') if e.index==0 else 'hors application principale'
+                print(f'Entry {e.index:02d} {addr(p)} {kind}')
+                start=p+1
+        return
     if a.cmd=='extract':
         a.dest.mkdir()
         for e in fw.entries: write_new(a.dest/f'entry{e.index:02d}.sw4.bin',fw.decoded(e))
@@ -382,6 +430,10 @@ def run(a):
         for title,used,m in [('catalogue',p.cat_used,cat),('micros',p.mic_used,mic)]:
             print(f'Correspondances {title} : {len(used)}/{len(m)} ; non retrouvées : {sorted(m.keys()-used)}')
     print('Champs modifiés :',dict(p.counts),'; octets autorisés :',sum(p.allowed),flush=True)
+    warnings=p.collisions()
+    for table,name,old in warnings:
+        print(f'ATTENTION collision {table}: {name!r} <- {old}',file=sys.stderr)
+    print(f'Collisions nouvelles : {len(warnings)}',flush=True)
     report=p.report_bytes()
     if a.cmd=='analyze':
         write_new(a.dest,report)
@@ -394,8 +446,9 @@ def run(a):
     fw.update_app(p.modified)
     # Le CRC interne de l'application est le seul champ non textuel modifié dans celle-ci.
     require(all(x==y or allowed or 8<=i<12 for i,(x,y,allowed) in enumerate(zip(p.original,p.modified,p.allowed))), 'Modification non autorisée après CRC')
-    fw.verify()
-    result=fw.pack(9 if a.cmd=='canary' else 6)
+    # Les entrées stock ont déjà été vérifiées. Une seconde vérification
+    # complète après recompression couvre aussi la mise à jour des sommes.
+    result=fw.pack(9)
     check=Firmware(result)
     check.verify()
     require(fw.data==check.data,'Relecture HXF différente')

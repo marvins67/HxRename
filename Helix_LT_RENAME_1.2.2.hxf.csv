@@ -1,0 +1,1946 @@
+table;id;offset;ancien;nouveau;nom_complet;statut
+court;16;0x000F4B34;Parametric;Parametric;;sans_correspondance
+court;74;0x000F4B60;10 Band Graphic;MXR 10Band EQ;MXR 10-Band Graphic EQ;renomme
+court;107;0x000F4B8C;Megaphone;Megaphone;;sans_correspondance
+court;126;0x000F4BB8;Chorus;Chorus;;sans_correspondance
+court;199;0x000F4BE4;Volume Pedal;Volume Pedal;;sans_correspondance
+court;214;0x000F4C10;Hard Gate;Hard Gate;;sans_correspondance
+court;235;0x000F4C3C;Send 1;Send 1;;sans_correspondance
+court;244;0x000F4C68;Send 2;Send 2;;sans_correspondance
+court;246;0x000F4C94;Send 3;Send 3;;sans_correspondance
+court;248;0x000F4CC0;Send 4;Send 4;;sans_correspondance
+court;250;0x000F4CEC;Return 1;Return 1;;sans_correspondance
+court;256;0x000F4D18;Return 2;Return 2;;sans_correspondance
+court;258;0x000F4D44;Return 3;Return 3;;sans_correspondance
+court;260;0x000F4D70;Return 4;Return 4;;sans_correspondance
+court;262;0x000F4D9C;FX Loop 1;FX Loop 1;;sans_correspondance
+court;265;0x000F4DC8;FX Loop 2;FX Loop 2;;sans_correspondance
+court;267;0x000F4DF4;FX Loop 3;FX Loop 3;;sans_correspondance
+court;269;0x000F4E20;FX Loop 4;FX Loop 4;;sans_correspondance
+court;271;0x000F4E4C;Simple EQ;Simple EQ;;sans_correspondance
+court;273;0x000F4E78;Gain;Gain;;sans_correspondance
+court;275;0x000F4EA4;Low and High Cut;Low and High Cut;;sans_correspondance
+court;277;0x000F4ED0;60s Bias Trem;Vox AC15 Tremolo;Vox AC-15 Tremolo;renomme
+court;286;0x000F4EFC;Ubiquitous Vibe;Shinei UniVibe;Shin-ei Uni-Vibe;renomme+collision
+court;296;0x000F4F28;Valve Driver;Chand TubeDriver;Chandler Tube Driver;renomme+collision
+court;302;0x000F4F54;Hedgehog D9;MAXON SD9;MAXON SD9 SonicDistortion;renomme
+court;307;0x000F4F80;Industrial Fuzz;ZVex FuzzFactory;Z.Vex Fuzz Factory;renomme
+court;324;0x000F4FAC;Ducked Delay;TC Elec 2290;TC Electronic 2290;renomme+collision
+court;353;0x000F4FD8;Teardrop 310;CryBaby Fslm310;Dunlop Cry Baby Fasel;renomme
+court;356;0x000F5004;UK Wah 846;Vox V846;Vox V846;renomme
+court;359;0x000F5030;Twin Harmony;Eventd TwinH3000;Twin Harmony Event H3000;renomme
+court;446;0x000F505C;Pitch Wham;Digitech Whammy;Digitech Whammy;renomme
+court;458;0x000F5088;Mutant Filter;MuTron III;Musitronics Mu-Tron III;renomme
+court;476;0x000F50B4;Mystery Filter;Korg A3;Korg A3;renomme
+court;491;0x000F50E0;AM Ring Mod;AM Ring Mod;;sans_correspondance
+court;510;0x000F510C;Script Mod Phase;Script Mod Phase;;sans_correspondance
+court;512;0x000F5138;Courtesan Flange;EHX DX EM;EHX Deluxe EM;renomme
+court;523;0x000F5164;Gray Flanger;MXR 117 Flanger;MXR 117 Flanger;renomme
+court;531;0x000F5190;Harmonic Flanger;A/DA Flanger;A/DA Flanger;renomme+collision
+court;540;0x000F51BC;70s Chorus;BOSS CE1;BOSS CE-1;renomme+collision
+court;559;0x000F51E8;Bubble Vibrato;BOSS VB2 Vibr;BOSS VB-2 Vibrato;renomme
+court;568;0x000F5214;Sweep Echo;Sweep Echo;;sans_correspondance
+court;595;0x000F5240;Mod/Chorus Echo;Mod/Chorus Echo;;sans_correspondance
+court;602;0x000F526C;Simple Delay;Simple Delay;;sans_correspondance
+court;604;0x000F5298;Adriatic Delay;BOSS DM2 mod;BOSS DM-2 (Adrian mod);renomme
+court;616;0x000F52C4;Bucket Brigade;BOSS DM2;BOSS DM-2;renomme+collision
+court;618;0x000F52F0;Elephant Man;EHX DX MemoryMan;EHX Deluxe Memory Man;renomme+collision
+court;620;0x000F531C;Triangle Fuzz;EHX Big Muff Pi;EHX Big Muff Pi;renomme+collision
+court;628;0x000F5348;Minotaur;Klon Centaur;Klon Centaur;renomme
+court;630;0x000F5374;Compulsive Drive;Fulltone OCD;Fulltone OCD;renomme
+court;640;0x000F53A0;Top Secret OD;DOD OD250;DOD OD-250;renomme
+court;642;0x000F53CC;Vermin Dist;Pro Co RAT;Pro Co RAT;renomme
+court;645;0x000F53F8;Arbitrator Fuzz;Arbiter FuzzFace;Arbiter FuzzFace;renomme+collision
+court;649;0x000F5424;Tycoctavia Fuzz;Tyco Octavia;Tycobrahe Octavia;renomme+collision
+court;653;0x000F5450;Scream 808;Ibanez TS808;Ibanez TS808 TubeScreamer;renomme
+court;655;0x000F547C;LA Studio Comp;Teletronix LA2A;Teletronix LA-2A;renomme+collision
+court;668;0x000F54A8;Red Squeeze;MXR Dyna Comp;MXR Dyna Comp;renomme+collision
+court;670;0x000F54D4;Deluxe Comp;Deluxe Comp;;sans_correspondance
+court;684;0x000F5500;Transistor Tape;Maestro Echo EP3;Maestro Echoplex EP-3;renomme+collision
+court;695;0x000F552C;Optical Trem;Fnd Tremolo;Fender Optical Tremolo;renomme
+court;698;0x000F5558;Noise Gate;Noise Gate;;sans_correspondance
+court;700;0x000F5584;IR;IR;;sans_correspondance
+court;709;0x000F55B0;IR;IR;;sans_correspondance
+court;710;0x000F55DC;Chrome Custom;Modded Vox V847;Modded Vox V847;renomme
+court;718;0x000F5608;Chrome;Vox V847;Vox V847;renomme
+court;720;0x000F5634;Colorful;Colorsnd WahFuzz;Colorsound Wah-fuzz;renomme
+court;722;0x000F5660;Conductor;Maestro Bmrg;Maestro Boomerang;renomme
+court;724;0x000F568C;Fassel;CryBaby Super;Dunlop Cry Baby Super;renomme
+court;726;0x000F56B8;Throaty;RMC Real McCoy 1;RMC Real McCoy 1;renomme
+court;728;0x000F56E4;Vetta Wah;Vetta Wah;;sans_correspondance
+court;730;0x000F5710;Weeper;Arbiter Cry Baby;Arbiter Cry Baby;renomme
+court;735;0x000F573C;Reverse Delay;Reverse Delay;;sans_correspondance
+court;737;0x000F5768;Bitcrusher;Bitcrusher;;sans_correspondance
+court;747;0x000F5794;Tremolo;Tremolo;;sans_correspondance
+court;749;0x000F57C0;KWB;KW Bunny Disto;Kowloon Walled BunnyDisto;renomme
+court;767;0x000F57EC;Dual Pitch;Dual Pitch;;sans_correspondance
+court;789;0x000F5818;Autofilter;Autofilter;;sans_correspondance
+court;804;0x000F5844;Dynamix Flanger;Dynamix Flanger;;sans_correspondance
+court;840;0x000F5870;Deluxe Phaser;Deluxe Phaser;;sans_correspondance
+court;846;0x000F589C;Teemah!;Timmy Overdrive;Cochrane Timmy Overdrive;renomme
+court;853;0x000F58C8;Simple Pitch;Simple Pitch;;sans_correspondance
+court;860;0x000F58F4;Harmonic Tremolo;Harmonic Tremolo;;sans_correspondance
+court;870;0x000F5920;Wringer;BOSS FZ2 (mod);BOSS FZ-2 (Garbage mod);renomme+collision
+court;879;0x000F594C;Vintage Digital;Vintage Digital;;sans_correspondance
+court;896;0x000F5978;Cali Q Graphic;MESA MIV GraphEQ;MESA/Boogie MkIV GraphEQ;renomme
+court;908;0x000F59A4;Vintage Digital;Vintage Digital;;sans_correspondance
+court;918;0x000F59D0;Pitch Echo;Pitch Echo;;sans_correspondance
+court;922;0x000F59FC;Stupor OD;BOSS SD1 Ovrd;BOSS SD-1 Overdrive;renomme
+court;924;0x000F5A28;Vintage Swell;Vintage Swell;;sans_correspondance
+court;928;0x000F5A54;Adriatic Swell;Adriatic Swell;;sans_correspondance
+court;930;0x000F5A80;Obsidian 7000;DarkglssMicrotub;Darkglass Elect Microtube;renomme
+court;961;0x000F5AAC;Autoswell;Autoswell;;sans_correspondance
+court;968;0x000F5AD8;3-Band Comp;3-Band Comp;;sans_correspondance
+court;995;0x000F5B04;Clawthorn Drive;Battering Ram;Wounded Paw Battering Ram;renomme
+court;1026;0x000F5B30;PlastiChorus;Arion SCHZ mod;Arion SCH-Z (modded);renomme
+court;1028;0x000F5B5C;3 Note Generator;3 Note Generator;;sans_correspondance
+court;1095;0x000F5B88;4 OSC Generator;4 OSC Generator;;sans_correspondance
+court;1122;0x000F5BB4;Thrifter Fuzz;Thrifter Fuzz;;sans_correspondance
+court;1132;0x000F5BE0;Kinky Boost;Xotic EP Booster;Xotic EP Booster;renomme
+court;1137;0x000F5C0C;Double Take;Double Take;;sans_correspondance
+court;1147;0x000F5C38;Cosmos Echo;Roland SpaceEcho;Roland RE-201 Space Echo;renomme+collision
+court;1170;0x000F5C64;Bleat Chop Trem;Lightfoot Goatke;Lightfoot Labs Goatkeeper;renomme
+court;1182;0x000F5C90;Smart Harmony;Evntd SmartH3000;Smart Harmony Event H3000;renomme
+court;1191;0x000F5CBC;V Tron;Leg MuTron III;Legacy Mu-Tron III;renomme
+court;1209;0x000F5CE8;Voice Box;Voice Box;;sans_correspondance
+court;1217;0x000F5D14;Synth String;Roland Gtr Synth;Roland GR700 Guitar Synth;renomme
+court;1222;0x000F5D40;Synth O Matic;Synth O Matic;;sans_correspondance
+court;1235;0x000F5D6C;Octi Synth;Octi Synth;;sans_correspondance
+court;1237;0x000F5D98;Growler;Growler;;sans_correspondance
+court;1239;0x000F5DC4;Attack Synth;Korg GuitarSynth;Korg X911 Guitar Synth;renomme
+court;1242;0x000F5DF0;Sub Oct Fuzz;Roctave Divider;PAiA Roctave Divider;renomme
+court;1248;0x000F5E1C;Blue Comp;BOSS CS1;BOSS CS-1;renomme
+court;1250;0x000F5E48;Blue Comp Treb;BOSS CS1 Trb;BOSS CS-1 Treble on;renomme
+court;1252;0x000F5E74;Red Comp;MXR Dyna Comp;MXR Dyna Comp;renomme+collision
+court;1254;0x000F5EA0;Tube Comp;Teletronix LA2A;Teletronix LA-2A;renomme+collision
+court;1257;0x000F5ECC;Vetta Comp;Vetta Comp;;sans_correspondance
+court;1259;0x000F5EF8;Vetta Juice;Vetta Juice;;sans_correspondance
+court;1263;0x000F5F24;Bass Octaver;EBS OctaBass;EBS OctaBass;renomme
+court;1268;0x000F5F50;Jet Fuzz;Roland JetPhaser;Roland Jet Phaser;renomme
+court;1270;0x000F5F7C;Octave Fuzz;Tyco Octavia;Tycobrahe Octavia;renomme+collision
+court;1274;0x000F5FA8;Screamer;Ibanez TubeScrm;Ibanez Tube Screamer;renomme
+court;1276;0x000F5FD4;Buzz Saw;Maestro FuzzTone;Maestro Fuzz Tone;renomme
+court;1278;0x000F6000;Classic Dist;ProCo RAT;ProCo RAT;renomme
+court;1280;0x000F602C;Colordrive;Colorsound Ovrd;Colorsound Overdriver;renomme
+court;1282;0x000F6058;Facial Fuzz;Arbiter FuzzFace;Arbiter Fuzz Face;renomme+collision
+court;1284;0x000F6084;Fuzz Pi;EHX Big Muff Pi;EHX Big Muff Pi;renomme+collision
+court;1286;0x000F60B0;Heavy Dist;BOSS Metal Zone;BOSS Metal Zone;renomme
+court;1288;0x000F60DC;Jumbo Fuzz;Vox Tone Bender;Vox Tone Bender;renomme
+court;1290;0x000F6108;L6 Distortion;L6 Distortion;;sans_correspondance
+court;1292;0x000F6134;L6 Drive;Colorsnd OvrdMod;Colorsound Overdriver mod;renomme
+court;1294;0x000F6160;Overdrive;DOD Ovrd 250;DOD Overdrive/Preamp 250;renomme
+court;1296;0x000F618C;Tube Drive;Chand TubeDriver;Chandler Tube Driver;renomme+collision
+court;1298;0x000F61B8;Boost Comp;MXR Micro Amp;MXR Micro Amp;renomme
+court;1301;0x000F61E4;Reverse;Reverse;;sans_correspondance
+court;1305;0x000F6210;U-Vibe;Shinei UniVibe;Shin-ei Uni-Vibe;renomme+collision
+court;1311;0x000F623C;Pitch Vibrato;BOSS VB2;BOSS VB-2;renomme
+court;1316;0x000F6268;Kinky Comp;Xotic SP Comp;Xotic SP Compressor;renomme
+court;1318;0x000F6294;Glitz;Glitz;;sans_correspondance
+court;1328;0x000F62C0;Multi Pass;Multi Pass;;sans_correspondance
+court;1334;0x000F62EC;Searchlights;Searchlights;;sans_correspondance
+court;1338;0x000F6318;Plateaux;Plateaux;;sans_correspondance
+court;1351;0x000F6344;Double Tank;Double Tank;;sans_correspondance
+court;1353;0x000F6370;Ganymede;Ganymede;;sans_correspondance
+court;1355;0x000F639C;Deranged Master;Rangemaster TB;Dallas Rangemaster TB;renomme
+court;1357;0x000F63C8;Deez One Vintage;BOSS DS1 (MIJ);BOSS DS-1 (MIJ);renomme
+court;1359;0x000F63F4;Deez One Mod;BOSS DS1 Keeley;BOSS DS-1 (Keeley mod);renomme
+court;1364;0x000F6420;Dhyana Drive;Hermida Zendrive;Hermida Zendrive;renomme
+court;1368;0x000F644C;Ampeg Scrambler;Ampeg Bass Ovrd;Ampeg Scrambler Bass Over;renomme
+court;1370;0x000F6478;Tilt;Tilt;;sans_correspondance
+court;1383;0x000F64A4;Low/High Shelf;Low/High Shelf;;sans_correspondance
+court;1385;0x000F64D0;Asheville Pattrn;MF105M MuRF;Moogerfooger MF-105M MuRF;renomme
+court;1458;0x000F64FC;ZeroAmp Bass DI;Tech21 SansAmp;Tech21 SansAmp BassDriver;renomme
+court;1463;0x000F6528;Tone Sovereign;AnlgKingOfToneV4;Analogman King of Tone V4;renomme
+court;1502;0x000F6554;Heir Apparent;AnlgPrinceOfTone;Analogman Prince of Tone;renomme
+court;1507;0x000F6580;Rochester Comp;Ashly CLX52 mod;Ashly CLX-52 Sheehan mod;renomme
+court;1515;0x000F65AC;Xenomorph Fuzz;HarmonicAntagnzr;Subdecay Harmo Antagnzr;renomme
+court;1532;0x000F65D8;Alpaca Rouge;WayHuge RedLlama;Way Huge Red Llama;renomme
+court;1538;0x000F6604;Pebble Phaser;EHX SmallStonePh;EHX Small Stone phaser;renomme
+court;1540;0x000F6630;Legendary Drive;Carvin Legacy Dr;Carvin VLD1 Legacy Drive;renomme
+court;1544;0x000F665C;Bighorn Fuzz;1973 Big Muff Pi;1973 EHX Big Muff Pi;renomme
+court;1546;0x000F6688;Poly Wham;Poly Wham;;sans_correspondance
+court;1567;0x000F66B4;Poly Pitch;Poly Pitch;;sans_correspondance
+court;1613;0x000F66E0;Poly Capo;Poly Capo;;sans_correspondance
+court;1615;0x000F670C;Poly Detune;Poly Detune;;sans_correspondance
+court;1625;0x000F6738;12-string;12-string;;sans_correspondance
+court;1627;0x000F6764;Poly Bass Wham;Poly Bass Wham;;sans_correspondance
+court;1631;0x000F6790;Infinite Sustain;Infinite Sustain;;sans_correspondance
+court;1657;0x000F67BC;Acoustic Sim;BOSS AC2 AcSim;BOSS AC-2 Acoustic Simul;renomme
+court;1670;0x000F67E8;ShuflMon;ShuflMon;;sans_correspondance
+court;1692;0x000F6814;Transient Shaper;Transient Shaper;;sans_correspondance
+court;1696;0x000F6840;Swedish Chainsaw;BOSS HM2 Disto;BOSS HM-2 Distortion;renomme
+court;1698;0x000F686C;Horizon Drive;Hzn Precis Drv;Horizon Precision Drive;renomme
+court;1707;0x000F6898;Ballistic Fuzz;Euth ICBM Fuzz;Euthymia ICBM fuzz;renomme
+court;1709;0x000F68C4;Pocket Fuzz;Jdn BossTone Fuz;Jordan Boss Tone fuzz;renomme
+court;1711;0x000F68F0;Horizon Gate;Hzn Gate Circuit;Horizon Gate Circuit;renomme
+court;1716;0x000F691C;Retro Reel;Retro Reel;;sans_correspondance
+court;1731;0x000F6948;Hot Springs;Hot Springs;;sans_correspondance
+court;1741;0x000F6974;Euclidean Delay;Euclidean Delay;;sans_correspondance
+court;1754;0x000F69A0;Dynamic Hall;Dynamic Hall;;sans_correspondance
+court;1775;0x000F69CC;Poly Sustain;Poly Sustain;;sans_correspondance
+court;1783;0x000F69F8;Glitch Delay;Glitch Delay;;sans_correspondance
+court;1792;0x000F6A24;12-String;12-String;;sans_correspondance
+court;1802;0x000F6A50;Ratatouille Dist;1984 Pro Co RAT;1984 Pro Co RAT;renomme
+court;1804;0x000F6A7C;Killer Z;Killer Z;;sans_correspondance
+court;1820;0x000F6AA8;Bronze Master;Bronze Master;;sans_correspondance
+court;1826;0x000F6AD4;Bubble Echo;Bubble Echo;;sans_correspondance
+court;1830;0x000F6B00;Tape Eater;Tape Eater;;sans_correspondance
+court;1834;0x000F6B2C;Heliosphere;Heliosphere;;sans_correspondance
+court;1844;0x000F6B58;Crisscross;Crisscross;;sans_correspondance
+court;1873;0x000F6B84;ADT;ADT;;sans_correspondance
+court;1909;0x000F6BB0;Tesselator;Tesselator;;sans_correspondance
+court;1928;0x000F6BDC;Ratchet;Ratchet;;sans_correspondance
+court;1930;0x000F6C08;Synth FX;Synth FX;;sans_correspondance
+court;1933;0x000F6C34;String Theory;String Theory;;sans_correspondance
+court;1935;0x000F6C60;Synth Lead;Synth Lead;;sans_correspondance
+court;1937;0x000F6C8C;Analog Synth;Analog Synth;;sans_correspondance
+court;1939;0x000F6CB8;Seismik Synth;Seismik Synth;;sans_correspondance
+court;1941;0x000F6CE4;Saturn 5 RingMod;Saturn 5 RingMod;;sans_correspondance
+court;1943;0x000F6D10;Double Bass;Double Bass;;sans_correspondance
+court;1953;0x000F6D3C;Synth Harmony;Synth Harmony;;sans_correspondance
+court;1971;0x000F6D68;Rez Synth;Rez Synth;;sans_correspondance
+court;1973;0x000F6D94;Buzz Wave;Buzz Wave;;sans_correspondance
+court;1975;0x000F6DC0;Ampeg Liquifier;Ampeg Liquifier;;sans_correspondance
+court;1979;0x000F6DEC;Ampeg Opto Comp;Ampeg Opto Comp;;sans_correspondance
+court;1983;0x000F6E18;Warble  Matic;Warble  Matic;;sans_correspondance
+court;1985;0x000F6E44;Random S/H;Random S/H;;sans_correspondance
+court;1987;0x000F6E70;Phaze Eko;Phaze Eko;;sans_correspondance
+court;1989;0x000F6E9C;Dynamic Plate;Dynamic Plate;;sans_correspondance
+court;2000;0x000F6EC8;Dynamic Room;Dynamic Room;;sans_correspondance
+court;2006;0x000F6EF4;Shimmer;Shimmer;;sans_correspondance
+court;2024;0x000F6F20;Vital Dist;Erthqukr Lif Dst;Earthquaker Life (Dist);renomme
+court;2029;0x000F6F4C;Vital Boost;Erthqukr Lif Bst;Earthquaker Life (Boost);renomme
+court;2031;0x000F6F78;Pillars;Earthqukr Plumes;Earthquaker Plumes;renomme
+court;2033;0x000F6FA4;FlexoVibe;FlexoVibe;;sans_correspondance
+court;2037;0x000F6FD0;4-Voice Chorus;4-Voice Chorus;;sans_correspondance
+court;2048;0x000F6FFC;4x12 Mandarin;4x12 Orange;4x12 Orange Eminence;renomme+collision
+court;2096;0x000F7028;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+court;2099;0x000F7054;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+court;2101;0x000F7080;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+court;2104;0x000F70AC;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+court;2106;0x000F70D8;4x12 1960A T75;4x12 Mrshll 1960;4x12 Marshall 1960A T75;renomme+collision
+court;2109;0x000F7104;4x12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+court;2111;0x000F7130;4x12 Brit V30;4x12 Mrshall V30;4x12 Marshall 1960AV V30;renomme
+court;2113;0x000F715C;4x12 MOON T75;4x12 Sunn w/G75T;4x12 Sunn Cab w/G75T;renomme
+court;2115;0x000F7188;2x12 Mandarin;2x12 Orange V30;2x12 Orange PPC212 V30;renomme
+court;2117;0x000F71B4;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+court;2119;0x000F71E0;4x12 Blckbck H30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme+collision
+court;2121;0x000F720C;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+court;2123;0x000F7238;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+court;2126;0x000F7264;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+court;2129;0x000F7290;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+court;2131;0x000F72BC;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+court;2134;0x000F72E8;Dynamic Ambience;Dynamic Ambience;;sans_correspondance
+court;2143;0x000F7314;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+court;2145;0x000F7340;8x10 SVT AV;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme+collision
+court;2158;0x000F736C;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+court;2160;0x000F7398;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+court;2163;0x000F73C4;1x15 Ampeg B15;1x15 Ampeg B15;1x15 Ampeg B-15;identique+collision
+court;2166;0x000F73F0;4x10 Garden;4x10 Eden D410;4x10 Eden D410XLT;renomme
+court;2169;0x000F741C;1x12 Cali EXT;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme+collision
+court;2172;0x000F7448;Boctaver;BOSS OC2 Octaver;BOSS OC-2 Octaver;renomme
+court;2178;0x000F7474;4x10 Ampeg Pro;4x10 Ampeg PR410;4x10 Ampeg PR-410HLF;renomme
+court;2180;0x000F74A0;1x12 Epicenter;1x12 Epifa Ulite;1x12 Epifani Ultralight;renomme
+court;2182;0x000F74CC;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+court;2184;0x000F74F8;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+court;2186;0x000F7524;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme+collision
+court;2189;0x000F7550;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+court;2191;0x000F757C;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+court;2193;0x000F75A8;1x12 Open Cream;1x12 OpBck G12;1x12 Open Back G12M-65;renomme
+court;2195;0x000F75D4;1x12 Open Cast;1x12 OpBck EVM;1x12 Open Back EVM12L;renomme
+court;2197;0x000F7600;Dark Dove Fuzz;EHX Russ Big Muf;EHX Russian Big Muff;renomme
+court;2199;0x000F762C;Dynamic Bloom;Dynamic Bloom;;sans_correspondance
+court;2207;0x000F7658;Prize Drive;Nobels ODR1;Nobels ODR-1;renomme
+court;2214;0x000F7684;Feedbacker;Feedbacker;;sans_correspondance
+court;2268;0x000F76B0;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+court;2270;0x000F76DC;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+court;2272;0x000F7708;4x12 Greenback30;4x12 Mrshll G12;4x12 Marshall G12H-30;renomme+collision
+court;2274;0x000F7734;Regal Bass DI;Noble Preamp DI;Noble Preamp bass DI;renomme
+court;2278;0x000F7760;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+court;2285;0x000F778C;Nonlinear;Nonlinear;;sans_correspondance
+court;2294;0x000F77B8;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+court;2296;0x000F77E4;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+court;2299;0x000F7810;2x15 US Dripman;2x15 Fnd BssD130;2x15 Fender Bassman D130;renomme
+court;2302;0x000F783C;1x12 Cali IV;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme+collision
+court;2305;0x000F7868;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+court;2307;0x000F7894;Teardrop Bass Q;Dunlop 105Q BWah;Dunlop 105Q Bass Wah;renomme
+court;2314;0x000F78C0;4x10 US Super;Fnd Super Reverb;Fender Super Reverb;renomme
+court;2317;0x000F78EC;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+court;2319;0x000F7918;4x12 Cartog Guv;Cartographer Guv;Cartographer (Guv);renomme
+court;2321;0x000F7944;4x12 Cartog C90;Cartographer C90;Cartographer (C90);renomme
+court;2330;0x000F7970;Chorus;Chorus;;sans_correspondance
+court;2333;0x000F799C;'63 Spring;'63 Spring;;sans_correspondance
+court;2335;0x000F79C8;Cave;Cave;;sans_correspondance
+court;2337;0x000F79F4;Hall;Hall;;sans_correspondance
+court;2339;0x000F7A20;Octo;Octo;;sans_correspondance
+court;2341;0x000F7A4C;Plate;Plate;;sans_correspondance
+court;2343;0x000F7A78;Room;Room;;sans_correspondance
+court;2345;0x000F7AA4;Particle Verb;Particle Verb;;sans_correspondance
+court;2352;0x000F7AD0;Ping Pong;Ping Pong;;sans_correspondance
+court;2356;0x000F7AFC;Hard Gate;Hard Gate;;sans_correspondance
+court;2357;0x000F7B28;Noise Gate;Noise Gate;;sans_correspondance
+court;2358;0x000F7B54;Pan;Pan;;sans_correspondance
+court;2365;0x000F7B80;Volume Pedal;Volume Pedal;;sans_correspondance
+court;2366;0x000F7BAC;Parametric;Parametric;;sans_correspondance
+court;2367;0x000F7BD8;10 Band Graphic;MXR 10Band EQ;MXR 10-Band Graphic EQ;renomme
+court;2368;0x000F7C04;Megaphone;Megaphone;;sans_correspondance
+court;2370;0x000F7C30;3 OSC Synth;3 OSC Synth;;sans_correspondance
+court;2477;0x000F7C5C;Send 1/2;Send 1/2;;sans_correspondance
+court;2481;0x000F7C88;Send 3/4;Send 3/4;;sans_correspondance
+court;2483;0x000F7CB4;Return 1/2;Return 1/2;;sans_correspondance
+court;2487;0x000F7CE0;Return 3/4;Return 3/4;;sans_correspondance
+court;2489;0x000F7D0C;FX Loop 1/2;FX Loop 1/2;;sans_correspondance
+court;2491;0x000F7D38;FX Loop 3/4;FX Loop 3/4;;sans_correspondance
+court;2493;0x000F7D64;Simple EQ;Simple EQ;;sans_correspondance
+court;2494;0x000F7D90;Gain;Gain;;sans_correspondance
+court;2495;0x000F7DBC;Chamber;Chamber;;sans_correspondance
+court;2497;0x000F7DE8;Echo;Echo;;sans_correspondance
+court;2498;0x000F7E14;Tile;Tile;;sans_correspondance
+court;2500;0x000F7E40;Low and High Cut;Low and High Cut;;sans_correspondance
+court;2501;0x000F7E6C;Ducking;Ducking;;sans_correspondance
+court;2502;0x000F7E98;Transistor Tape;Maestro Echo EP3;Maestro Echoplex EP-3;renomme+collision
+court;2503;0x000F7EC4;Industrial Fuzz;ZVex FuzzFactory;Z.Vex Fuzz Factory;renomme
+court;2504;0x000F7EF0;Hedgehog D9;MAXON SD9;MAXON SD9 SonicDistortion;renomme
+court;2505;0x000F7F1C;Valve Driver;Chand TubeDriver;Chandler Tube Driver;renomme+collision
+court;2506;0x000F7F48;60s Bias Trem;Vox AC15 Tremolo;Vox AC-15 Tremolo;renomme
+court;2507;0x000F7F74;Optical Trem;Fnd Tremolo;Fender Optical Tremolo;renomme
+court;2508;0x000F7FA0;Ubiquitous Vibe;Shinei UniVibe;Shin-ei Uni-Vibe;renomme+collision
+court;2509;0x000F7FCC;Multitap 6;Multitap 6;;sans_correspondance
+court;2577;0x000F7FF8;Ducked Delay;TC Elec 2290;TC Electronic 2290;renomme+collision
+court;2578;0x000F8024;Teardrop 310;CryBaby Fslm310;Dunlop Cry Baby Fasel;renomme
+court;2579;0x000F8050;UK Wah 846;Vox V846;Vox V846;renomme
+court;2580;0x000F807C;Twin Harmony;Eventd TwinH3000;Twin Harmony Event H3000;renomme
+court;2583;0x000F80A8;Pitch Wham;Digitech Whammy;Digitech Whammy;renomme
+court;2584;0x000F80D4;Mutant Filter;MuTron III;Musitronics Mu-Tron III;renomme
+court;2585;0x000F8100;Mystery Filter;Korg A3;Korg A3;renomme
+court;2586;0x000F812C;122 Rotary;Leslie 122;Leslie 122;renomme
+court;2601;0x000F8158;145 Rotary;Leslie 145;Leslie 145;renomme+collision
+court;2603;0x000F8184;Vibe Rotary;Fnd Vibratone;Fender Vibratone;renomme+collision
+court;2605;0x000F81B0;Pitch Ring Mod;Pitch Ring Mod;;sans_correspondance
+court;2626;0x000F81DC;AM Ring Mod;AM Ring Mod;;sans_correspondance
+court;2627;0x000F8208;Script Mod Phase;Script Mod Phase;;sans_correspondance
+court;2628;0x000F8234;Courtesan Flange;EHX DX EM;EHX Deluxe EM;renomme
+court;2629;0x000F8260;Gray Flanger;MXR 117 Flanger;MXR 117 Flanger;renomme
+court;2630;0x000F828C;Harmonic Flanger;A/DA Flanger;A/DA Flanger;renomme+collision
+court;2631;0x000F82B8;Trinity Chorus;Dytron Tri Chor;Dytronics Tri-Stereo;renomme+collision
+court;2655;0x000F82E4;70s Chorus;BOSS CE1;BOSS CE-1;renomme+collision
+court;2659;0x000F8310;Bubble Vibrato;BOSS VB2 Vibr;BOSS VB-2 Vibrato;renomme
+court;2660;0x000F833C;Sweep Echo;Sweep Echo;;sans_correspondance
+court;2663;0x000F8368;Harmony Delay;Harmony Delay;;sans_correspondance
+court;2690;0x000F8394;Multitap 4;Multitap 4;;sans_correspondance
+court;2692;0x000F83C0;Mod/Chorus Echo;Mod/Chorus Echo;;sans_correspondance
+court;2693;0x000F83EC;Simple Delay;Simple Delay;;sans_correspondance
+court;2694;0x000F8418;Adriatic Delay;BOSS DM2 mod;BOSS DM-2 (Adrian mod);renomme
+court;2696;0x000F8444;Bucket Brigade;BOSS DM2;BOSS DM-2;renomme+collision
+court;2697;0x000F8470;Elephant Man;EHX DX MemoryMan;EHX Deluxe Memory Man;renomme+collision
+court;2698;0x000F849C;Deluxe Comp;Deluxe Comp;;sans_correspondance
+court;2699;0x000F84C8;LA Studio Comp;Teletronix LA2A;Teletronix LA-2A;renomme+collision
+court;2700;0x000F84F4;Red Squeeze;MXR Dyna Comp;MXR Dyna Comp;renomme+collision
+court;2701;0x000F8520;Triangle Fuzz;EHX Big Muff Pi;EHX Big Muff Pi;renomme+collision
+court;2702;0x000F854C;Minotaur;Klon Centaur;Klon Centaur;renomme
+court;2703;0x000F8578;Compulsive Drive;Fulltone OCD;Fulltone OCD;renomme
+court;2704;0x000F85A4;Top Secret OD;DOD OD250;DOD OD-250;renomme
+court;2705;0x000F85D0;Vermin Dist;Pro Co RAT;Pro Co RAT;renomme
+court;2706;0x000F85FC;Arbitrator Fuzz;Arbiter FuzzFace;Arbiter FuzzFace;renomme+collision
+court;2707;0x000F8628;Tycoctavia Fuzz;Tyco Octavia;Tycobrahe Octavia;renomme+collision
+court;2708;0x000F8654;Scream 808;Ibanez TS808;Ibanez TS808 TubeScreamer;renomme
+court;2709;0x000F8680;Spring;Spring;;sans_correspondance
+court;2711;0x000F86AC;Chrome Custom;Modded Vox V847;Modded Vox V847;renomme
+court;2712;0x000F86D8;Chrome;Vox V847;Vox V847;renomme
+court;2713;0x000F8704;Colorful;Colorsnd WahFuzz;Colorsound Wah-fuzz;renomme
+court;2714;0x000F8730;Conductor;Maestro Bmrg;Maestro Boomerang;renomme
+court;2715;0x000F875C;Fassel;CryBaby Super;Dunlop Cry Baby Super;renomme
+court;2716;0x000F8788;Throaty;RMC Real McCoy 1;RMC Real McCoy 1;renomme
+court;2717;0x000F87B4;Vetta Wah;Vetta Wah;;sans_correspondance
+court;2718;0x000F87E0;Weeper;Arbiter Cry Baby;Arbiter Cry Baby;renomme
+court;2719;0x000F880C;Reverse Delay;Reverse Delay;;sans_correspondance
+court;2720;0x000F8838;Dual Delay;Dual Delay;;sans_correspondance
+court;2741;0x000F8864;Bitcrusher;Bitcrusher;;sans_correspondance
+court;2742;0x000F8890;Tremolo/Autopan;BOSS PN2;BOSS PN-2;renomme
+court;2744;0x000F88BC;KWB;KW Bunny Disto;Kowloon Walled BunnyDisto;renomme
+court;2745;0x000F88E8;Dynamix Flanger;Dynamix Flanger;;sans_correspondance
+court;2749;0x000F8914;Deluxe Phaser;Deluxe Phaser;;sans_correspondance
+court;2750;0x000F8940;Teemah!;Timmy Overdrive;Cochrane Timmy Overdrive;renomme
+court;2751;0x000F896C;Autofilter;Autofilter;;sans_correspondance
+court;2752;0x000F8998;Dual Pitch;Dual Pitch;;sans_correspondance
+court;2757;0x000F89C4;Simple Pitch;Simple Pitch;;sans_correspondance
+court;2760;0x000F89F0;Harmonic Tremolo;Harmonic Tremolo;;sans_correspondance
+court;2761;0x000F8A1C;Wringer Fuzz;BOSS FZ2 (mod);BOSS FZ-2 (Garbage mod);renomme+collision
+court;2763;0x000F8A48;Vintage Digital;Vintage Digital;;sans_correspondance
+court;2764;0x000F8A74;Cali Q Graphic;MESA MIV GraphEQ;MESA/Boogie MkIV GraphEQ;renomme
+court;2765;0x000F8AA0;Vintage Digital;Vintage Digital;;sans_correspondance
+court;2766;0x000F8ACC;Pitch Echo;Pitch Echo;;sans_correspondance
+court;2767;0x000F8AF8;Stupor OD;BOSS SD1 Ovrd;BOSS SD-1 Overdrive;renomme
+court;2768;0x000F8B24;Vintage Swell;Vintage Swell;;sans_correspondance
+court;2769;0x000F8B50;Adriatic Swell;Adriatic Swell;;sans_correspondance
+court;2770;0x000F8B7C;Obsidian 7000;DarkglssMicrotub;Darkglass Elect Microtube;renomme
+court;2771;0x000F8BA8;Autoswell;Autoswell;;sans_correspondance
+court;2772;0x000F8BD4;4 OSC Generator;4 OSC Generator;;sans_correspondance
+court;2789;0x000F8C00;3-Band Comp;3-Band Comp;;sans_correspondance
+court;2795;0x000F8C2C;Clawthorn Drive;Battering Ram;Wounded Paw Battering Ram;renomme
+court;2796;0x000F8C58;PlastiChorus;Arion SCHZ mod;Arion SCH-Z (modded);renomme
+court;2797;0x000F8C84;3 Note Generator;3 Note Generator;;sans_correspondance
+court;2798;0x000F8CB0;Thrifter Fuzz;Thrifter Fuzz;;sans_correspondance
+court;2799;0x000F8CDC;Stereo Width;Stereo Width;;sans_correspondance
+court;2808;0x000F8D08;Kinky Boost;Xotic EP Booster;Xotic EP Booster;renomme
+court;2809;0x000F8D34;Double Take;Double Take;;sans_correspondance
+court;2812;0x000F8D60;Cosmos Echo;Roland SpaceEcho;Roland RE-201 Space Echo;renomme+collision
+court;2813;0x000F8D8C;Bleat Chop Trem;Lightfoot Goatke;Lightfoot Labs Goatkeeper;renomme
+court;2814;0x000F8DB8;Script Phase;MXR Phase 90;MXR Phase 90 (script);renomme+collision
+court;2816;0x000F8DE4;Ring Modulator;Ring Modulator;;sans_correspondance
+court;2820;0x000F8E10;Panner;Panner;;sans_correspondance
+court;2823;0x000F8E3C;Opto Tremolo;1964 Fend Dx Tr;1964 Fender Deluxe Reverb;renomme
+court;2825;0x000F8E68;Pattern Tremolo;Pattern Tremolo;;sans_correspondance
+court;2827;0x000F8E94;Barberpole;Barberpole;;sans_correspondance
+court;2829;0x000F8EC0;Frequency Shift;Frequency Shift;;sans_correspondance
+court;2832;0x000F8EEC;Tron Up;Leg MuTron3 Up;Legacy Mu-Tron III (up);renomme
+court;2834;0x000F8F18;Tron Down;Leg MuTron3 Down;Legacy Mu-Tron III (down);renomme
+court;2836;0x000F8F44;Throbber;Electrix Fltr F;Electrix Filter Factory;renomme
+court;2841;0x000F8F70;Spin Cycle;Anderton AntiWah;Anderton's Wah/Anti-Wah;renomme
+court;2844;0x000F8F9C;Slow Filter;Slow Filter;;sans_correspondance
+court;2846;0x000F8FC8;Seeker;Z Vex Seek Wah;Z Vex Seek Wah;renomme
+court;2856;0x000F8FF4;Q Filter;Q Filter;;sans_correspondance
+court;2858;0x000F9020;Obi Wah;Oberheim vContrl;Oberheim V-Control Filter;renomme
+court;2860;0x000F904C;Comet Trails;Comet Trails;;sans_correspondance
+court;2862;0x000F9078;Echo Platter;Binson EchoRec;Binson EchoRec;renomme
+court;2865;0x000F90A4;Sweep Echo;Sweep Echo;;sans_correspondance
+court;2866;0x000F90D0;Tape Echo;Maestro Echo EP3;Maestro Echoplex EP-3;renomme+collision
+court;2868;0x000F90FC;Tube Echo;Maestro Echo EP1;Maestro Echoplex EP-1;renomme
+court;2870;0x000F9128;Ping Pong;Ping Pong;;sans_correspondance
+court;2871;0x000F9154;Multi-Head;Roland SpaceEcho;Roland RE-101 Space Echo;renomme+collision
+court;2897;0x000F9180;Low Res;Low Res;;sans_correspondance
+court;2901;0x000F91AC;Dynamic;TC Elec 2290;TC Electronic 2290;renomme+collision
+court;2903;0x000F91D8;Digital;Digital;;sans_correspondance
+court;2905;0x000F9204;Dig w/Mod;Dig w/Mod;;sans_correspondance
+court;2907;0x000F9230;Stereo;Stereo;;sans_correspondance
+court;2916;0x000F925C;Auto-Volume Echo;Auto-Volume Echo;;sans_correspondance
+court;2921;0x000F9288;Analog Echo;BOSS DM2;BOSS DM-2;renomme+collision
+court;2923;0x000F92B4;Analog w/Mod;EHX DX MemoryMan;EHX Deluxe Memory Man;renomme+collision
+court;2925;0x000F92E0;Bias Tremolo;1960 Vox AC15 Tr;1960 Vox AC-15 Tremolo;renomme
+court;2927;0x000F930C;Tri Chorus;Dytron Tri Chor;Dytronics Tri-Stereo;renomme+collision
+court;2935;0x000F9338;Phaser;MXR Phase 90;MXR Phase 90;renomme+collision
+court;2947;0x000F9364;Analog Flanger;MXR Flanger;MXR Flanger Inspired;renomme+collision
+court;2949;0x000F9390;Dual Phaser;MuTron BiPhase;Mu-Tron Bi-Phase;renomme
+court;2951;0x000F93BC;Rotary Drum;Fnd Vibratone;Fender Vibratone;renomme+collision
+court;2953;0x000F93E8;Rotary Drum/Horn;Leslie 145;Leslie 145;renomme+collision
+court;2959;0x000F9414;Panned Phaser;Ibanez FlyingPan;Ibanez Flying Pan;renomme
+court;2965;0x000F9440;Dimension;Roland Dimen D;Roland Dimension D;renomme
+court;2977;0x000F946C;80A Flanger;A/DA Flanger;A/DA Flanger;renomme+collision
+court;2979;0x000F9498;AC Flanger;MXR Flanger;MXR Flanger;renomme+collision
+court;2982;0x000F94C4;Jet Flanger;A/DA Flanger;A/DA Flanger;renomme+collision
+court;2984;0x000F94F0;Kinky Comp;Xotic SP Comp;Xotic SP Compressor;renomme
+court;2985;0x000F951C;Searchlights;Searchlights;;sans_correspondance
+court;2986;0x000F9548;Glitz;Glitz;;sans_correspondance
+court;2987;0x000F9574;Multi Pass;Multi Pass;;sans_correspondance
+court;2988;0x000F95A0;Plateaux;Plateaux;;sans_correspondance
+court;2989;0x000F95CC;Double Tank;Double Tank;;sans_correspondance
+court;2990;0x000F95F8;Analog Chorus;BOSS CE1;BOSS CE-1;renomme+collision
+court;2994;0x000F9624;Ganymede;Ganymede;;sans_correspondance
+court;2995;0x000F9650;Deranged Master;Rangemaster TB;Dallas Rangemaster TB;renomme
+court;2996;0x000F967C;Deez One Vintage;BOSS DS1 (MIJ);BOSS DS-1 (MIJ);renomme
+court;2997;0x000F96A8;Deez One Mod;BOSS DS1 Keeley;BOSS DS-1 (Keeley mod);renomme
+court;2998;0x000F96D4;Dhyana Drive;Hermida Zendrive;Hermida Zendrive;renomme
+court;2999;0x000F9700;Ampeg Scrambler;Ampeg Bass Ovrd;Ampeg Scrambler Bass Over;renomme
+court;3000;0x000F972C;Tilt;Tilt;;sans_correspondance
+court;3001;0x000F9758;Low/High Shelf;Low/High Shelf;;sans_correspondance
+court;3002;0x000F9784;Asheville Pattrn;MF105M MuRF;Moogerfooger MF-105M MuRF;renomme
+court;3003;0x000F97B0;ZeroAmp Bass DI;Tech21 SansAmp;Tech21 SansAmp BassDriver;renomme
+court;3004;0x000F97DC;Tone Sovereign;AnlgKingOfToneV4;Analogman King of Tone V4;renomme
+court;3005;0x000F9808;Heir Apparent;AnlgPrinceOfTone;Analogman Prince of Tone;renomme
+court;3006;0x000F9834;Xenomorph Fuzz;HarmonicAntagnzr;Subdecay Harmo Antagnzr;renomme
+court;3007;0x000F9860;Alpaca Rouge;WayHuge RedLlama;Way Huge Red Llama;renomme
+court;3008;0x000F988C;Pebble Phaser;EHX SmallStonePh;EHX Small Stone phaser;renomme
+court;3009;0x000F98B8;Rochester Comp;Ashly CLX52 mod;Ashly CLX-52 Sheehan mod;renomme
+court;3010;0x000F98E4;Legendary Drive;Carvin Legacy Dr;Carvin VLD1 Legacy Drive;renomme
+court;3011;0x000F9910;Bighorn Fuzz;1973 Big Muff Pi;1973 EHX Big Muff Pi;renomme
+court;3012;0x000F993C;Acoustic Sim;BOSS AC2 AcSim;BOSS AC-2 Acoustic Simul;renomme
+court;3013;0x000F9968;Glitch Delay;Glitch Delay;;sans_correspondance
+court;3014;0x000F9994;Stereo Imager;Stereo Imager;;sans_correspondance
+court;3021;0x000F99C0;Transient Shaper;Transient Shaper;;sans_correspondance
+court;3022;0x000F99EC;Horizon Drive;Hzn Precis Drv;Horizon Precision Drive;renomme
+court;3023;0x000F9A18;Swedish Chainsaw;BOSS HM2 Disto;BOSS HM-2 Distortion;renomme
+court;3024;0x000F9A44;Ballistic Fuzz;Euth ICBM Fuzz;Euthymia ICBM fuzz;renomme
+court;3025;0x000F9A70;Pocket Fuzz;Jdn BossTone Fuz;Jordan Boss Tone fuzz;renomme
+court;3026;0x000F9A9C;Horizon Gate;Hzn Gate Circuit;Horizon Gate Circuit;renomme
+court;3028;0x000F9AC8;HX Room;HX Room;;sans_correspondance
+court;3053;0x000F9AF4;Dynamic Hall;Dynamic Hall;;sans_correspondance
+court;3054;0x000F9B20;Euclidean Delay;Euclidean Delay;;sans_correspondance
+court;3055;0x000F9B4C;Hot Springs;Hot Springs;;sans_correspondance
+court;3056;0x000F9B78;Glitch Delay;Glitch Delay;;sans_correspondance
+court;3058;0x000F9BA4;Retro Reel;Retro Reel;;sans_correspondance
+court;3059;0x000F9BD0;Ratatouille Dist;1984 Pro Co RAT;1984 Pro Co RAT;renomme
+court;3060;0x000F9BFC;Heliosphere;Heliosphere;;sans_correspondance
+court;3061;0x000F9C28;Crisscross;Crisscross;;sans_correspondance
+court;3068;0x000F9C54;ADT;ADT;;sans_correspondance
+court;3078;0x000F9C80;Tesselator;Tesselator;;sans_correspondance
+court;3080;0x000F9CAC;Dynamic Plate;Dynamic Plate;;sans_correspondance
+court;3081;0x000F9CD8;Shimmer;Shimmer;;sans_correspondance
+court;3082;0x000F9D04;Ratchet;Ratchet;;sans_correspondance
+court;3083;0x000F9D30;Ampeg Liquifier;Ampeg Liquifier;;sans_correspondance
+court;3084;0x000F9D5C;Ampeg Opto Comp;Ampeg Opto Comp;;sans_correspondance
+court;3085;0x000F9D88;Dynamic Room;Dynamic Room;;sans_correspondance
+court;3086;0x000F9DB4;Sweeper;Sweeper;;sans_correspondance
+court;3087;0x000F9DE0;Vital Dist;Erthqukr Lif Dst;Earthquaker Life (Dist);renomme
+court;3088;0x000F9E0C;Vital Boost;Erthqukr Lif Bst;Earthquaker Life (Boost);renomme
+court;3089;0x000F9E38;Pillars;Earthqukr Plumes;Earthquaker Plumes;renomme
+court;3090;0x000F9E64;FlexoVibe;FlexoVibe;;sans_correspondance
+court;3093;0x000F9E90;4-Voice Chorus;4-Voice Chorus;;sans_correspondance
+court;3094;0x000F9EBC;IR;IR;;sans_correspondance
+court;3134;0x000F9EE8;Dynamic Ambience;Dynamic Ambience;;sans_correspondance
+court;3135;0x000F9F14;Boctaver;BOSS OC2 Octaver;BOSS OC-2 Octaver;renomme
+court;3136;0x000F9F40;Nonlinear;Nonlinear;;sans_correspondance
+court;3137;0x000F9F6C;Triple Rotary;Yamaha Rotry Spk;Yamaha RA-200 Rotary Spk;renomme
+court;3156;0x000F9F98;Dark Dove Fuzz;EHX Russ Big Muf;EHX Russian Big Muff;renomme
+court;3157;0x000F9FC4;Dynamic Bloom;Dynamic Bloom;;sans_correspondance
+court;3158;0x000F9FF0;Prize Drive;Nobels ODR1;Nobels ODR-1;renomme
+court;3159;0x000FA01C;Regal Bass DI;Noble Preamp DI;Noble Preamp bass DI;renomme
+court;3160;0x000FA048;Teardrop Bass Q;Dunlop 105Q BWah;Dunlop 105Q Bass Wah;renomme
+court;3179;0x000FA074;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+court;3184;0x000FA0A0;1x12 Celest 12H;1x12 Div13 G12;1x12 Div13 JRT 9/15 G12;renomme
+court;3186;0x000FA0CC;1x12 Field Coil;1x12 Gibs EH185;1x12 Gibson EH185;renomme
+court;3188;0x000FA0F8;1x12 Lead 80;1x12 Bogner Shiv;1x12 Bogner Shiva CL80;renomme
+court;3190;0x000FA124;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+court;3191;0x000FA150;1x15 Tuck n' Go;1x15 Ampeg B15;1x15 Ampeg B-15;renomme+collision
+court;3193;0x000FA17C;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+court;3194;0x000FA1A8;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+court;3195;0x000FA1D4;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+court;3196;0x000FA200;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+court;3197;0x000FA22C;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+court;3198;0x000FA258;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+court;3199;0x000FA284;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+court;3200;0x000FA2B0;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+court;3201;0x000FA2DC;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+court;3202;0x000FA308;4x10 Rhino;4x10 Ampeg SVT;4x10 Ampeg SVT 410HLF;renomme
+court;3204;0x000FA334;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+court;3205;0x000FA360;4x12 1960 T75;4x12 Mrshll 1960;4x12 Marshall 1960 AT75;renomme+collision
+court;3207;0x000FA38C;4x12 Blackback30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme+collision
+court;3209;0x000FA3B8;4X12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+court;3211;0x000FA3E4;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme+collision
+court;3212;0x000FA410;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+court;3213;0x000FA43C;4x12 Mandarin EM;4x12 Orange;4x12 Orange Eminence;renomme+collision
+court;3215;0x000FA468;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+court;3216;0x000FA494;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+court;3217;0x000FA4C0;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+court;3218;0x000FA4EC;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+court;3219;0x000FA518;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+court;3220;0x000FA544;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+court;3221;0x000FA570;8x10 SV Beast;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme+collision
+court;3223;0x000FA59C;4x12 SoloLead EM;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme+collision
+court;3224;0x000FA5C8;4x12 SoloLead EM;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme+collision
+court;3225;0x000FA5F4;4x12 SoloLead EM;1x12 Sunn Colis;1x12 Sunn Coliseum;renomme
+court;3226;0x000FA620;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+court;3227;0x000FA64C;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+court;3228;0x000FA678;4x12 SoloLead EM;1x18 Sunn Colis;1x18 Sunn Coliseum;renomme
+court;3229;0x000FA6A4;1x18 Woody Blue;1x18 Acstic 360;1x18 Acoustic 360;renomme
+court;3231;0x000FA6D0;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+court;3232;0x000FA6FC;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+court;3233;0x000FA728;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+court;3234;0x000FA754;1x12 US Princess;1x12 Fnd Pri Blu;1x12 Fender Princeton Blu;renomme
+court;3239;0x000FA780;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+court;3241;0x000FA7AC;1x15 Ampeg B15;1x15 Ampeg B15;1x15 Ampeg B-15;identique+collision
+court;3242;0x000FA7D8;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+court;3243;0x000FA804;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+court;3244;0x000FA830;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+court;3245;0x000FA85C;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+court;3246;0x000FA888;4x12 Brit V30;4x12 Mrshall V30;4x12 Marshall 1960AV V30;renomme
+court;3247;0x000FA8B4;4x12 Blckbck H30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme+collision
+court;3248;0x000FA8E0;4x12 Mandarin;4x12 Orange;4x12 Orange Eminence;renomme+collision
+court;3249;0x000FA90C;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+court;3250;0x000FA938;4x12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+court;3251;0x000FA964;4x12 1960A T75;4x12 Mrshll 1960;4x12 Marshall 1960A T75;renomme+collision
+court;3252;0x000FA990;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+court;3253;0x000FA9BC;4x12 MOON T75;4x12 Sunn w/G75T;4x12 Sunn Cab w/G75T;renomme
+court;3254;0x000FA9E8;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+court;3255;0x000FAA14;8x10 SVT AV;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme+collision
+court;3256;0x000FAA40;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+court;3257;0x000FAA6C;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+court;3258;0x000FAA98;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+court;3259;0x000FAAC4;4x10 Garden;4x10 Eden D410;4x10 Eden D410XLT;renomme
+court;3260;0x000FAAF0;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+court;3261;0x000FAB1C;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+court;3262;0x000FAB48;2x12 Mandarin;2x12 Orange V30;2x12 Orange PPC212 V30;renomme
+court;3263;0x000FAB74;1x12 Cali EXT;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme+collision
+court;3264;0x000FABA0;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+court;3265;0x000FABCC;1x12 Epicenter;1x12 Epifa Ulite;1x12 Epifani Ultralight;renomme
+court;3266;0x000FABF8;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme+collision
+court;3267;0x000FAC24;4x10 Ampeg Pro;4x10 Ampeg PR410;4x10 Ampeg PR-410HLF;renomme
+court;3268;0x000FAC50;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+court;3269;0x000FAC7C;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+court;3270;0x000FACA8;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+court;3271;0x000FACD4;1x12 Open Cream;1x12 OpBck G12;1x12 Open Back G12M-65;renomme
+court;3272;0x000FAD00;1x12 Open Cast;1x12 OpBck EVM;1x12 Open Back EVM12L;renomme
+court;3273;0x000FAD2C;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+court;3274;0x000FAD58;4x12 Greenback30;4x12 Mrshll G12;4x12 Marshall G12H-30;renomme+collision
+court;3275;0x000FAD84;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+court;3276;0x000FADB0;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+court;3277;0x000FADDC;1x12 Cali IV;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme+collision
+court;3278;0x000FAE08;2x15 US Dripman;2x15 Fnd BssD130;2x15 Fender Bassman D130;renomme
+court;3279;0x000FAE34;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+court;3280;0x000FAE60;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+court;3281;0x000FAE8C;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+court;3282;0x000FAEB8;4x10 US Super;Fnd Super Reverb;Fender Super Reverb;renomme
+court;3283;0x000FAEE4;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+court;3284;0x000FAF10;4x12 Cartog C90;Cartographer C90;Cartographer (C90);renomme
+court;3285;0x000FAF3C;4x12 Cartog Guv;Cartographer Guv;Cartographer (Guv);renomme
+court;3290;0x000FAF68;Studio Tube Pre;Requisite Y7;Requisite Y7 mic preamp;renomme
+court;3303;0x000FAF94;WhoWatt 100;Hiwatt DR103;Hiwatt DR-103 Brill;renomme
+court;3321;0x000FAFC0;WhoWatt 100;Hiwatt DR103;Hiwatt DR-103 Brill;renomme
+court;3322;0x000FAFEC;US Small Tweed;Fnd Champ;Fender Champ;renomme
+court;3324;0x000FB018;US Small Tweed;Fnd Champ;Fender Champ;renomme
+court;3325;0x000FB044;US Double Vib;Fnd Twin Rev Vib;Fender Twin Reverb (Vib);renomme
+court;3327;0x000FB070;US Double Vib;Fnd Twin Rev Vib;Fender Twin Reverb (Vib);renomme
+court;3328;0x000FB09C;US Double Nrm;Fnd Twin Rev Nrm;Fender Twin Reverb (Nrm);renomme
+court;3330;0x000FB0C8;US Double Nrm;Fnd Twin Rev Nrm;Fender Twin Reverb (Nrm);renomme
+court;3331;0x000FB0F4;US Deluxe Vib;Fnd DX Rev Vib;Fender Deluxe Rev (Vib);renomme
+court;3333;0x000FB120;US Deluxe Vib;Fnd DX Rev Vib;Fender Deluxe Rev (Vib);renomme
+court;3334;0x000FB14C;US Deluxe Nrm;Fnd DX Rev Nrm;Fender Deluxe Rev (Nrm);renomme
+court;3336;0x000FB178;US Deluxe Nrm;Fnd DX Rev Nrm;Fender Deluxe Rev (Nrm);renomme
+court;3337;0x000FB1A4;Tweed Blues Brt;Fnd Bassman Brt;Fender Bassman (Brt);renomme
+court;3339;0x000FB1D0;Tweed Blues Nrm;Fnd Bassman Nrm;Fender Bassman (Nrm);renomme
+court;3341;0x000FB1FC;Tweed Blues Brt;Fnd Bassman Brt;Fender Bassman (Brt);renomme
+court;3342;0x000FB228;Tweed Blues Nrm;Fnd Bassman Nrm;Fender Bassman (Nrm);renomme
+court;3343;0x000FB254;Ampeg B-15NF;Ampeg B15NF Pflx;Ampeg B-15NF Portaflex;renomme
+court;3352;0x000FB280;Ampeg B-15NF;Ampeg B15NF Pflx;Ampeg B-15NF Portaflex;renomme
+court;3353;0x000FB2AC;Stone Age 185;Gibson EH185;Gibson EH-185;renomme
+court;3355;0x000FB2D8;Stone Age 185;Gibson EH185;Gibson EH-185;renomme
+court;3356;0x000FB304;Soup Pro;Supro S6616;Supro S6616;renomme
+court;3358;0x000FB330;Soup Pro;Supro S6616;Supro S6616;renomme
+court;3359;0x000FB35C;Solo Lead OD;Sold SLO100 OD;Soldano SLO-100 (OD);renomme
+court;3361;0x000FB388;Solo Lead OD;Sold SLO100 OD;Soldano SLO-100 (OD);renomme
+court;3362;0x000FB3B4;Solo Lead Clean;Sold SLO100 CL;Soldano SLO-100 (Clean);renomme
+court;3364;0x000FB3E0;Solo Lead Crunch;Sold SLO100 CR;Soldano SLO-100 (Crunch);renomme
+court;3366;0x000FB40C;Solo Lead Clean;Sold SLO100 CL;Soldano SLO-100 (Clean);renomme
+court;3367;0x000FB438;Solo Lead Crunch;Sold SLO100 CR;Soldano SLO-100 (Crunch);renomme
+court;3369;0x000FB464;Ampeg SVT Brt;Ampeg SVT Brt;Ampeg SVT (Brt);identique
+court;3374;0x000FB490;Ampeg SVT Nrm;Ampeg SVT Nrm;Ampeg SVT (Nrm);identique
+court;3376;0x000FB4BC;Ampeg SVT Brt;Ampeg SVT Brt;Ampeg SVT (Brt);identique
+court;3377;0x000FB4E8;Ampeg SVT Nrm;Ampeg SVT Nrm;Ampeg SVT (Nrm);identique
+court;3378;0x000FB514;PV Panama;Peavey 5150;Peavey 5150;renomme
+court;3381;0x000FB540;PV Panama;Peavey 5150;Peavey 5150;renomme
+court;3382;0x000FB56C;Mandarin 80;Orange OR80;Orange OR80;renomme
+court;3386;0x000FB598;Mandarin 80;Orange OR80;Orange OR80;renomme
+court;3387;0x000FB5C4;Mail Order Twin;Silvertone 1484;Silvertone 1484;renomme
+court;3389;0x000FB5F0;Mail Order Twin;Silvertone 1484;Silvertone 1484;renomme
+court;3390;0x000FB61C;Line 6 Epic;Line 6 Epic;;sans_correspondance
+court;3392;0x000FB648;Line 6 Epic;Line 6 Epic;;sans_correspondance
+court;3393;0x000FB674;Line 6 Elektrik;Line 6 Elektrik;;sans_correspondance
+court;3395;0x000FB6A0;Line 6 Elektrik;Line 6 Elektrik;;sans_correspondance
+court;3396;0x000FB6CC;Line 6 Doom;Line 6 Doom;;sans_correspondance
+court;3399;0x000FB6F8;Line 6 Doom;Line 6 Doom;;sans_correspondance
+court;3400;0x000FB724;Jazz Rivet 120;Roland JC120;Roland JC-120 Jazz Chorus;renomme
+court;3402;0x000FB750;Jazz Rivet 120;Roland JC120;Roland JC-120 Jazz Chorus;renomme
+court;3403;0x000FB77C;Interstate Zed;Dr Z Route 66;Dr Z Route 66;renomme
+court;3405;0x000FB7A8;Interstate Zed;Dr Z Route 66;Dr Z Route 66;renomme
+court;3406;0x000FB7D4;German Ubersonic;Bogner Uberschll;Bogner Uberschall;renomme
+court;3408;0x000FB800;German Ubersonic;Bogner Uberschll;Bogner Uberschall;renomme
+court;3409;0x000FB82C;German Mahadeva;Bogner Shiva;Bogner Shiva;renomme
+court;3411;0x000FB858;German Mahadeva;Bogner Shiva;Bogner Shiva;renomme
+court;3412;0x000FB884;G Cougar 800;Gallien GK 800RB;Gallien-Krueger GK 800RB;renomme
+court;3414;0x000FB8B0;G Cougar 800;Gallien GK 800RB;Gallien-Krueger GK 800RB;renomme
+court;3415;0x000FB8DC;Essex A30;Vox AC30 TP;Vox AC-30 with top boost;renomme
+court;3418;0x000FB908;Essex A30;Vox AC30 TP;Vox AC-30 with top boost;renomme
+court;3419;0x000FB934;Essex A15;Vox AC15;Vox AC-15;renomme
+court;3421;0x000FB960;Essex A15;Vox AC15;Vox AC-15;renomme
+court;3422;0x000FB98C;Divided Duo;Div13 JRT 9/15;Div13 JRT 9/15;renomme
+court;3427;0x000FB9B8;Divided Duo;Div13 JRT 9/15;Div13 JRT 9/15;renomme
+court;3432;0x000FB9E4;Cali Rectifire;MBgie Dual Rect;MESABoogie Dual Rectifier;renomme
+court;3434;0x000FBA10;Cali Rectifire;MBgie Dual Rect;MESABoogie Dual Rectifier;renomme
+court;3435;0x000FBA3C;Cali Bass;MBgie M9 Carbine;MESABoogie M9 Carbine;renomme
+court;3442;0x000FBA68;Cali Bass;MBgie M9 Carbine;MESABoogie M9 Carbine;renomme
+court;3443;0x000FBA94;Cali 400 Ch1;MBgie Bss400+ C1;MESABoogie Bass400+ (Ch1);renomme
+court;3445;0x000FBAC0;Cali 400 Ch2;MBgie Bss400+ C2;MESABoogie Bass400+ (Ch2);renomme
+court;3447;0x000FBAEC;Cali 400 Ch1;MBgie Bss400+ C1;MESABoogie Bass400+ (Ch1);renomme
+court;3448;0x000FBB18;Cali 400 Ch2;MBgie Bss400+ C2;MESABoogie Bass400+ (Ch2);renomme
+court;3449;0x000FBB44;Brit Plexi Brt;Mrshll SL100 Brt;Marshall SLead 100 (Brt);renomme
+court;3451;0x000FBB70;Brit Plexi Jump;Mrshll SL100 Jmp;Marshall SLead 100 (Jmp);renomme
+court;3459;0x000FBB9C;Brit Plexi Nrm;Mrshll SL100 Nrm;Marshall SLead 100 (Nrm);renomme
+court;3461;0x000FBBC8;Brit Plexi Brt;Mrshll SL100 Brt;Marshall SLead 100 (Brt);renomme
+court;3462;0x000FBBF4;Brit Plexi Jump;Mrshll SL100 Jmp;Marshall SLead 100 (Jmp);renomme
+court;3463;0x000FBC20;Brit Plexi Nrm;Mrshll SL100 Nrm;Marshall SLead 100 (Nrm);renomme
+court;3464;0x000FBC4C;Brit P75 Brt;Park 75 Brt;Park 75 (Brt);renomme
+court;3466;0x000FBC78;Brit P75 Nrm;Park 75 Nrm;Park 75 (Nrm);renomme
+court;3468;0x000FBCA4;Brit P75 Brt;Park 75 Brt;Park 75 (Brt);renomme
+court;3469;0x000FBCD0;Brit P75 Nrm;Park 75 Nrm;Park 75 (Nrm);renomme
+court;3470;0x000FBCFC;Brit J45 Brt;Mrshll JTM45 Brt;Marshall JTM-45 (Brt);renomme
+court;3472;0x000FBD28;Brit J45 Nrm;Mrshll JTM45 Nrm;Marshall JTM-45 (Nrm);renomme
+court;3474;0x000FBD54;Brit J45 Brt;Mrshll JTM45 Brt;Marshall JTM-45 (Brt);renomme
+court;3475;0x000FBD80;Brit J45 Nrm;Mrshll JTM45 Nrm;Marshall JTM-45 (Nrm);renomme
+court;3476;0x000FBDAC;Brit 2204;Mrshll JCM800;Marshall JCM-800;renomme
+court;3478;0x000FBDD8;Brit 2204;Mrshll JCM800;Marshall JCM-800;renomme
+court;3479;0x000FBE04;ANGL Meteor;ENGL Firebll 100;ENGL Fireball 100;renomme
+court;3485;0x000FBE30;ANGL Meteor;ENGL Firebll 100;ENGL Fireball 100;renomme
+court;3486;0x000FBE5C;A30 Fawn Brt;Vox AC30 Fwn Brt;Vox AC-30 Fawn (Brt);renomme
+court;3488;0x000FBE88;A30 Fawn Nrm;Vox AC30 Fwn Nrm;Vox AC-30 Fawn (Nrm);renomme
+court;3490;0x000FBEB4;A30 Fawn Brt;Vox AC30 Fwn Brt;Vox AC-30 Fawn (Brt);renomme
+court;3491;0x000FBEE0;A30 Fawn Nrm;Vox AC30 Fwn Nrm;Vox AC-30 Fawn (Nrm);renomme
+court;3492;0x000FBF0C;Matchstick Ch1;Matchlss DC30 C1;Matchless DC30 (Ch 1);renomme
+court;3495;0x000FBF38;Matchstick Ch2;Matchlss DC30 C2;Matchless DC30 (Ch 2);renomme
+court;3499;0x000FBF64;Matchstick Jump;Matchlss DC30Jmp;Matchless DC30 (jumped);renomme
+court;3503;0x000FBF90;Matchstick Ch1;Matchlss DC30 C1;Matchless DC30 (Ch 1);renomme
+court;3504;0x000FBFBC;Matchstick Ch2;Matchlss DC30 C2;Matchless DC30 (Ch 2);renomme
+court;3505;0x000FBFE8;Matchstick Jump;Matchlss DC30Jmp;Matchless DC30 (jumped);renomme
+court;3506;0x000FC014;Cali IV Rhythm 1;MBgie Mark IV C1;MESABoogie Mark IV (Ch 1);renomme
+court;3509;0x000FC040;Cali IV Rhythm 2;MBgie Mark IV C2;MESABoogie Mark IV (Ch 2);renomme
+court;3511;0x000FC06C;Cali IV Rhythm 1;MBgie Mark IV C1;MESABoogie Mark IV (Ch 1);renomme
+court;3512;0x000FC098;Cali IV Rhythm 2;MBgie Mark IV C2;MESABoogie Mark IV (Ch 2);renomme
+court;3513;0x000FC0C4;Cali IV Lead;MBgie Mark IV LD;MESABoogie Mark IV (Lead);renomme
+court;3522;0x000FC0F0;Cali IV Lead;MBgie Mark IV LD;MESABoogie Mark IV (Lead);renomme
+court;3523;0x000FC11C;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+court;3532;0x000FC148;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+court;3533;0x000FC174;Line 6 Fatality;Line 6 Fatality;;sans_correspondance
+court;3535;0x000FC1A0;Line 6 Fatality;Line 6 Fatality;;sans_correspondance
+court;3536;0x000FC1CC;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+court;3537;0x000FC1F8;Line 6 Litigator;Line 6 Litigator;;sans_correspondance
+court;3539;0x000FC224;Line 6 Litigator;Line 6 Litigator;;sans_correspondance
+court;3540;0x000FC250;Archetype Lead;PRS Archon LD;PRS Archon (Lead);renomme
+court;3542;0x000FC27C;Archetype Lead;PRS Archon LD;PRS Archon (Lead);renomme
+court;3543;0x000FC2A8;Archetype Clean;PRS Archon CL;PRS Archon (Clean);renomme
+court;3547;0x000FC2D4;Archetype Clean;PRS Archon CL;PRS Archon (Clean);renomme
+court;3548;0x000FC300;Del Sol 300;Sunn Colise 300;Sunn Coliseum 300;renomme
+court;3551;0x000FC32C;Del Sol 300;Sunn Colise 300;Sunn Coliseum 300;renomme
+court;3554;0x000FC358;Woody Blue;Acoustic 360;Acoustic 360;renomme
+court;3571;0x000FC384;Woody Blue;Acoustic 360;Acoustic 360;renomme
+court;3572;0x000FC3B0;Line 6 Badonk;Line 6 Badonk;;sans_correspondance
+court;3574;0x000FC3DC;Line 6 Bigger;Line 6 Bigger;;sans_correspondance
+court;3576;0x000FC408;Busy One Jump;Pearce BC1 Jmp;Pearce BC-1 preamp (Jmp);renomme
+court;3640;0x000FC434;Busy One Jump;Pearce BC1 Jmp;Pearce BC-1 preamp (Jmp);renomme
+court;3641;0x000FC460;Busy One Ch2;Pearce BC1 C2;Pearce BC-1 preamp (Ch 2);renomme
+court;3643;0x000FC48C;Busy One Ch2;Pearce BC1 C2;Pearce BC-1 preamp (Ch 2);renomme
+court;3644;0x000FC4B8;Busy One Ch1;Pearce BC1 C1;Pearce BC-1 preamp (Ch 1);renomme
+court;3646;0x000FC4E4;Busy One Ch1;Pearce BC1 C1;Pearce BC-1 preamp (Ch 1);renomme
+court;3647;0x000FC510;Derailed Ingrid;Trainwreck Xpres;Trainwreck Express;renomme
+court;3649;0x000FC53C;Derailed Ingrid;Trainwreck Xpres;Trainwreck Express;renomme
+court;3650;0x000FC568;Voltage Queen;Electro King;Victoria Electro King;renomme
+court;3654;0x000FC594;Voltage Queen;Electro King;Victoria Electro King;renomme
+court;3655;0x000FC5C0;Cartographer;Cartographer;Ben Adrian Cartographer;identique
+court;3663;0x000FC5EC;Cartographer;Cartographer;Ben Adrian Cartographer;identique
+court;3664;0x000FC618;Brit Trem Brt;Mrshll JTM50 Brt;Marshall JTM-50 (Brt);renomme
+court;3666;0x000FC644;Brit Trem Jump;Mrshll JTM50 Jmp;Marshall JTM-50 (jumped);renomme
+court;3668;0x000FC670;Brit Trem Nrm;Mrshll JTM50 Nrm;Marshall JTM-50 (Nrm);renomme
+court;3670;0x000FC69C;Brit Trem Brt;Mrshll JTM50 Brt;Marshall JTM-50 (Brt);renomme
+court;3671;0x000FC6C8;Brit Trem Jump;Mrshll JTM50 Jmp;Marshall JTM-50 (jumped);renomme
+court;3672;0x000FC6F4;Brit Trem Nrm;Mrshll JTM50 Nrm;Marshall JTM-50 (Nrm);renomme
+court;3673;0x000FC720;Agua 51;Aguilar DB51;Aguilar DB51;renomme
+court;3677;0x000FC74C;Agua 51;Aguilar DB51;Aguilar DB51;renomme
+court;3678;0x000FC778;Placater Dirty;Frdman BE100 OD;Friedman BE-100 (BE/HBE);renomme
+court;3690;0x000FC7A4;Placater Dirty;Frdman BE100 OD;Friedman BE-100 (BE/HBE);renomme
+court;3691;0x000FC7D0;Cali Texas Ch2;MBgie LoneStr DR;MESABoogie LoneStar (Drv);renomme
+court;3696;0x000FC7FC;Cali Texas Ch2;MBgie LoneStr DR;MESABoogie LoneStar (Drv);renomme
+court;3697;0x000FC828;Placater Clean;Frdman BE100 CL;Friedman BE-100 (Clean);renomme
+court;3699;0x000FC854;Placater Clean;Frdman BE100 CL;Friedman BE-100 (Clean);renomme
+court;3700;0x000FC880;Cali Texas Ch1;MBgie LoneStr CL;MESABoogie LoneStar (Cle);renomme
+court;3702;0x000FC8AC;Cali Texas Ch1;MBgie LoneStr CL;MESABoogie LoneStar (Cle);renomme
+court;3703;0x000FC8D8;Ampeg SVT-4 PRO;Ampeg SVT4 PRO;Ampeg SVT-4 PRO;renomme
+court;3728;0x000FC904;Ampeg SVT-4 PRO;Ampeg SVT4 PRO;Ampeg SVT-4 PRO;renomme
+court;3729;0x000FC930;Revv Gen Red;Revv Gen 120 red;Revv Generator 120 (red);renomme
+court;3734;0x000FC95C;GrammaticoLG Brt;Gr LaGrange Brt;Grammatico LaGrange (Brt);renomme
+court;3744;0x000FC988;GrammaticoLG Jmp;Gr LaGrange Jmp;Grammatico LaGrange (Jmp);renomme
+court;3746;0x000FC9B4;GrammaticoLG Nrm;Gr LaGrange Nrm;Grammatico LaGrange (Nrm);renomme
+court;3748;0x000FC9E0;GrammaticoLG Brt;Gr LaGrange Brt;Grammatico LaGrange (Brt);renomme
+court;3749;0x000FCA0C;GrammaticoLG Jmp;Gr LaGrange Jmp;Grammatico LaGrange (Jmp);renomme
+court;3750;0x000FCA38;GrammaticoLG Nrm;Gr LaGrange Nrm;Grammatico LaGrange (Nrm);renomme
+court;3751;0x000FCA64;Fullerton Brt;Fnd Tweed DX Brt;Fender Tweed Deluxe (Brt);renomme
+court;3753;0x000FCA90;Fullerton Jump;Fnd Tweed DX Jmp;Fender Tweed Deluxe (Jmp);renomme
+court;3755;0x000FCABC;Fullerton Nrm;Fnd Tweed DX Nrm;Fender Tweed Deluxe (Nrm);renomme
+court;3757;0x000FCAE8;Fullerton Brt;Fnd Tweed DX Brt;Fender Tweed Deluxe (Brt);renomme
+court;3758;0x000FCB14;Fullerton Jump;Fnd Tweed DX Jmp;Fender Tweed Deluxe (Jmp);renomme
+court;3759;0x000FCB40;Fullerton Nrm;Fnd Tweed DX Nrm;Fender Tweed Deluxe (Nrm);renomme
+court;3760;0x000FCB6C;Revv Gen Red;Revv Gen 120 red;Revv Generator 120 (red);renomme
+court;3761;0x000FCB98;Revv Gen Purple;Revv Gen 120 pur;Revv Generator 120 (purp);renomme
+court;3763;0x000FCBC4;Revv Gen Purple;Revv Gen 120 pur;Revv Generator 120 (purp);renomme
+court;3764;0x000FCBF0;US Princess;Fnd Prince Rev;Fender Princeton Reverb;renomme
+court;3766;0x000FCC1C;US Princess;Fnd Prince Rev;Fender Princeton Reverb;renomme
+court;3767;0x000FCC48;Das Benzin Lead;Diezel VH4 Lead;Lead channel Diezel VH4;renomme
+court;3769;0x000FCC74;Das Benzin Lead;Diezel VH4 Lead;Lead channel Diezel VH4;renomme
+court;3770;0x000FCCA0;Das Benzin Mega;Diezel VH4 Mega;Mega channel Diezel VH4;renomme
+court;3772;0x000FCCCC;Das Benzin Mega;Diezel VH4 Mega;Mega channel Diezel VH4;renomme
+court;3773;0x000FCCF8;Mandarin Rocker;Orange RV 100MK3;Orange Rockerverb 100 MK3;renomme
+court;3775;0x000FCD24;Mandarin Rocker;Orange RV 100MK3;Orange Rockerverb 100 MK3;renomme
+court;3776;0x000FCD50;Line 6 Ventoux;Line 6 Ventoux;;sans_correspondance
+court;3779;0x000FCD7C;Line 6 Ventoux;Line 6 Ventoux;;sans_correspondance
+court;3780;0x000FCDA8;Moo)))n Nrm;Sunn Model T Nrm;Sunn Model T (Nrm);renomme
+court;3782;0x000FCDD4;Moo)))n Jump;Sunn Model T Jmp;Sunn Model T (Jmp);renomme
+court;3784;0x000FCE00;Moo)))n Brt;Sunn Model T Brt;Sunn Model T (Bright);renomme
+court;3786;0x000FCE2C;Moo)))n Nrm;Sunn Model T Nrm;Sunn Model T (Nrm);renomme
+court;3787;0x000FCE58;Moo)))n Jump;Sunn Model T Jmp;Sunn Model T (Jmp);renomme
+court;3788;0x000FCE84;Moo)))n Brt;Sunn Model T Brt;Sunn Model T (Bright);renomme
+court;3789;0x000FCEB0;PV Vitriol Lead;Peavey Invect LD;Peavey Invective (Lead);renomme
+court;3797;0x000FCEDC;PV VitriolCrunch;Peavey Invect CR;Peavey Invective (Crunch);renomme
+court;3801;0x000FCF08;Line 6 Voltage;Line 6 Voltage;;sans_correspondance
+court;3805;0x000FCF34;Line6 Clarity;Line6 Clarity;;sans_correspondance
+court;3807;0x000FCF60;Line 6 Kinetic;Line 6 Kinetic;;sans_correspondance
+court;3809;0x000FCF8C;Line 6 Carillon;Line 6 Carillon;;sans_correspondance
+court;3811;0x000FCFB8;Line6 Aristocrat;Line6 Aristocrat;;sans_correspondance
+court;3813;0x000FCFE4;Line 6 Oblivion;Line 6 Oblivion;;sans_correspondance
+court;3815;0x000FD010;Line 6 Oblivion;Line 6 Oblivion;;sans_correspondance
+court;3816;0x000FD03C;Line 6 Kinetic;Line 6 Kinetic;;sans_correspondance
+court;3817;0x000FD068;Line6 Aristocrat;Line6 Aristocrat;;sans_correspondance
+court;3818;0x000FD094;Line 6 Carillon;Line 6 Carillon;;sans_correspondance
+court;3819;0x000FD0C0;Line6 Clarity;Line6 Clarity;;sans_correspondance
+court;3820;0x000FD0EC;Line 6 Voltage;Line 6 Voltage;;sans_correspondance
+court;3821;0x000FD118;PV Vitriol Lead;Peavey Invect LD;Peavey Invective (Lead);renomme
+court;3822;0x000FD144;PV VitriolCrunch;Peavey Invect CR;Peavey Invective (Crunch);renomme
+court;3823;0x000FD170;PV Vitriol Clean;Peavey Invect CL;Peavey Invective (Clean);renomme
+court;3825;0x000FD19C;Line 6 Elmsley;Line 6 Elmsley;;sans_correspondance
+court;3827;0x000FD1C8;Line 6 Elmsley;Line 6 Elmsley;;sans_correspondance
+court;3830;0x000FD1F4;Agua Sledge;Aguilar Tone Ham;Aguilar Tone Hammer;renomme
+court;3832;0x000FD220;Agua Sledge;Aguilar Tone Ham;Aguilar Tone Hammer;renomme
+court;3833;0x000FD24C;Grammatico GSG;G GSG100;Grammatico GSG100;renomme
+court;3859;0x000FD278;Grammatico GSG;G GSG100;Grammatico GSG100;renomme
+court;3860;0x000FD2A4;US Dripman Norm;Fnd Bassman Slvr;Fender Bassman Silverface;renomme
+court;3864;0x000FD2D0;US Dripman Norm;Fnd Bassman Slvr;Fender Bassman Silverface;renomme
+court;3865;0x000FD2FC;Mandarin Bass 20;Orange AD200;Orange AD200 Mk3 Bass Amp;renomme
+court;3867;0x000FD328;Brit 2203;Mrshll JCM8 2203;Marshall JCM800 Stck 2203;renomme
+court;3872;0x000FD354;Brit 2203;Mrshll JCM8 2203;Marshall JCM800 Stck 2203;renomme
+court;3873;0x000FD380;PV Vitriol Clean;Peavey Invect CL;Peavey Invective (Clean);renomme
+court;3874;0x000FD3AC;Mandarin Bass 20;Orange AD200;Orange AD200 Mk3 Bass Amp;renomme
+court;3875;0x000FD3D8;US Super Norm;Fnd SuperRev Nrm;Fender Super Reverb (Nrm);renomme
+court;3877;0x000FD404;US Super Norm;Fnd SuperRev Nrm;Fender Super Reverb (Nrm);renomme
+court;3878;0x000FD430;US Super Vib;Fnd SuperRev Vib;Fender Super Reverb (Vib);renomme
+court;3880;0x000FD45C;US Super Vib;Fnd SuperRev Vib;Fender Super Reverb (Vib);renomme
+court;3881;0x000FD488;German Xtra Blue;Bogner Ecsta Blu;Bogner Ecstasy EL34 Blue;renomme
+court;3904;0x000FD4B4;German Xtra Red;Bogner Ecsta Red;Bogner Ecstasy EL34 Red;renomme
+court;3906;0x000FD4E0;German Xtra Red;Bogner Ecsta Red;Bogner Ecstasy EL34 Red;renomme
+court;3907;0x000FD50C;German Xtra Blue;Bogner Ecsta Blu;Bogner Ecstasy EL34 Blue;renomme
+court;3908;0x000FD538;EV Panama Red;EVH 5150III Red;EVH 5150III 100 6L6 Red;renomme
+court;3912;0x000FD564;EV Panama Red;EVH 5150III Red;EVH 5150III 100 6L6 Red;renomme
+court;3913;0x000FD590;EV Panama Blue;EVH 5150III Blu;EVH 5150III 100 6L6 Blue;renomme
+court;3915;0x000FD5BC;EV Panama Blue;EVH 5150III Blu;EVH 5150III 100 6L6 Blue;renomme
+court;3920;0x000FD5E8;A;A;;sans_correspondance
+court;3941;0x000FD614;Mixer;Mixer;;sans_correspondance
+court;3949;0x000FD640;Looper Mono;Looper Mono;;sans_correspondance
+court;3973;0x000FD66C;Looper Stereo;Looper Stereo;;sans_correspondance
+court;3976;0x000FD698;Looper Mono;Looper Mono;;sans_correspondance
+court;3977;0x000FD6C4;Looper Stereo;Looper Stereo;;sans_correspondance
+court;3978;0x000FD6F0;Shuffling Looper;Shuffling Looper;;sans_correspondance
+court;3989;0x000FD71C;Shuffling Looper;Shuffling Looper;;sans_correspondance
+court;3990;0x000FD748;Shuffling Looper;Shuffling Looper;;sans_correspondance
+court;3993;0x000FD774;Shuffling Looper;Shuffling Looper;;sans_correspondance
+court;3997;0x000FD7A0;OUTPUT;OUTPUT;;sans_correspondance
+court;4004;0x000FD7CC;A/B;A/B;;sans_correspondance
+court;4013;0x000FD7F8;Crossover;Crossover;;sans_correspondance
+court;4017;0x000FD824;Y;Y;;sans_correspondance
+court;4027;0x000FD850;Dynamic;TC Elec 2290;TC Electronic 2290;renomme+collision
+court;4193;0x000FD87C;B;B;;sans_correspondance
+menu-8;1132;0x001495AE;Kinky Boost;Xotic EP Booster;Xotic EP Booster;renomme
+menu-8;1355;0x001495DE;Deranged Master;Rangemaster TB;Dallas Rangemaster TB;renomme
+menu-8;628;0x0014960E;Minotaur;Klon Centaur;Klon Centaur;renomme
+menu-8;846;0x0014963E;Teemah!;Timmy Overdrive;Cochrane Timmy Overdrive;renomme
+menu-8;1502;0x0014966E;Heir Apparent;AnlgPrinceOfTone;Analogman Prince of Tone;renomme
+menu-8;1463;0x0014969E;Tone Sovereign;AnlgKingOfToneV4;Analogman King of Tone V4;renomme
+menu-8;1532;0x001496CE;Alpaca Rouge;WayHuge RedLlama;Way Huge Red Llama;renomme
+menu-8;630;0x001496FE;Compulsive Drive;Fulltone OCD;Fulltone OCD;renomme
+menu-8;1364;0x0014972E;Dhyana Drive;Hermida Zendrive;Hermida Zendrive;renomme
+menu-8;1698;0x0014975E;Horizon Drive;Hzn Precis Drv;Horizon Precision Drive;renomme
+menu-8;296;0x0014978E;Valve Driver;Chand TubeDriver;Chandler Tube Driver;renomme
+menu-8;640;0x001497BE;Top Secret OD;DOD OD250;DOD OD-250;renomme
+menu-8;2207;0x001497EE;Prize Drive;Nobels ODR1;Nobels ODR-1;renomme
+menu-8;653;0x0014981E;Scream 808;Ibanez TS808;Ibanez TS808 TubeScreamer;renomme
+menu-8;2031;0x0014984E;Pillars;Earthqukr Plumes;Earthquaker Plumes;renomme
+menu-8;302;0x0014987E;Hedgehog D9;MAXON SD9;MAXON SD9 SonicDistortion;renomme
+menu-8;922;0x001498AE;Stupor OD;BOSS SD1 Ovrd;BOSS SD-1 Overdrive;renomme
+menu-8;1357;0x001498DE;Deez One Vintage;BOSS DS1 (MIJ);BOSS DS-1 (MIJ);renomme
+menu-8;1359;0x0014990E;Deez One Mod;BOSS DS1 Keeley;BOSS DS-1 (Keeley mod);renomme
+menu-8;1802;0x0014993E;Ratatouille Dist;1984 Pro Co RAT;1984 Pro Co RAT;renomme
+menu-8;642;0x0014996E;Vermin Dist;Pro Co RAT;Pro Co RAT;renomme
+menu-8;2024;0x0014999E;Vital Dist;Erthqukr Lif Dst;Earthquaker Life (Dist);renomme
+menu-8;2029;0x001499CE;Vital Boost;Erthqukr Lif Bst;Earthquaker Life (Boost);renomme
+menu-8;749;0x001499FE;KWB;KW Bunny Disto;Kowloon Walled BunnyDisto;renomme
+menu-8;1540;0x00149A2E;Legendary Drive;Carvin Legacy Dr;Carvin VLD1 Legacy Drive;renomme
+menu-8;1696;0x00149A5E;Swedish Chainsaw;BOSS HM2 Disto;BOSS HM-2 Distortion;renomme
+menu-8;645;0x00149A8E;Arbitrator Fuzz;Arbiter FuzzFace;Arbiter FuzzFace;renomme
+menu-8;1709;0x00149ABE;Pocket Fuzz;Jdn BossTone Fuz;Jordan Boss Tone fuzz;renomme
+menu-8;1544;0x00149AEE;Bighorn Fuzz;1973 Big Muff Pi;1973 EHX Big Muff Pi;renomme
+menu-8;620;0x00149B1E;Triangle Fuzz;EHX Big Muff Pi;EHX Big Muff Pi;renomme
+menu-8;2197;0x00149B4E;Dark Dove Fuzz;EHX Russ Big Muf;EHX Russian Big Muff;renomme
+menu-8;1707;0x00149B7E;Ballistic Fuzz;Euth ICBM Fuzz;Euthymia ICBM fuzz;renomme
+menu-8;307;0x00149BAE;Industrial Fuzz;ZVex FuzzFactory;Z.Vex Fuzz Factory;renomme
+menu-8;649;0x00149BDE;Tycoctavia Fuzz;Tyco Octavia;Tycobrahe Octavia;renomme
+menu-8;870;0x00149C0E;Wringer Fuzz;BOSS FZ2 (mod);BOSS FZ-2 (Garbage mod);renomme
+menu-8;1122;0x00149C3E;Thrifter Fuzz;Thrifter Fuzz;;sans_correspondance
+menu-8;1515;0x00149C6E;Xenomorph Fuzz;HarmonicAntagnzr;Subdecay Harmo Antagnzr;renomme
+menu-8;107;0x00149C9E;Megaphone;Megaphone;;sans_correspondance
+menu-8;737;0x00149CCE;Bitcrusher;Bitcrusher;;sans_correspondance
+menu-8;1368;0x00149CFE;Ampeg Scrambler;Ampeg Bass Ovrd;Ampeg Scrambler Bass Over;renomme
+menu-8;1458;0x00149D2E;ZeroAmp Bass DI;Tech21 SansAmp;Tech21 SansAmp BassDriver;renomme
+menu-8;2274;0x00149D5E;Regal Bass DI;Noble Preamp DI;Noble Preamp bass DI;renomme
+menu-8;930;0x00149D8E;Obsidian 7000;DarkglssMicrotub;Darkglass Elect Microtube;renomme
+menu-8;995;0x00149DBE;Clawthorn Drive;Battering Ram;Wounded Paw Battering Ram;renomme
+menu-9;2808;0x00149DEE;Kinky Boost;Xotic EP Booster;Xotic EP Booster;renomme
+menu-9;2995;0x00149E1E;Deranged Master;Rangemaster TB;Dallas Rangemaster TB;renomme
+menu-9;2702;0x00149E4E;Minotaur;Klon Centaur;Klon Centaur;renomme
+menu-9;2750;0x00149E7E;Teemah!;Timmy Overdrive;Cochrane Timmy Overdrive;renomme
+menu-9;3005;0x00149EAE;Heir Apparent;AnlgPrinceOfTone;Analogman Prince of Tone;renomme
+menu-9;3004;0x00149EDE;Tone Sovereign;AnlgKingOfToneV4;Analogman King of Tone V4;renomme
+menu-9;3007;0x00149F0E;Alpaca Rouge;WayHuge RedLlama;Way Huge Red Llama;renomme
+menu-9;2703;0x00149F3E;Compulsive Drive;Fulltone OCD;Fulltone OCD;renomme
+menu-9;2998;0x00149F6E;Dhyana Drive;Hermida Zendrive;Hermida Zendrive;renomme
+menu-9;3022;0x00149F9E;Horizon Drive;Hzn Precis Drv;Horizon Precision Drive;renomme
+menu-9;2505;0x00149FCE;Valve Driver;Chand TubeDriver;Chandler Tube Driver;renomme
+menu-9;2704;0x00149FFE;Top Secret OD;DOD OD250;DOD OD-250;renomme
+menu-9;3158;0x0014A02E;Prize Drive;Nobels ODR1;Nobels ODR-1;renomme
+menu-9;2708;0x0014A05E;Scream 808;Ibanez TS808;Ibanez TS808 TubeScreamer;renomme
+menu-9;3089;0x0014A08E;Pillars;Earthqukr Plumes;Earthquaker Plumes;renomme
+menu-9;2504;0x0014A0BE;Hedgehog D9;MAXON SD9;MAXON SD9 SonicDistortion;renomme
+menu-9;2767;0x0014A0EE;Stupor OD;BOSS SD1 Ovrd;BOSS SD-1 Overdrive;renomme
+menu-9;2996;0x0014A11E;Deez One Vintage;BOSS DS1 (MIJ);BOSS DS-1 (MIJ);renomme
+menu-9;2997;0x0014A14E;Deez One Mod;BOSS DS1 Keeley;BOSS DS-1 (Keeley mod);renomme
+menu-9;3059;0x0014A17E;Ratatouille Dist;1984 Pro Co RAT;1984 Pro Co RAT;renomme
+menu-9;2705;0x0014A1AE;Vermin Dist;Pro Co RAT;Pro Co RAT;renomme
+menu-9;3087;0x0014A1DE;Vital Dist;Erthqukr Lif Dst;Earthquaker Life (Dist);renomme
+menu-9;3088;0x0014A20E;Vital Boost;Erthqukr Lif Bst;Earthquaker Life (Boost);renomme
+menu-9;2744;0x0014A23E;KWB;KW Bunny Disto;Kowloon Walled BunnyDisto;renomme
+menu-9;3010;0x0014A26E;Legendary Drive;Carvin Legacy Dr;Carvin VLD1 Legacy Drive;renomme
+menu-9;3023;0x0014A29E;Swedish Chainsaw;BOSS HM2 Disto;BOSS HM-2 Distortion;renomme
+menu-9;2706;0x0014A2CE;Arbitrator Fuzz;Arbiter FuzzFace;Arbiter FuzzFace;renomme
+menu-9;3025;0x0014A2FE;Pocket Fuzz;Jdn BossTone Fuz;Jordan Boss Tone fuzz;renomme
+menu-9;3011;0x0014A32E;Bighorn Fuzz;1973 Big Muff Pi;1973 EHX Big Muff Pi;renomme
+menu-9;2701;0x0014A35E;Triangle Fuzz;EHX Big Muff Pi;EHX Big Muff Pi;renomme
+menu-9;3156;0x0014A38E;Dark Dove Fuzz;EHX Russ Big Muf;EHX Russian Big Muff;renomme
+menu-9;3024;0x0014A3BE;Ballistic Fuzz;Euth ICBM Fuzz;Euthymia ICBM fuzz;renomme
+menu-9;2503;0x0014A3EE;Industrial Fuzz;ZVex FuzzFactory;Z.Vex Fuzz Factory;renomme
+menu-9;2707;0x0014A41E;Tycoctavia Fuzz;Tyco Octavia;Tycobrahe Octavia;renomme
+menu-9;2761;0x0014A44E;Wringer Fuzz;BOSS FZ2 (mod);BOSS FZ-2 (Garbage mod);renomme
+menu-9;2798;0x0014A47E;Thrifter Fuzz;Thrifter Fuzz;;sans_correspondance
+menu-9;3006;0x0014A4AE;Xenomorph Fuzz;HarmonicAntagnzr;Subdecay Harmo Antagnzr;renomme
+menu-9;2368;0x0014A4DE;Megaphone;Megaphone;;sans_correspondance
+menu-9;2741;0x0014A50E;Bitcrusher;Bitcrusher;;sans_correspondance
+menu-9;2999;0x0014A53E;Ampeg Scrambler;Ampeg Bass Ovrd;Ampeg Scrambler Bass Over;renomme
+menu-9;3003;0x0014A56E;ZeroAmp Bass DI;Tech21 SansAmp;Tech21 SansAmp BassDriver;renomme
+menu-9;3159;0x0014A59E;Regal Bass DI;Noble Preamp DI;Noble Preamp bass DI;renomme
+menu-9;2770;0x0014A5CE;Obsidian 7000;DarkglssMicrotub;Darkglass Elect Microtube;renomme
+menu-9;2795;0x0014A5FE;Clawthorn Drive;Battering Ram;Wounded Paw Battering Ram;renomme
+menu-10;1296;0x0014927E;Tube Drive;Chand TubeDriver;Chandler Tube Driver;renomme
+menu-10;1274;0x001492AE;Screamer;Ibanez TubeScrm;Ibanez Tube Screamer;renomme
+menu-10;1294;0x001492DE;Overdrive;DOD Ovrd 250;DOD Overdrive/Preamp 250;renomme
+menu-10;1278;0x0014930E;Classic Dist;ProCo RAT;ProCo RAT;renomme
+menu-10;1286;0x0014933E;Heavy Dist;BOSS Metal Zone;BOSS Metal Zone;renomme
+menu-10;1280;0x0014936E;Colordrive;Colorsound Ovrd;Colorsound Overdriver;renomme
+menu-10;1276;0x0014939E;Buzz Saw;Maestro FuzzTone;Maestro Fuzz Tone;renomme
+menu-10;1282;0x001493CE;Facial Fuzz;Arbiter FuzzFace;Arbiter Fuzz Face;renomme
+menu-10;1288;0x001493FE;Jumbo Fuzz;Vox Tone Bender;Vox Tone Bender;renomme
+menu-10;1284;0x0014942E;Fuzz Pi;EHX Big Muff Pi;EHX Big Muff Pi;renomme
+menu-10;1268;0x0014945E;Jet Fuzz;Roland JetPhaser;Roland Jet Phaser;renomme
+menu-10;1292;0x0014948E;L6 Drive;Colorsnd OvrdMod;Colorsound Overdriver mod;renomme
+menu-10;1290;0x001494BE;L6 Distortion;L6 Distortion;;sans_correspondance
+menu-10;1242;0x001494EE;Sub Oct Fuzz;Roctave Divider;PAiA Roctave Divider;renomme
+menu-10;1270;0x0014951E;Octave Fuzz;Tyco Octavia;Tycobrahe Octavia;renomme
+menu-10;1820;0x0014954E;Bronze Master;Bronze Master;;sans_correspondance
+menu-10;1804;0x0014957E;Killer Z;Killer Z;;sans_correspondance
+menu-12;670;0x0014A77E;Deluxe Comp;Deluxe Comp;;sans_correspondance
+menu-12;668;0x0014A7AE;Red Squeeze;MXR Dyna Comp;MXR Dyna Comp;renomme
+menu-12;1316;0x0014A7DE;Kinky Comp;Xotic SP Comp;Xotic SP Compressor;renomme
+menu-12;1979;0x0014A80E;Ampeg Opto Comp;Ampeg Opto Comp;;sans_correspondance
+menu-12;1507;0x0014A83E;Rochester Comp;Ashly CLX52 mod;Ashly CLX-52 Sheehan mod;renomme
+menu-12;655;0x0014A86E;LA Studio Comp;Teletronix LA2A;Teletronix LA-2A;renomme
+menu-12;968;0x0014A89E;3-Band Comp;3-Band Comp;;sans_correspondance
+menu-12;698;0x0014A8CE;Noise Gate;Noise Gate;;sans_correspondance
+menu-12;214;0x0014A8FE;Hard Gate;Hard Gate;;sans_correspondance
+menu-12;1711;0x0014A92E;Horizon Gate;Hzn Gate Circuit;Horizon Gate Circuit;renomme
+menu-12;961;0x0014A95E;Autoswell;Autoswell;;sans_correspondance
+menu-12;2214;0x0014A98E;Feedbacker;Feedbacker;;sans_correspondance
+menu-13;2698;0x0014A9BE;Deluxe Comp;Deluxe Comp;;sans_correspondance
+menu-13;2700;0x0014A9EE;Red Squeeze;MXR Dyna Comp;MXR Dyna Comp;renomme
+menu-13;2984;0x0014AA1E;Kinky Comp;Xotic SP Comp;Xotic SP Compressor;renomme
+menu-13;3084;0x0014AA4E;Ampeg Opto Comp;Ampeg Opto Comp;;sans_correspondance
+menu-13;3009;0x0014AA7E;Rochester Comp;Ashly CLX52 mod;Ashly CLX-52 Sheehan mod;renomme
+menu-13;2699;0x0014AAAE;LA Studio Comp;Teletronix LA2A;Teletronix LA-2A;renomme
+menu-13;2789;0x0014AADE;3-Band Comp;3-Band Comp;;sans_correspondance
+menu-13;2357;0x0014AB0E;Noise Gate;Noise Gate;;sans_correspondance
+menu-13;2356;0x0014AB3E;Hard Gate;Hard Gate;;sans_correspondance
+menu-13;3026;0x0014AB6E;Horizon Gate;Hzn Gate Circuit;Horizon Gate Circuit;renomme
+menu-13;2771;0x0014AB9E;Autoswell;Autoswell;;sans_correspondance
+menu-14;1254;0x0014A62E;Tube Comp;Teletronix LA2A;Teletronix LA-2A;renomme
+menu-14;1252;0x0014A65E;Red Comp;MXR Dyna Comp;MXR Dyna Comp;renomme
+menu-14;1248;0x0014A68E;Blue Comp;BOSS CS1;BOSS CS-1;renomme
+menu-14;1250;0x0014A6BE;Blue Comp Treb;BOSS CS1 Trb;BOSS CS-1 Treble on;renomme
+menu-14;1257;0x0014A6EE;Vetta Comp;Vetta Comp;;sans_correspondance
+menu-14;1259;0x0014A71E;Vetta Juice;Vetta Juice;;sans_correspondance
+menu-14;1298;0x0014A74E;Boost Comp;MXR Micro Amp;MXR Micro Amp;renomme
+menu-16;271;0x0014ABCE;Simple EQ;Simple EQ;;sans_correspondance
+menu-16;275;0x0014ABFE;Low and High Cut;Low and High Cut;;sans_correspondance
+menu-16;1383;0x0014AC2E;Low/High Shelf;Low/High Shelf;;sans_correspondance
+menu-16;16;0x0014AC5E;Parametric;Parametric;;sans_correspondance
+menu-16;1370;0x0014AC8E;Tilt;Tilt;;sans_correspondance
+menu-16;74;0x0014ACBE;10 Band Graphic;MXR 10Band EQ;MXR 10-Band Graphic EQ;renomme
+menu-16;896;0x0014ACEE;Cali Q Graphic;MESA MIV GraphEQ;MESA/Boogie MkIV GraphEQ;renomme
+menu-16;1657;0x0014AD1E;Acoustic Sim;BOSS AC2 AcSim;BOSS AC-2 Acoustic Simul;renomme
+menu-17;2493;0x0014AD4E;Simple EQ;Simple EQ;;sans_correspondance
+menu-17;2500;0x0014AD7E;Low and High Cut;Low and High Cut;;sans_correspondance
+menu-17;3001;0x0014ADAE;Low/High Shelf;Low/High Shelf;;sans_correspondance
+menu-17;2366;0x0014ADDE;Parametric;Parametric;;sans_correspondance
+menu-17;3000;0x0014AE0E;Tilt;Tilt;;sans_correspondance
+menu-17;2367;0x0014AE3E;10 Band Graphic;MXR 10Band EQ;MXR 10-Band Graphic EQ;renomme
+menu-17;2764;0x0014AE6E;Cali Q Graphic;MESA MIV GraphEQ;MESA/Boogie MkIV GraphEQ;renomme
+menu-17;3012;0x0014AE9E;Acoustic Sim;BOSS AC2 AcSim;BOSS AC-2 Acoustic Simul;renomme
+menu-20;695;0x0014B8EE;Optical Trem;Fnd Tremolo;Fender Optical Tremolo;renomme
+menu-20;277;0x0014B91E;60s Bias Trem;Vox AC15 Tremolo;Vox AC-15 Tremolo;renomme
+menu-20;747;0x0014B94E;Tremolo;Tremolo;;sans_correspondance
+menu-20;860;0x0014B97E;Harmonic Tremolo;Harmonic Tremolo;;sans_correspondance
+menu-20;1170;0x0014B9AE;Bleat Chop Trem;Lightfoot Goatke;Lightfoot Labs Goatkeeper;renomme
+menu-20;510;0x0014B9DE;Script Mod Phase;Script Mod Phase;;sans_correspondance
+menu-20;1538;0x0014BA0E;Pebble Phaser;EHX SmallStonePh;EHX Small Stone phaser;renomme
+menu-20;286;0x0014BA3E;Ubiquitous Vibe;Shinei UniVibe;Shin-ei Uni-Vibe;renomme
+menu-20;2033;0x0014BA6E;FlexoVibe;FlexoVibe;;sans_correspondance
+menu-20;840;0x0014BA9E;Deluxe Phaser;Deluxe Phaser;;sans_correspondance
+menu-20;523;0x0014BACE;Gray Flanger;MXR 117 Flanger;MXR 117 Flanger;renomme
+menu-20;531;0x0014BAFE;Harmonic Flanger;A/DA Flanger;A/DA Flanger;renomme
+menu-20;512;0x0014BB2E;Courtesan Flange;EHX DX EM;EHX Deluxe EM;renomme
+menu-20;804;0x0014BB5E;Dynamix Flanger;Dynamix Flanger;;sans_correspondance
+menu-20;126;0x0014BB8E;Chorus;Chorus;;sans_correspondance
+menu-20;540;0x0014BBBE;70s Chorus;BOSS CE1;BOSS CE-1;renomme
+menu-20;1026;0x0014BBEE;PlastiChorus;Arion SCHZ mod;Arion SCH-Z (modded);renomme
+menu-20;1975;0x0014BC1E;Ampeg Liquifier;Ampeg Liquifier;;sans_correspondance
+menu-20;2037;0x0014BC4E;4-Voice Chorus;4-Voice Chorus;;sans_correspondance
+menu-20;559;0x0014BC7E;Bubble Vibrato;BOSS VB2 Vibr;BOSS VB-2 Vibrato;renomme
+menu-20;1716;0x0014BCAE;Retro Reel;Retro Reel;;sans_correspondance
+menu-20;1137;0x0014BCDE;Double Take;Double Take;;sans_correspondance
+menu-20;1615;0x0014BD0E;Poly Detune;Poly Detune;;sans_correspondance
+menu-20;491;0x0014BD3E;AM Ring Mod;AM Ring Mod;;sans_correspondance
+menu-21;2507;0x0014BD6E;Optical Trem;Fnd Tremolo;Fender Optical Tremolo;renomme
+menu-21;2506;0x0014BD9E;60s Bias Trem;Vox AC15 Tremolo;Vox AC-15 Tremolo;renomme
+menu-21;2742;0x0014BDCE;Tremolo/Autopan;BOSS PN2;BOSS PN-2;renomme
+menu-21;2760;0x0014BDFE;Harmonic Tremolo;Harmonic Tremolo;;sans_correspondance
+menu-21;2813;0x0014BE2E;Bleat Chop Trem;Lightfoot Goatke;Lightfoot Labs Goatkeeper;renomme
+menu-21;2627;0x0014BE5E;Script Mod Phase;Script Mod Phase;;sans_correspondance
+menu-21;3008;0x0014BE8E;Pebble Phaser;EHX SmallStonePh;EHX Small Stone phaser;renomme
+menu-21;2508;0x0014BEBE;Ubiquitous Vibe;Shinei UniVibe;Shin-ei Uni-Vibe;renomme
+menu-21;3090;0x0014BEEE;FlexoVibe;FlexoVibe;;sans_correspondance
+menu-21;2749;0x0014BF1E;Deluxe Phaser;Deluxe Phaser;;sans_correspondance
+menu-21;2629;0x0014BF4E;Gray Flanger;MXR 117 Flanger;MXR 117 Flanger;renomme
+menu-21;2630;0x0014BF7E;Harmonic Flanger;A/DA Flanger;A/DA Flanger;renomme
+menu-21;2628;0x0014BFAE;Courtesan Flange;EHX DX EM;EHX Deluxe EM;renomme
+menu-21;2745;0x0014BFDE;Dynamix Flanger;Dynamix Flanger;;sans_correspondance
+menu-21;2330;0x0014C00E;Chorus;Chorus;;sans_correspondance
+menu-21;2655;0x0014C03E;70s Chorus;BOSS CE1;BOSS CE-1;renomme
+menu-21;2796;0x0014C06E;PlastiChorus;Arion SCHZ mod;Arion SCH-Z (modded);renomme
+menu-21;3083;0x0014C09E;Ampeg Liquifier;Ampeg Liquifier;;sans_correspondance
+menu-21;2631;0x0014C0CE;Trinity Chorus;Dytron Tri Chor;Dytronics Tri-Stereo;renomme
+menu-21;3093;0x0014C0FE;4-Voice Chorus;4-Voice Chorus;;sans_correspondance
+menu-21;2659;0x0014C12E;Bubble Vibrato;BOSS VB2 Vibr;BOSS VB-2 Vibrato;renomme
+menu-21;2603;0x0014C15E;Vibe Rotary;Fnd Vibratone;Fender Vibratone;renomme
+menu-21;2586;0x0014C18E;122 Rotary;Leslie 122;Leslie 122;renomme
+menu-21;2601;0x0014C1BE;145 Rotary;Leslie 145;Leslie 145;renomme
+menu-21;3137;0x0014C1EE;Triple Rotary;Yamaha Rotry Spk;Yamaha RA-200 Rotary Spk;renomme
+menu-21;3058;0x0014C21E;Retro Reel;Retro Reel;;sans_correspondance
+menu-21;2809;0x0014C24E;Double Take;Double Take;;sans_correspondance
+menu-21;2626;0x0014C27E;AM Ring Mod;AM Ring Mod;;sans_correspondance
+menu-21;2605;0x0014C2AE;Pitch Ring Mod;Pitch Ring Mod;;sans_correspondance
+menu-22;2825;0x0014B40E;Pattern Tremolo;Pattern Tremolo;;sans_correspondance
+menu-22;2820;0x0014B43E;Panner;Panner;;sans_correspondance
+menu-22;2925;0x0014B46E;Bias Tremolo;1960 Vox AC15 Tr;1960 Vox AC-15 Tremolo;renomme
+menu-22;2823;0x0014B49E;Opto Tremolo;1964 Fend Dx Tr;1964 Fender Deluxe Reverb;renomme
+menu-22;2814;0x0014B4CE;Script Phase;MXR Phase 90;MXR Phase 90 (script);renomme+collision
+menu-22;2959;0x0014B4FE;Panned Phaser;Ibanez FlyingPan;Ibanez Flying Pan;renomme
+menu-22;2827;0x0014B52E;Barberpole;Barberpole;;sans_correspondance
+menu-22;2949;0x0014B55E;Dual Phaser;MuTron BiPhase;Mu-Tron Bi-Phase;renomme
+menu-22;1305;0x0014B58E;U-Vibe;Shinei UniVibe;Shin-ei Uni-Vibe;renomme
+menu-22;2935;0x0014B5BE;Phaser;MXR Phase 90;MXR Phase 90;renomme+collision
+menu-22;1311;0x0014B5EE;Pitch Vibrato;BOSS VB2;BOSS VB-2;renomme
+menu-22;2965;0x0014B61E;Dimension;Roland Dimen D;Roland Dimension D;renomme
+menu-22;2990;0x0014B64E;Analog Chorus;BOSS CE1;BOSS CE-1;renomme
+menu-22;2927;0x0014B67E;Tri Chorus;Dytron Tri Chor;Dytronics Tri-Stereo;renomme
+menu-22;2947;0x0014B6AE;Analog Flanger;MXR Flanger;MXR Flanger Inspired;renomme+collision
+menu-22;2982;0x0014B6DE;Jet Flanger;A/DA Flanger;A/DA Flanger;renomme+collision
+menu-22;2979;0x0014B70E;AC Flanger;MXR Flanger;MXR Flanger;renomme+collision
+menu-22;2977;0x0014B73E;80A Flanger;A/DA Flanger;A/DA Flanger;renomme+collision
+menu-22;2829;0x0014B76E;Frequency Shift;Frequency Shift;;sans_correspondance
+menu-22;2816;0x0014B79E;Ring Modulator;Ring Modulator;;sans_correspondance
+menu-22;2951;0x0014B7CE;Rotary Drum;Fnd Vibratone;Fender Vibratone;renomme
+menu-22;2953;0x0014B7FE;Rotary Drum/Horn;Leslie 145;Leslie 145;renomme
+menu-22;1830;0x0014B82E;Tape Eater;Tape Eater;;sans_correspondance
+menu-22;1983;0x0014B85E;Warble Matic;Warble Matic;;sans_correspondance
+menu-22;1985;0x0014B88E;Random S&H;Random S&H;;sans_correspondance
+menu-22;3086;0x0014B8BE;Sweeper;Sweeper;;sans_correspondance
+menu-24;602;0x001486BA;Simple Delay;Simple Delay;;sans_correspondance
+menu-24;595;0x001486EA;Mod/Chorus Echo;Mod/Chorus Echo;;sans_correspondance
+menu-24;568;0x0014871A;Sweep Echo;Sweep Echo;;sans_correspondance
+menu-24;324;0x0014874A;Ducked Delay;TC Elec 2290;TC Electronic 2290;renomme
+menu-24;735;0x0014877A;Reverse Delay;Reverse Delay;;sans_correspondance
+menu-24;908;0x001487AA;Vintage Digital;Vintage Digital;;sans_correspondance
+menu-24;924;0x001487DA;Vintage Swell;Vintage Swell;;sans_correspondance
+menu-24;918;0x0014880A;Pitch Echo;Pitch Echo;;sans_correspondance
+menu-24;684;0x0014883A;Transistor Tape;Maestro Echo EP3;Maestro Echoplex EP-3;renomme
+menu-24;1147;0x0014886A;Cosmos Echo;Roland SpaceEcho;Roland RE-201 Space Echo;renomme
+menu-24;616;0x0014889A;Bucket Brigade;BOSS DM2;BOSS DM-2;renomme
+menu-24;604;0x001488CA;Adriatic Delay;BOSS DM2 mod;BOSS DM-2 (Adrian mod);renomme
+menu-24;928;0x001488FA;Adriatic Swell;Adriatic Swell;;sans_correspondance
+menu-24;618;0x0014892A;Elephant Man;EHX DX MemoryMan;EHX Deluxe Memory Man;renomme
+menu-24;1328;0x0014895A;Multi Pass;Multi Pass;;sans_correspondance
+menu-24;1834;0x0014898A;Heliosphere;Heliosphere;;sans_correspondance
+menu-24;1775;0x001489BA;Poly Sustain;Poly Sustain;;sans_correspondance
+menu-24;1783;0x001489EA;Glitch Delay;Glitch Delay;;sans_correspondance
+menu-24;1741;0x00148A1A;Euclidean Delay;Euclidean Delay;;sans_correspondance
+menu-24;1873;0x00148A4A;ADT;ADT;;sans_correspondance
+menu-24;1844;0x00148A7A;Crisscross;Crisscross;;sans_correspondance
+menu-24;1909;0x00148AAA;Tesselator;Tesselator;;sans_correspondance
+menu-24;1928;0x00148ADA;Ratchet;Ratchet;;sans_correspondance
+menu-25;2693;0x00148B0A;Simple Delay;Simple Delay;;sans_correspondance
+menu-25;2692;0x00148B3A;Mod/Chorus Echo;Mod/Chorus Echo;;sans_correspondance
+menu-25;2720;0x00148B6A;Dual Delay;Dual Delay;;sans_correspondance
+menu-25;2690;0x00148B9A;Multitap 4;Multitap 4;;sans_correspondance
+menu-25;2509;0x00148BCA;Multitap 6;Multitap 6;;sans_correspondance
+menu-25;2352;0x00148BFA;Ping Pong;Ping Pong;;sans_correspondance
+menu-25;2660;0x00148C2A;Sweep Echo;Sweep Echo;;sans_correspondance
+menu-25;2577;0x00148C5A;Ducked Delay;TC Elec 2290;TC Electronic 2290;renomme
+menu-25;2719;0x00148C8A;Reverse Delay;Reverse Delay;;sans_correspondance
+menu-25;2765;0x00148CBA;Vintage Digital;Vintage Digital;;sans_correspondance
+menu-25;2768;0x00148CEA;Vintage Swell;Vintage Swell;;sans_correspondance
+menu-25;2766;0x00148D1A;Pitch Echo;Pitch Echo;;sans_correspondance
+menu-25;2502;0x00148D4A;Transistor Tape;Maestro Echo EP3;Maestro Echoplex EP-3;renomme
+menu-25;2812;0x00148D7A;Cosmos Echo;Roland SpaceEcho;Roland RE-201 Space Echo;renomme
+menu-25;2663;0x00148DAA;Harmony Delay;Harmony Delay;;sans_correspondance
+menu-25;2696;0x00148DDA;Bucket Brigade;BOSS DM2;BOSS DM-2;renomme
+menu-25;2694;0x00148E0A;Adriatic Delay;BOSS DM2 mod;BOSS DM-2 (Adrian mod);renomme
+menu-25;2769;0x00148E3A;Adriatic Swell;Adriatic Swell;;sans_correspondance
+menu-25;2697;0x00148E6A;Elephant Man;EHX DX MemoryMan;EHX Deluxe Memory Man;renomme
+menu-25;2987;0x00148E9A;Multi Pass;Multi Pass;;sans_correspondance
+menu-25;3060;0x00148ECA;Heliosphere;Heliosphere;;sans_correspondance
+menu-25;3056;0x00148EFA;Glitch Delay;Glitch Delay;;sans_correspondance
+menu-25;3054;0x00148F2A;Euclidean Delay;Euclidean Delay;;sans_correspondance
+menu-25;3068;0x00148F5A;ADT;ADT;;sans_correspondance
+menu-25;3061;0x00148F8A;Crisscross;Crisscross;;sans_correspondance
+menu-25;3078;0x00148FBA;Tesselator;Tesselator;;sans_correspondance
+menu-25;3082;0x00148FEA;Ratchet;Ratchet;;sans_correspondance
+menu-26;2870;0x0014838A;Ping Pong;Ping Pong;;sans_correspondance
+menu-26;2901;0x001483BA;Dynamic;TC Elec 2290;TC Electronic 2290;renomme
+menu-26;2907;0x001483EA;Stereo;Stereo;;sans_correspondance
+menu-26;2903;0x0014841A;Digital;Digital;;sans_correspondance
+menu-26;2905;0x0014844A;Dig w/Mod;Dig w/Mod;;sans_correspondance
+menu-26;1301;0x0014847A;Reverse;Reverse;;sans_correspondance
+menu-26;2897;0x001484AA;Lo Res;Lo Res;;sans_correspondance
+menu-26;2868;0x001484DA;Tube Echo;Maestro Echo EP1;Maestro Echoplex EP-1;renomme
+menu-26;2866;0x0014850A;Tape Echo;Maestro Echo EP3;Maestro Echoplex EP-3;renomme
+menu-26;2865;0x0014853A;Sweep Echo;Sweep Echo;;sans_correspondance
+menu-26;2862;0x0014856A;Echo Platter;Binson EchoRec;Binson EchoRec;renomme
+menu-26;2921;0x0014859A;Analog Echo;BOSS DM2;BOSS DM-2;renomme
+menu-26;2923;0x001485CA;Analog w/Mod;EHX DX MemoryMan;EHX Deluxe Memory Man;renomme
+menu-26;2916;0x001485FA;Auto-Volume Echo;Auto-Volume Echo;;sans_correspondance
+menu-26;2871;0x0014862A;Multi-Head;Roland SpaceEcho;Roland RE-101 Space Echo;renomme
+menu-26;1826;0x0014865A;Bubble Echo;Bubble Echo;;sans_correspondance
+menu-26;1987;0x0014868A;Phaze Eko;Phaze Eko;;sans_correspondance
+menu-28;1754;0x0014E0DE;Dynamic Hall;Dynamic Hall;;sans_correspondance
+menu-28;1989;0x0014E10E;Dynamic Plate;Dynamic Plate;;sans_correspondance
+menu-28;2000;0x0014E13E;Dynamic Room;Dynamic Room;;sans_correspondance
+menu-28;2134;0x0014E16E;Dynamic Ambience;Dynamic Ambience;;sans_correspondance
+menu-28;2199;0x0014E19E;Dynamic Bloom;Dynamic Bloom;;sans_correspondance
+menu-28;2006;0x0014E1CE;Shimmer;Shimmer;;sans_correspondance
+menu-28;1731;0x0014E1FE;Hot Springs;Hot Springs;;sans_correspondance
+menu-28;2285;0x0014E22E;Nonlinear;Nonlinear;;sans_correspondance
+menu-28;1318;0x0014E25E;Glitz;Glitz;;sans_correspondance
+menu-28;1353;0x0014E28E;Ganymede;Ganymede;;sans_correspondance
+menu-28;1334;0x0014E2BE;Searchlights;Searchlights;;sans_correspondance
+menu-28;1338;0x0014E2EE;Plateaux;Plateaux;;sans_correspondance
+menu-28;1351;0x0014E31E;Double Tank;Double Tank;;sans_correspondance
+menu-29;3053;0x0014E34E;Dynamic Hall;Dynamic Hall;;sans_correspondance
+menu-29;3080;0x0014E37E;Dynamic Plate;Dynamic Plate;;sans_correspondance
+menu-29;3085;0x0014E3AE;Dynamic Room;Dynamic Room;;sans_correspondance
+menu-29;3134;0x0014E3DE;Dynamic Ambience;Dynamic Ambience;;sans_correspondance
+menu-29;3157;0x0014E40E;Dynamic Bloom;Dynamic Bloom;;sans_correspondance
+menu-29;3081;0x0014E43E;Shimmer;Shimmer;;sans_correspondance
+menu-29;3055;0x0014E46E;Hot Springs;Hot Springs;;sans_correspondance
+menu-29;3136;0x0014E49E;Nonlinear;Nonlinear;;sans_correspondance
+menu-29;2986;0x0014E4CE;Glitz;Glitz;;sans_correspondance
+menu-29;2994;0x0014E4FE;Ganymede;Ganymede;;sans_correspondance
+menu-29;2985;0x0014E52E;Searchlights;Searchlights;;sans_correspondance
+menu-29;2988;0x0014E55E;Plateaux;Plateaux;;sans_correspondance
+menu-29;2989;0x0014E58E;Double Tank;Double Tank;;sans_correspondance
+menu-30;2341;0x0014DE9E;Plate;Plate;;sans_correspondance
+menu-30;2343;0x0014DECE;Room;Room;;sans_correspondance
+menu-30;2495;0x0014DEFE;Chamber;Chamber;;sans_correspondance
+menu-30;2337;0x0014DF2E;Hall;Hall;;sans_correspondance
+menu-30;2497;0x0014DF5E;Echo;Echo;;sans_correspondance
+menu-30;2498;0x0014DF8E;Tile;Tile;;sans_correspondance
+menu-30;2335;0x0014DFBE;Cave;Cave;;sans_correspondance
+menu-30;2501;0x0014DFEE;Ducking;Ducking;;sans_correspondance
+menu-30;2339;0x0014E01E;Octo;Octo;;sans_correspondance
+menu-30;2333;0x0014E04E;'63 Spring;'63 Spring;;sans_correspondance
+menu-30;2709;0x0014E07E;Spring;Spring;;sans_correspondance
+menu-30;2345;0x0014E0AE;Particle Verb;Particle Verb;;sans_correspondance
+menu-32;446;0x0014C60E;Pitch Wham;Digitech Whammy;Digitech Whammy;renomme
+menu-32;359;0x0014C63E;Twin Harmony;Eventd TwinH3000;Twin Harmony Event H3000;renomme
+menu-32;853;0x0014C66E;Simple Pitch;Simple Pitch;;sans_correspondance
+menu-32;767;0x0014C69E;Dual Pitch;Dual Pitch;;sans_correspondance
+menu-32;2172;0x0014C6CE;Boctaver;BOSS OC2 Octaver;BOSS OC-2 Octaver;renomme
+menu-32;1567;0x0014C6FE;Poly Pitch;Poly Pitch;;sans_correspondance
+menu-32;1546;0x0014C72E;Poly Wham;Poly Wham;;sans_correspondance
+menu-32;1613;0x0014C75E;Poly Capo;Poly Capo;;sans_correspondance
+menu-32;1792;0x0014C78E;12-String;12-String;;sans_correspondance
+menu-32;1028;0x0014C7BE;3 Note Generator;3 Note Generator;;sans_correspondance
+menu-32;1095;0x0014C7EE;4 OSC Generator;4 OSC Generator;;sans_correspondance
+menu-33;2583;0x0014C81E;Pitch Wham;Digitech Whammy;Digitech Whammy;renomme
+menu-33;2580;0x0014C84E;Twin Harmony;Eventd TwinH3000;Twin Harmony Event H3000;renomme
+menu-33;2757;0x0014C87E;Simple Pitch;Simple Pitch;;sans_correspondance
+menu-33;2752;0x0014C8AE;Dual Pitch;Dual Pitch;;sans_correspondance
+menu-33;3135;0x0014C8DE;Boctaver;BOSS OC2 Octaver;BOSS OC-2 Octaver;renomme
+menu-33;2370;0x0014C90E;3 OSC Synth;3 OSC Synth;;sans_correspondance
+menu-33;2797;0x0014C93E;3 Note Generator;3 Note Generator;;sans_correspondance
+menu-33;2772;0x0014C96E;4 OSC Generator;4 OSC Generator;;sans_correspondance
+menu-34;1263;0x0014C2DE;Bass Octaver;EBS OctaBass;EBS OctaBass;renomme
+menu-34;1182;0x0014C30E;Smart Harmony;Evntd SmartH3000;Smart Harmony Event H3000;renomme
+menu-34;1235;0x0014C33E;Octi Synth;Octi Synth;;sans_correspondance
+menu-34;1222;0x0014C36E;Synth O Matic;Synth O Matic;;sans_correspondance
+menu-34;1239;0x0014C39E;Attack Synth;Korg GuitarSynth;Korg X911 Guitar Synth;renomme
+menu-34;1217;0x0014C3CE;Synth String;Roland Gtr Synth;Roland GR700 Guitar Synth;renomme
+menu-34;1237;0x0014C3FE;Growler;Growler;;sans_correspondance
+menu-34;1973;0x0014C42E;Buzz Wave;Buzz Wave;;sans_correspondance
+menu-34;1971;0x0014C45E;Rez Synth;Rez Synth;;sans_correspondance
+menu-34;1939;0x0014C48E;Seismik Synth;Seismik Synth;;sans_correspondance
+menu-34;1937;0x0014C4BE;Analog Synth;Analog Synth;;sans_correspondance
+menu-34;1935;0x0014C4EE;Synth Lead;Synth Lead;;sans_correspondance
+menu-34;1933;0x0014C51E;String Theory;String Theory;;sans_correspondance
+menu-34;1930;0x0014C54E;Synth FX;Synth FX;;sans_correspondance
+menu-34;1941;0x0014C57E;Saturn 5 RingMod;Saturn 5 RingMod;;sans_correspondance
+menu-34;1953;0x0014C5AE;Synth Harmony;Synth Harmony;;sans_correspondance
+menu-34;1943;0x0014C5DE;Double Bass;Double Bass;;sans_correspondance
+menu-36;458;0x0014B0DE;Mutant Filter;MuTron III;Musitronics Mu-Tron III;renomme
+menu-36;476;0x0014B10E;Mystery Filter;Korg A3;Korg A3;renomme
+menu-36;789;0x0014B13E;Autofilter;Autofilter;;sans_correspondance
+menu-36;1385;0x0014B16E;Asheville Pattrn;MF105M MuRF;Moogerfooger MF-105M MuRF;renomme
+menu-37;2584;0x0014B19E;Mutant Filter;MuTron III;Musitronics Mu-Tron III;renomme
+menu-37;2585;0x0014B1CE;Mystery Filter;Korg A3;Korg A3;renomme
+menu-37;2751;0x0014B1FE;Autofilter;Autofilter;;sans_correspondance
+menu-37;3002;0x0014B22E;Asheville Pattrn;MF105M MuRF;Moogerfooger MF-105M MuRF;renomme
+menu-38;1209;0x0014AECE;Voice Box;Voice Box;;sans_correspondance
+menu-38;1191;0x0014AEFE;V Tron;Leg MuTron III;Legacy Mu-Tron III;renomme
+menu-38;2856;0x0014AF2E;Q Filter;Q Filter;;sans_correspondance
+menu-38;2846;0x0014AF5E;Seeker;Z Vex Seek Wah;Z Vex Seek Wah;renomme
+menu-38;2858;0x0014AF8E;Obi Wah;Oberheim vContrl;Oberheim V-Control Filter;renomme
+menu-38;2832;0x0014AFBE;Tron Up;Leg MuTron3 Up;Legacy Mu-Tron III (up);renomme
+menu-38;2834;0x0014AFEE;Tron Down;Leg MuTron3 Down;Legacy Mu-Tron III (down);renomme
+menu-38;2836;0x0014B01E;Throbber;Electrix Fltr F;Electrix Filter Factory;renomme
+menu-38;2844;0x0014B04E;Slow Filter;Slow Filter;;sans_correspondance
+menu-38;2841;0x0014B07E;Spin Cycle;Anderton AntiWah;Anderton's Wah/Anti-Wah;renomme
+menu-38;2860;0x0014B0AE;Comet Trails;Comet Trails;;sans_correspondance
+menu-40;356;0x0014E8BE;UK Wah 846;Vox V846;Vox V846;renomme
+menu-40;353;0x0014E8EE;Teardrop 310;CryBaby Fslm310;Dunlop Cry Baby Fasel;renomme
+menu-40;724;0x0014E91E;Fassel;CryBaby Super;Dunlop Cry Baby Super;renomme
+menu-40;730;0x0014E94E;Weeper;Arbiter Cry Baby;Arbiter Cry Baby;renomme
+menu-40;718;0x0014E97E;Chrome;Vox V847;Vox V847;renomme
+menu-40;710;0x0014E9AE;Chrome Custom;Modded Vox V847;Modded Vox V847;renomme
+menu-40;726;0x0014E9DE;Throaty;RMC Real McCoy 1;RMC Real McCoy 1;renomme
+menu-40;728;0x0014EA0E;Vetta Wah;Vetta Wah;;sans_correspondance
+menu-40;720;0x0014EA3E;Colorful;Colorsnd WahFuzz;Colorsound Wah-fuzz;renomme
+menu-40;722;0x0014EA6E;Conductor;Maestro Bmrg;Maestro Boomerang;renomme
+menu-40;2307;0x0014EA9E;Teardrop Bass Q;Dunlop 105Q BWah;Dunlop 105Q Bass Wah;renomme
+menu-41;2579;0x0014EACE;UK Wah 846;Vox V846;Vox V846;renomme
+menu-41;2578;0x0014EAFE;Teardrop 310;CryBaby Fslm310;Dunlop Cry Baby Fasel;renomme
+menu-41;2715;0x0014EB2E;Fassel;CryBaby Super;Dunlop Cry Baby Super;renomme
+menu-41;2718;0x0014EB5E;Weeper;Arbiter Cry Baby;Arbiter Cry Baby;renomme
+menu-41;2712;0x0014EB8E;Chrome;Vox V847;Vox V847;renomme
+menu-41;2711;0x0014EBBE;Chrome Custom;Modded Vox V847;Modded Vox V847;renomme
+menu-41;2716;0x0014EBEE;Throaty;RMC Real McCoy 1;RMC Real McCoy 1;renomme
+menu-41;2717;0x0014EC1E;Vetta Wah;Vetta Wah;;sans_correspondance
+menu-41;2713;0x0014EC4E;Colorful;Colorsnd WahFuzz;Colorsound Wah-fuzz;renomme
+menu-41;2714;0x0014EC7E;Conductor;Maestro Bmrg;Maestro Boomerang;renomme
+menu-41;3160;0x0014ECAE;Teardrop Bass Q;Dunlop 105Q BWah;Dunlop 105Q Bass Wah;renomme
+menu-44;3303;0x0014514A;WhoWatt 100;Hiwatt DR103;Hiwatt DR-103 Brill;renomme
+menu-44;3356;0x0014517A;Soup Pro;Supro S6616;Supro S6616;renomme
+menu-44;3353;0x001451AA;Stone Age 185;Gibson EH185;Gibson EH-185;renomme
+menu-44;3650;0x001451DA;Voltage Queen;Electro King;Victoria Electro King;renomme
+menu-44;3339;0x0014520A;Tweed Blues Nrm;Fnd Bassman Nrm;Fender Bassman (Nrm);renomme
+menu-44;3337;0x0014523A;Tweed Blues Brt;Fnd Bassman Brt;Fender Bassman (Brt);renomme
+menu-44;3755;0x0014526A;Fullerton Nrm;Fnd Tweed DX Nrm;Fender Tweed Deluxe (Nrm);renomme
+menu-44;3751;0x0014529A;Fullerton Brt;Fnd Tweed DX Brt;Fender Tweed Deluxe (Brt);renomme
+menu-44;3753;0x001452CA;Fullerton Jump;Fnd Tweed DX Jmp;Fender Tweed Deluxe (Jmp);renomme
+menu-44;3746;0x001452FA;GrammaticoLG Nrm;Gr LaGrange Nrm;Grammatico LaGrange (Nrm);renomme
+menu-44;3734;0x0014532A;GrammaticoLG Brt;Gr LaGrange Brt;Grammatico LaGrange (Brt);renomme
+menu-44;3744;0x0014535A;GrammaticoLG Jmp;Gr LaGrange Jmp;Grammatico LaGrange (Jmp);renomme
+menu-44;3322;0x0014538A;US Small Tweed;Fnd Champ;Fender Champ;renomme
+menu-44;3764;0x001453BA;US Princess;Fnd Prince Rev;Fender Princeton Reverb;renomme
+menu-44;3875;0x001453EA;US Super Nrm;Fnd SuperRev Nrm;Fender Super Reverb (Nrm);renomme
+menu-44;3878;0x0014541A;US Super Vib;Fnd SuperRev Vib;Fender Super Reverb (Vib);renomme
+menu-44;3334;0x0014544A;US Deluxe Nrm;Fnd DX Rev Nrm;Fender Deluxe Rev (Nrm);renomme
+menu-44;3331;0x0014547A;US Deluxe Vib;Fnd DX Rev Vib;Fender Deluxe Rev (Vib);renomme
+menu-44;3328;0x001454AA;US Double Nrm;Fnd Twin Rev Nrm;Fender Twin Reverb (Nrm);renomme
+menu-44;3325;0x001454DA;US Double Vib;Fnd Twin Rev Vib;Fender Twin Reverb (Vib);renomme
+menu-44;3387;0x0014550A;Mail Order Twin;Silvertone 1484;Silvertone 1484;renomme
+menu-44;3422;0x0014553A;Divided Duo;Div13 JRT 9/15;Div13 JRT 9/15;renomme
+menu-44;3403;0x0014556A;Interstate Zed;Dr Z Route 66;Dr Z Route 66;renomme
+menu-44;3647;0x0014559A;Derailed Ingrid;Trainwreck Xpres;Trainwreck Express;renomme
+menu-44;3833;0x001455CA;Grammatico GSG;G GSG100;Grammatico GSG100;renomme
+menu-44;3400;0x001455FA;Jazz Rivet 120;Roland JC120;Roland JC-120 Jazz Chorus;renomme
+menu-44;3419;0x0014562A;Essex A15;Vox AC15;Vox AC-15;renomme
+menu-44;3415;0x0014565A;Essex A30;Vox AC30 TP;Vox AC-30 with top boost;renomme
+menu-44;3488;0x0014568A;A30 Fawn Nrm;Vox AC30 Fwn Nrm;Vox AC-30 Fawn (Nrm);renomme
+menu-44;3486;0x001456BA;A30 Fawn Brt;Vox AC30 Fwn Brt;Vox AC-30 Fawn (Brt);renomme
+menu-44;3492;0x001456EA;Matchstick Ch1;Matchlss DC30 C1;Matchless DC30 (Ch 1);renomme
+menu-44;3495;0x0014571A;Matchstick Ch2;Matchlss DC30 C2;Matchless DC30 (Ch 2);renomme
+menu-44;3499;0x0014574A;Matchstick Jump;Matchlss DC30Jmp;Matchless DC30 (jumped);renomme
+menu-44;3382;0x0014577A;Mandarin 80;Orange OR80;Orange OR80;renomme
+menu-44;3773;0x001457AA;Mandarin Rocker;Orange RV 100MK3;Orange Rockerverb 100 MK3;renomme
+menu-44;3780;0x001457DA;Moo)))n Nrm;Sunn Model T Nrm;Sunn Model T (Nrm);renomme
+menu-44;3784;0x0014580A;Moo)))n Brt;Sunn Model T Brt;Sunn Model T (Bright);renomme
+menu-44;3782;0x0014583A;Moo)))n Jump;Sunn Model T Jmp;Sunn Model T (Jmp);renomme
+menu-44;3472;0x0014586A;Brit J45 Nrm;Mrshll JTM45 Nrm;Marshall JTM-45 (Nrm);renomme
+menu-44;3470;0x0014589A;Brit J45 Brt;Mrshll JTM45 Brt;Marshall JTM-45 (Brt);renomme
+menu-44;3668;0x001458CA;Brit Trem Nrm;Mrshll JTM50 Nrm;Marshall JTM-50 (Nrm);renomme
+menu-44;3664;0x001458FA;Brit Trem Brt;Mrshll JTM50 Brt;Marshall JTM-50 (Brt);renomme
+menu-44;3666;0x0014592A;Brit Trem Jump;Mrshll JTM50 Jmp;Marshall JTM-50 (jumped);renomme
+menu-44;3459;0x0014595A;Brit Plexi Nrm;Mrshll SL100 Nrm;Marshall SLead 100 (Nrm);renomme
+menu-44;3449;0x0014598A;Brit Plexi Brt;Mrshll SL100 Brt;Marshall SLead 100 (Brt);renomme
+menu-44;3451;0x001459BA;Brit Plexi Jump;Mrshll SL100 Jmp;Marshall SLead 100 (Jmp);renomme
+menu-44;3466;0x001459EA;Brit P75 Nrm;Park 75 Nrm;Park 75 (Nrm);renomme
+menu-44;3464;0x00145A1A;Brit P75 Brt;Park 75 Brt;Park 75 (Brt);renomme
+menu-44;3867;0x00145A4A;Brit 2203;Mrshll JCM8 2203;Marshall JCM800 Stck 2203;renomme
+menu-44;3476;0x00145A7A;Brit 2204;Mrshll JCM800;Marshall JCM-800;renomme
+menu-44;3697;0x00145AAA;Placater Clean;Frdman BE100 CL;Friedman BE-100 (Clean);renomme
+menu-44;3678;0x00145ADA;Placater Dirty;Frdman BE100 OD;Friedman BE-100 (BE/HBE);renomme
+menu-44;3655;0x00145B0A;Cartographer;Cartographer;Ben Adrian Cartographer;identique
+menu-44;3881;0x00145B3A;German Xtra Blue;Bogner Ecsta Blu;Bogner Ecstasy EL34 Blue;renomme
+menu-44;3904;0x00145B6A;German Xtra Red;Bogner Ecsta Red;Bogner Ecstasy EL34 Red;renomme
+menu-44;3409;0x00145B9A;German Mahadeva;Bogner Shiva;Bogner Shiva;renomme
+menu-44;3406;0x00145BCA;German Ubersonic;Bogner Uberschll;Bogner Uberschall;renomme
+menu-44;3700;0x00145BFA;Cali Texas Ch 1;MBgie LoneStr CL;MESABoogie LoneStar (Cle);renomme
+menu-44;3691;0x00145C2A;Cali Texas Ch 2;MBgie LoneStr DR;MESABoogie LoneStar (Drv);renomme
+menu-44;3506;0x00145C5A;Cali IV Rhythm 1;MBgie Mark IV C1;MESABoogie Mark IV (Ch 1);renomme
+menu-44;3509;0x00145C8A;Cali IV Rhythm 2;MBgie Mark IV C2;MESABoogie Mark IV (Ch 2);renomme
+menu-44;3513;0x00145CBA;Cali IV Lead;MBgie Mark IV LD;MESABoogie Mark IV (Lead);renomme
+menu-44;3432;0x00145CEA;Cali Rectifire;MBgie Dual Rect;MESABoogie Dual Rectifier;renomme
+menu-44;3543;0x00145D1A;Archetype Clean;PRS Archon CL;PRS Archon (Clean);renomme
+menu-44;3540;0x00145D4A;Archetype Lead;PRS Archon LD;PRS Archon (Lead);renomme
+menu-44;3479;0x00145D7A;ANGL Meteor;ENGL Firebll 100;ENGL Fireball 100;renomme
+menu-44;3362;0x00145DAA;Solo Lead Clean;Sold SLO100 CL;Soldano SLO-100 (Clean);renomme
+menu-44;3364;0x00145DDA;Solo Lead Crunch;Sold SLO100 CR;Soldano SLO-100 (Crunch);renomme
+menu-44;3359;0x00145E0A;Solo Lead OD;Sold SLO100 OD;Soldano SLO-100 (OD);renomme
+menu-44;3913;0x00145E3A;EV Panama Blue;EVH 5150III Blu;EVH 5150III 100 6L6 Blue;renomme
+menu-44;3908;0x00145E6A;EV Panama Red;EVH 5150III Red;EVH 5150III 100 6L6 Red;renomme
+menu-44;3378;0x00145E9A;PV Panama;Peavey 5150;Peavey 5150;renomme
+menu-44;3823;0x00145ECA;PV Vitriol Clean;Peavey Invect CL;Peavey Invective (Clean);renomme
+menu-44;3797;0x00145EFA;PV VitriolCrunch;Peavey Invect CR;Peavey Invective (Crunch);renomme
+menu-44;3789;0x00145F2A;PV Vitriol Lead;Peavey Invect LD;Peavey Invective (Lead);renomme
+menu-44;3761;0x00145F5A;Revv Gen Purple;Revv Gen 120 pur;Revv Generator 120 (purp);renomme
+menu-44;3729;0x00145F8A;Revv Gen Red;Revv Gen 120 red;Revv Generator 120 (red);renomme
+menu-44;3770;0x00145FBA;Das Benzin Mega;Diezel VH4 Mega;Mega channel Diezel VH4;renomme
+menu-44;3767;0x00145FEA;Das Benzin Lead;Diezel VH4 Lead;Lead channel Diezel VH4;renomme
+menu-44;3805;0x0014601A;Line 6 Clarity;Line 6 Clarity;;sans_correspondance
+menu-44;3811;0x0014604A;Line6 Aristocrat;Line6 Aristocrat;;sans_correspondance
+menu-44;3809;0x0014607A;Line 6 Carillon;Line 6 Carillon;;sans_correspondance
+menu-44;3801;0x001460AA;Line 6 Voltage;Line 6 Voltage;;sans_correspondance
+menu-44;3807;0x001460DA;Line 6 Kinetic;Line 6 Kinetic;;sans_correspondance
+menu-44;3813;0x0014610A;Line 6 Oblivion;Line 6 Oblivion;;sans_correspondance
+menu-44;3779;0x0014613A;Line 6 Ventoux;Line 6 Ventoux;;sans_correspondance
+menu-44;3827;0x0014616A;Line 6 Elmsley;Line 6 Elmsley;;sans_correspondance
+menu-44;3393;0x0014619A;Line 6 Elektrik;Line 6 Elektrik;;sans_correspondance
+menu-44;3396;0x001461CA;Line 6 Doom;Line 6 Doom;;sans_correspondance
+menu-44;3390;0x001461FA;Line 6 Epic;Line 6 Epic;;sans_correspondance
+menu-44;3523;0x0014622A;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+menu-44;3533;0x0014625A;Line 6 Fatality;Line 6 Fatality;;sans_correspondance
+menu-44;3537;0x0014628A;Line 6 Litigator;Line 6 Litigator;;sans_correspondance
+menu-44;3572;0x001462BA;Line 6 Badonk;Line 6 Badonk;;sans_correspondance
+menu-45;3343;0x00144E1A;Ampeg B-15NF;Ampeg B15NF Pflx;Ampeg B-15NF Portaflex;renomme
+menu-45;3374;0x00144E4A;Ampeg SVT Nrm;Ampeg SVT Nrm;Ampeg SVT (Nrm);identique
+menu-45;3369;0x00144E7A;Ampeg SVT Brt;Ampeg SVT Brt;Ampeg SVT (Brt);identique
+menu-45;3703;0x00144EAA;Ampeg SVT-4 PRO;Ampeg SVT4 PRO;Ampeg SVT-4 PRO;renomme
+menu-45;3860;0x00144EDA;US Dripman Nrm;Fnd Bassman Slvr;Fender Bassman Silverface;renomme
+menu-45;3554;0x00144F0A;Woody Blue;Acoustic 360;Acoustic 360;renomme
+menu-45;3832;0x00144F3A;Agua Sledge;Aguilar Tone Ham;Aguilar Tone Hammer;renomme
+menu-45;3673;0x00144F6A;Agua 51;Aguilar DB51;Aguilar DB51;renomme
+menu-45;3865;0x00144F9A;Mandarin Bass200;Orange AD200;Orange AD200 Mk3 Bass Amp;renomme
+menu-45;3435;0x00144FCA;Cali Bass;MBgie M9 Carbine;MESABoogie M9 Carbine;renomme
+menu-45;3443;0x00144FFA;Cali 400 Ch1;MBgie Bss400+ C1;MESABoogie Bass400+ (Ch1);renomme
+menu-45;3445;0x0014502A;Cali 400 Ch2;MBgie Bss400+ C2;MESABoogie Bass400+ (Ch2);renomme
+menu-45;3412;0x0014505A;G Cougar 800;Gallien GK 800RB;Gallien-Krueger GK 800RB;renomme
+menu-45;3548;0x0014508A;Del Sol 300;Sunn Colise 300;Sunn Coliseum 300;renomme
+menu-45;3644;0x001450BA;Busy One Ch1;Pearce BC1 C1;Pearce BC-1 preamp (Ch 1);renomme
+menu-45;3641;0x001450EA;Busy One Ch2;Pearce BC1 C2;Pearce BC-1 preamp (Ch 2);renomme
+menu-45;3576;0x0014511A;Busy One Jump;Pearce BC1 Jmp;Pearce BC-1 preamp (Jmp);renomme
+menu-46;3303;0x00142ADA;WhoWatt 100;Hiwatt DR103;Hiwatt DR-103 Brill;renomme
+menu-46;3356;0x00142B0A;Soup Pro;Supro S6616;Supro S6616;renomme
+menu-46;3353;0x00142B3A;Stone Age 185;Gibson EH185;Gibson EH-185;renomme
+menu-46;3650;0x00142B6A;Voltage Queen;Electro King;Victoria Electro King;renomme
+menu-46;3339;0x00142B9A;Tweed Blues Nrm;Fnd Bassman Nrm;Fender Bassman (Nrm);renomme
+menu-46;3337;0x00142BCA;Tweed Blues Brt;Fnd Bassman Brt;Fender Bassman (Brt);renomme
+menu-46;3755;0x00142BFA;Fullerton Nrm;Fnd Tweed DX Nrm;Fender Tweed Deluxe (Nrm);renomme
+menu-46;3751;0x00142C2A;Fullerton Brt;Fnd Tweed DX Brt;Fender Tweed Deluxe (Brt);renomme
+menu-46;3753;0x00142C5A;Fullerton Jump;Fnd Tweed DX Jmp;Fender Tweed Deluxe (Jmp);renomme
+menu-46;3746;0x00142C8A;GrammaticoLG Nrm;Gr LaGrange Nrm;Grammatico LaGrange (Nrm);renomme
+menu-46;3734;0x00142CBA;GrammaticoLG Brt;Gr LaGrange Brt;Grammatico LaGrange (Brt);renomme
+menu-46;3744;0x00142CEA;GrammaticoLG Jmp;Gr LaGrange Jmp;Grammatico LaGrange (Jmp);renomme
+menu-46;3322;0x00142D1A;US Small Tweed;Fnd Champ;Fender Champ;renomme
+menu-46;3764;0x00142D4A;US Princess;Fnd Prince Rev;Fender Princeton Reverb;renomme
+menu-46;3875;0x00142D7A;US Super Nrm;Fnd SuperRev Nrm;Fender Super Reverb (Nrm);renomme
+menu-46;3878;0x00142DAA;US Super Vib;Fnd SuperRev Vib;Fender Super Reverb (Vib);renomme
+menu-46;3334;0x00142DDA;US Deluxe Nrm;Fnd DX Rev Nrm;Fender Deluxe Rev (Nrm);renomme
+menu-46;3331;0x00142E0A;US Deluxe Vib;Fnd DX Rev Vib;Fender Deluxe Rev (Vib);renomme
+menu-46;3328;0x00142E3A;US Double Nrm;Fnd Twin Rev Nrm;Fender Twin Reverb (Nrm);renomme
+menu-46;3325;0x00142E6A;US Double Vib;Fnd Twin Rev Vib;Fender Twin Reverb (Vib);renomme
+menu-46;3387;0x00142E9A;Mail Order Twin;Silvertone 1484;Silvertone 1484;renomme
+menu-46;3422;0x00142ECA;Divided Duo;Div13 JRT 9/15;Div13 JRT 9/15;renomme
+menu-46;3403;0x00142EFA;Interstate Zed;Dr Z Route 66;Dr Z Route 66;renomme
+menu-46;3647;0x00142F2A;Derailed Ingrid;Trainwreck Xpres;Trainwreck Express;renomme
+menu-46;3833;0x00142F5A;Grammatico GSG;G GSG100;Grammatico GSG100;renomme
+menu-46;3400;0x00142F8A;Jazz Rivet 120;Roland JC120;Roland JC-120 Jazz Chorus;renomme
+menu-46;3419;0x00142FBA;Essex A15;Vox AC15;Vox AC-15;renomme
+menu-46;3415;0x00142FEA;Essex A30;Vox AC30 TP;Vox AC-30 with top boost;renomme
+menu-46;3488;0x0014301A;A30 Fawn Nrm;Vox AC30 Fwn Nrm;Vox AC-30 Fawn (Nrm);renomme
+menu-46;3486;0x0014304A;A30 Fawn Brt;Vox AC30 Fwn Brt;Vox AC-30 Fawn (Brt);renomme
+menu-46;3492;0x0014307A;Matchstick Ch1;Matchlss DC30 C1;Matchless DC30 (Ch 1);renomme
+menu-46;3495;0x001430AA;Matchstick Ch2;Matchlss DC30 C2;Matchless DC30 (Ch 2);renomme
+menu-46;3499;0x001430DA;Matchstick Jump;Matchlss DC30Jmp;Matchless DC30 (jumped);renomme
+menu-46;3382;0x0014310A;Mandarin 80;Orange OR80;Orange OR80;renomme
+menu-46;3773;0x0014313A;Mandarin Rocker;Orange RV 100MK3;Orange Rockerverb 100 MK3;renomme
+menu-46;3780;0x0014316A;Moo)))n Nrm;Sunn Model T Nrm;Sunn Model T (Nrm);renomme
+menu-46;3784;0x0014319A;Moo)))n Brt;Sunn Model T Brt;Sunn Model T (Bright);renomme
+menu-46;3782;0x001431CA;Moo)))n Jump;Sunn Model T Jmp;Sunn Model T (Jmp);renomme
+menu-46;3472;0x001431FA;Brit J45 Nrm;Mrshll JTM45 Nrm;Marshall JTM-45 (Nrm);renomme
+menu-46;3470;0x0014322A;Brit J45 Brt;Mrshll JTM45 Brt;Marshall JTM-45 (Brt);renomme
+menu-46;3668;0x0014325A;Brit Trem Nrm;Mrshll JTM50 Nrm;Marshall JTM-50 (Nrm);renomme
+menu-46;3664;0x0014328A;Brit Trem Brt;Mrshll JTM50 Brt;Marshall JTM-50 (Brt);renomme
+menu-46;3666;0x001432BA;Brit Trem Jump;Mrshll JTM50 Jmp;Marshall JTM-50 (jumped);renomme
+menu-46;3459;0x001432EA;Brit Plexi Nrm;Mrshll SL100 Nrm;Marshall SLead 100 (Nrm);renomme
+menu-46;3449;0x0014331A;Brit Plexi Brt;Mrshll SL100 Brt;Marshall SLead 100 (Brt);renomme
+menu-46;3451;0x0014334A;Brit Plexi Jump;Mrshll SL100 Jmp;Marshall SLead 100 (Jmp);renomme
+menu-46;3466;0x0014337A;Brit P75 Nrm;Park 75 Nrm;Park 75 (Nrm);renomme
+menu-46;3464;0x001433AA;Brit P75 Brt;Park 75 Brt;Park 75 (Brt);renomme
+menu-46;3867;0x001433DA;Brit 2203;Mrshll JCM8 2203;Marshall JCM800 Stck 2203;renomme
+menu-46;3476;0x0014340A;Brit 2204;Mrshll JCM800;Marshall JCM-800;renomme
+menu-46;3697;0x0014343A;Placater Clean;Frdman BE100 CL;Friedman BE-100 (Clean);renomme
+menu-46;3678;0x0014346A;Placater Dirty;Frdman BE100 OD;Friedman BE-100 (BE/HBE);renomme
+menu-46;3655;0x0014349A;Cartographer;Cartographer;Ben Adrian Cartographer;identique
+menu-46;3881;0x001434CA;German Xtra Blue;Bogner Ecsta Blu;Bogner Ecstasy EL34 Blue;renomme
+menu-46;3904;0x001434FA;German Xtra Red;Bogner Ecsta Red;Bogner Ecstasy EL34 Red;renomme
+menu-46;3409;0x0014352A;German Mahadeva;Bogner Shiva;Bogner Shiva;renomme
+menu-46;3406;0x0014355A;German Ubersonic;Bogner Uberschll;Bogner Uberschall;renomme
+menu-46;3700;0x0014358A;Cali Texas Ch 1;MBgie LoneStr CL;MESABoogie LoneStar (Cle);renomme
+menu-46;3691;0x001435BA;Cali Texas Ch 2;MBgie LoneStr DR;MESABoogie LoneStar (Drv);renomme
+menu-46;3506;0x001435EA;Cali IV Rhythm 1;MBgie Mark IV C1;MESABoogie Mark IV (Ch 1);renomme
+menu-46;3509;0x0014361A;Cali IV Rhythm 2;MBgie Mark IV C2;MESABoogie Mark IV (Ch 2);renomme
+menu-46;3513;0x0014364A;Cali IV Lead;MBgie Mark IV LD;MESABoogie Mark IV (Lead);renomme
+menu-46;3432;0x0014367A;Cali Rectifire;MBgie Dual Rect;MESABoogie Dual Rectifier;renomme
+menu-46;3543;0x001436AA;Archetype Clean;PRS Archon CL;PRS Archon (Clean);renomme
+menu-46;3540;0x001436DA;Archetype Lead;PRS Archon LD;PRS Archon (Lead);renomme
+menu-46;3479;0x0014370A;ANGL Meteor;ENGL Firebll 100;ENGL Fireball 100;renomme
+menu-46;3362;0x0014373A;Solo Lead Clean;Sold SLO100 CL;Soldano SLO-100 (Clean);renomme
+menu-46;3364;0x0014376A;Solo Lead Crunch;Sold SLO100 CR;Soldano SLO-100 (Crunch);renomme
+menu-46;3359;0x0014379A;Solo Lead OD;Sold SLO100 OD;Soldano SLO-100 (OD);renomme
+menu-46;3913;0x001437CA;EV Panama Blue;EVH 5150III Blu;EVH 5150III 100 6L6 Blue;renomme
+menu-46;3908;0x001437FA;EV Panama Red;EVH 5150III Red;EVH 5150III 100 6L6 Red;renomme
+menu-46;3378;0x0014382A;PV Panama;Peavey 5150;Peavey 5150;renomme
+menu-46;3823;0x0014385A;PV Vitriol Clean;Peavey Invect CL;Peavey Invective (Clean);renomme
+menu-46;3797;0x0014388A;PV VitriolCrunch;Peavey Invect CR;Peavey Invective (Crunch);renomme
+menu-46;3789;0x001438BA;PV Vitriol Lead;Peavey Invect LD;Peavey Invective (Lead);renomme
+menu-46;3761;0x001438EA;Revv Gen Purple;Revv Gen 120 pur;Revv Generator 120 (purp);renomme
+menu-46;3729;0x0014391A;Revv Gen Red;Revv Gen 120 red;Revv Generator 120 (red);renomme
+menu-46;3770;0x0014394A;Das Benzin Mega;Diezel VH4 Mega;Mega channel Diezel VH4;renomme
+menu-46;3767;0x0014397A;Das Benzin Lead;Diezel VH4 Lead;Lead channel Diezel VH4;renomme
+menu-46;3805;0x001439AA;Line 6 Clarity;Line 6 Clarity;;sans_correspondance
+menu-46;3811;0x001439DA;Line6 Aristocrat;Line6 Aristocrat;;sans_correspondance
+menu-46;3809;0x00143A0A;Line 6 Carillon;Line 6 Carillon;;sans_correspondance
+menu-46;3801;0x00143A3A;Line 6 Voltage;Line 6 Voltage;;sans_correspondance
+menu-46;3807;0x00143A6A;Line 6 Kinetic;Line 6 Kinetic;;sans_correspondance
+menu-46;3813;0x00143A9A;Line 6 Oblivion;Line 6 Oblivion;;sans_correspondance
+menu-46;3779;0x00143ACA;Line 6 Ventoux;Line 6 Ventoux;;sans_correspondance
+menu-46;3827;0x00143AFA;Line 6 Elmsley;Line 6 Elmsley;;sans_correspondance
+menu-46;3393;0x00143B2A;Line 6 Elektrik;Line 6 Elektrik;;sans_correspondance
+menu-46;3396;0x00143B5A;Line 6 Doom;Line 6 Doom;;sans_correspondance
+menu-46;3390;0x00143B8A;Line 6 Epic;Line 6 Epic;;sans_correspondance
+menu-46;3523;0x00143BBA;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+menu-46;3533;0x00143BEA;Line 6 Fatality;Line 6 Fatality;;sans_correspondance
+menu-46;3537;0x00143C1A;Line 6 Litigator;Line 6 Litigator;;sans_correspondance
+menu-46;3572;0x00143C4A;Line 6 Badonk;Line 6 Badonk;;sans_correspondance
+menu-47;3343;0x001427AA;Ampeg B-15NF;Ampeg B15NF Pflx;Ampeg B-15NF Portaflex;renomme
+menu-47;3374;0x001427DA;Ampeg SVT Nrm;Ampeg SVT Nrm;Ampeg SVT (Nrm);identique
+menu-47;3369;0x0014280A;Ampeg SVT Brt;Ampeg SVT Brt;Ampeg SVT (Brt);identique
+menu-47;3703;0x0014283A;Ampeg SVT-4 PRO;Ampeg SVT4 PRO;Ampeg SVT-4 PRO;renomme
+menu-47;3860;0x0014286A;US Dripman Nrm;Fnd Bassman Slvr;Fender Bassman Silverface;renomme
+menu-47;3554;0x0014289A;Woody Blue;Acoustic 360;Acoustic 360;renomme
+menu-47;3832;0x001428CA;Agua Sledge;Aguilar Tone Ham;Aguilar Tone Hammer;renomme
+menu-47;3673;0x001428FA;Agua 51;Aguilar DB51;Aguilar DB51;renomme
+menu-47;3865;0x0014292A;Mandarin Bass200;Orange AD200;Orange AD200 Mk3 Bass Amp;renomme
+menu-47;3435;0x0014295A;Cali Bass;MBgie M9 Carbine;MESABoogie M9 Carbine;renomme
+menu-47;3443;0x0014298A;Cali 400 Ch1;MBgie Bss400+ C1;MESABoogie Bass400+ (Ch1);renomme
+menu-47;3445;0x001429BA;Cali 400 Ch2;MBgie Bss400+ C2;MESABoogie Bass400+ (Ch2);renomme
+menu-47;3412;0x001429EA;G Cougar 800;Gallien GK 800RB;Gallien-Krueger GK 800RB;renomme
+menu-47;3548;0x00142A1A;Del Sol 300;Sunn Colise 300;Sunn Coliseum 300;renomme
+menu-47;3644;0x00142A4A;Busy One Ch1;Pearce BC1 C1;Pearce BC-1 preamp (Ch 1);renomme
+menu-47;3641;0x00142A7A;Busy One Ch2;Pearce BC1 C2;Pearce BC-1 preamp (Ch 2);renomme
+menu-47;3576;0x00142AAA;Busy One Jump;Pearce BC1 Jmp;Pearce BC-1 preamp (Jmp);renomme
+menu-48;3303;0x00143C7A;WhoWatt 100;Hiwatt DR103;Hiwatt DR-103 Brill;renomme
+menu-48;3356;0x00143CAA;Soup Pro;Supro S6616;Supro S6616;renomme
+menu-48;3353;0x00143CDA;Stone Age 185;Gibson EH185;Gibson EH-185;renomme
+menu-48;3650;0x00143D0A;Voltage Queen;Electro King;Victoria Electro King;renomme
+menu-48;3339;0x00143D3A;Tweed Blues Nrm;Fnd Bassman Nrm;Fender Bassman (Nrm);renomme
+menu-48;3337;0x00143D6A;Tweed Blues Brt;Fnd Bassman Brt;Fender Bassman (Brt);renomme
+menu-48;3755;0x00143D9A;Fullerton Nrm;Fnd Tweed DX Nrm;Fender Tweed Deluxe (Nrm);renomme
+menu-48;3751;0x00143DCA;Fullerton Brt;Fnd Tweed DX Brt;Fender Tweed Deluxe (Brt);renomme
+menu-48;3753;0x00143DFA;Fullerton Jump;Fnd Tweed DX Jmp;Fender Tweed Deluxe (Jmp);renomme
+menu-48;3746;0x00143E2A;GrammaticoLG Nrm;Gr LaGrange Nrm;Grammatico LaGrange (Nrm);renomme
+menu-48;3734;0x00143E5A;GrammaticoLG Brt;Gr LaGrange Brt;Grammatico LaGrange (Brt);renomme
+menu-48;3744;0x00143E8A;GrammaticoLG Jmp;Gr LaGrange Jmp;Grammatico LaGrange (Jmp);renomme
+menu-48;3322;0x00143EBA;US Small Tweed;Fnd Champ;Fender Champ;renomme
+menu-48;3764;0x00143EEA;US Princess;Fnd Prince Rev;Fender Princeton Reverb;renomme
+menu-48;3875;0x00143F1A;US Super Nrm;Fnd SuperRev Nrm;Fender Super Reverb (Nrm);renomme
+menu-48;3878;0x00143F4A;US Super Vib;Fnd SuperRev Vib;Fender Super Reverb (Vib);renomme
+menu-48;3334;0x00143F7A;US Deluxe Nrm;Fnd DX Rev Nrm;Fender Deluxe Rev (Nrm);renomme
+menu-48;3331;0x00143FAA;US Deluxe Vib;Fnd DX Rev Vib;Fender Deluxe Rev (Vib);renomme
+menu-48;3328;0x00143FDA;US Double Nrm;Fnd Twin Rev Nrm;Fender Twin Reverb (Nrm);renomme
+menu-48;3325;0x0014400A;US Double Vib;Fnd Twin Rev Vib;Fender Twin Reverb (Vib);renomme
+menu-48;3387;0x0014403A;Mail Order Twin;Silvertone 1484;Silvertone 1484;renomme
+menu-48;3422;0x0014406A;Divided Duo;Div13 JRT 9/15;Div13 JRT 9/15;renomme
+menu-48;3403;0x0014409A;Interstate Zed;Dr Z Route 66;Dr Z Route 66;renomme
+menu-48;3647;0x001440CA;Derailed Ingrid;Trainwreck Xpres;Trainwreck Express;renomme
+menu-48;3833;0x001440FA;Grammatico GSG;G GSG100;Grammatico GSG100;renomme
+menu-48;3400;0x0014412A;Jazz Rivet 120;Roland JC120;Roland JC-120 Jazz Chorus;renomme
+menu-48;3419;0x0014415A;Essex A15;Vox AC15;Vox AC-15;renomme
+menu-48;3415;0x0014418A;Essex A30;Vox AC30 TP;Vox AC-30 with top boost;renomme
+menu-48;3488;0x001441BA;A30 Fawn Nrm;Vox AC30 Fwn Nrm;Vox AC-30 Fawn (Nrm);renomme
+menu-48;3486;0x001441EA;A30 Fawn Brt;Vox AC30 Fwn Brt;Vox AC-30 Fawn (Brt);renomme
+menu-48;3492;0x0014421A;Matchstick Ch1;Matchlss DC30 C1;Matchless DC30 (Ch 1);renomme
+menu-48;3495;0x0014424A;Matchstick Ch2;Matchlss DC30 C2;Matchless DC30 (Ch 2);renomme
+menu-48;3499;0x0014427A;Matchstick Jump;Matchlss DC30Jmp;Matchless DC30 (jumped);renomme
+menu-48;3382;0x001442AA;Mandarin 80;Orange OR80;Orange OR80;renomme
+menu-48;3773;0x001442DA;Mandarin Rocker;Orange RV 100MK3;Orange Rockerverb 100 MK3;renomme
+menu-48;3780;0x0014430A;Moo)))n Nrm;Sunn Model T Nrm;Sunn Model T (Nrm);renomme
+menu-48;3784;0x0014433A;Moo)))n Brt;Sunn Model T Brt;Sunn Model T (Bright);renomme
+menu-48;3782;0x0014436A;Moo)))n Jump;Sunn Model T Jmp;Sunn Model T (Jmp);renomme
+menu-48;3472;0x0014439A;Brit J45 Nrm;Mrshll JTM45 Nrm;Marshall JTM-45 (Nrm);renomme
+menu-48;3470;0x001443CA;Brit J45 Brt;Mrshll JTM45 Brt;Marshall JTM-45 (Brt);renomme
+menu-48;3668;0x001443FA;Brit Trem Nrm;Mrshll JTM50 Nrm;Marshall JTM-50 (Nrm);renomme
+menu-48;3664;0x0014442A;Brit Trem Brt;Mrshll JTM50 Brt;Marshall JTM-50 (Brt);renomme
+menu-48;3666;0x0014445A;Brit Trem Jump;Mrshll JTM50 Jmp;Marshall JTM-50 (jumped);renomme
+menu-48;3459;0x0014448A;Brit Plexi Nrm;Mrshll SL100 Nrm;Marshall SLead 100 (Nrm);renomme
+menu-48;3449;0x001444BA;Brit Plexi Brt;Mrshll SL100 Brt;Marshall SLead 100 (Brt);renomme
+menu-48;3451;0x001444EA;Brit Plexi Jump;Mrshll SL100 Jmp;Marshall SLead 100 (Jmp);renomme
+menu-48;3466;0x0014451A;Brit P75 Nrm;Park 75 Nrm;Park 75 (Nrm);renomme
+menu-48;3464;0x0014454A;Brit P75 Brt;Park 75 Brt;Park 75 (Brt);renomme
+menu-48;3867;0x0014457A;Brit 2203;Mrshll JCM8 2203;Marshall JCM800 Stck 2203;renomme
+menu-48;3476;0x001445AA;Brit 2204;Mrshll JCM800;Marshall JCM-800;renomme
+menu-48;3697;0x001445DA;Placater Clean;Frdman BE100 CL;Friedman BE-100 (Clean);renomme
+menu-48;3678;0x0014460A;Placater Dirty;Frdman BE100 OD;Friedman BE-100 (BE/HBE);renomme
+menu-48;3655;0x0014463A;Cartographer;Cartographer;Ben Adrian Cartographer;identique
+menu-48;3881;0x0014466A;German Xtra Blue;Bogner Ecsta Blu;Bogner Ecstasy EL34 Blue;renomme
+menu-48;3904;0x0014469A;German Xtra Red;Bogner Ecsta Red;Bogner Ecstasy EL34 Red;renomme
+menu-48;3409;0x001446CA;German Mahadeva;Bogner Shiva;Bogner Shiva;renomme
+menu-48;3406;0x001446FA;German Ubersonic;Bogner Uberschll;Bogner Uberschall;renomme
+menu-48;3700;0x0014472A;Cali Texas Ch 1;MBgie LoneStr CL;MESABoogie LoneStar (Cle);renomme
+menu-48;3691;0x0014475A;Cali Texas Ch 2;MBgie LoneStr DR;MESABoogie LoneStar (Drv);renomme
+menu-48;3506;0x0014478A;Cali IV Rhythm 1;MBgie Mark IV C1;MESABoogie Mark IV (Ch 1);renomme
+menu-48;3509;0x001447BA;Cali IV Rhythm 2;MBgie Mark IV C2;MESABoogie Mark IV (Ch 2);renomme
+menu-48;3513;0x001447EA;Cali IV Lead;MBgie Mark IV LD;MESABoogie Mark IV (Lead);renomme
+menu-48;3432;0x0014481A;Cali Rectifire;MBgie Dual Rect;MESABoogie Dual Rectifier;renomme
+menu-48;3543;0x0014484A;Archetype Clean;PRS Archon CL;PRS Archon (Clean);renomme
+menu-48;3540;0x0014487A;Archetype Lead;PRS Archon LD;PRS Archon (Lead);renomme
+menu-48;3479;0x001448AA;ANGL Meteor;ENGL Firebll 100;ENGL Fireball 100;renomme
+menu-48;3362;0x001448DA;Solo Lead Clean;Sold SLO100 CL;Soldano SLO-100 (Clean);renomme
+menu-48;3364;0x0014490A;Solo Lead Crunch;Sold SLO100 CR;Soldano SLO-100 (Crunch);renomme
+menu-48;3359;0x0014493A;Solo Lead OD;Sold SLO100 OD;Soldano SLO-100 (OD);renomme
+menu-48;3913;0x0014496A;EV Panama Blue;EVH 5150III Blu;EVH 5150III 100 6L6 Blue;renomme
+menu-48;3908;0x0014499A;EV Panama Red;EVH 5150III Red;EVH 5150III 100 6L6 Red;renomme
+menu-48;3378;0x001449CA;PV Panama;Peavey 5150;Peavey 5150;renomme
+menu-48;3823;0x001449FA;PV Vitriol Clean;Peavey Invect CL;Peavey Invective (Clean);renomme
+menu-48;3797;0x00144A2A;PV VitriolCrunch;Peavey Invect CR;Peavey Invective (Crunch);renomme
+menu-48;3789;0x00144A5A;PV Vitriol Lead;Peavey Invect LD;Peavey Invective (Lead);renomme
+menu-48;3761;0x00144A8A;Revv Gen Purple;Revv Gen 120 pur;Revv Generator 120 (purp);renomme
+menu-48;3729;0x00144ABA;Revv Gen Red;Revv Gen 120 red;Revv Generator 120 (red);renomme
+menu-48;3770;0x00144AEA;Das Benzin Mega;Diezel VH4 Mega;Mega channel Diezel VH4;renomme
+menu-48;3767;0x00144B1A;Das Benzin Lead;Diezel VH4 Lead;Lead channel Diezel VH4;renomme
+menu-48;3805;0x00144B4A;Line 6 Clarity;Line 6 Clarity;;sans_correspondance
+menu-48;3811;0x00144B7A;Line6 Aristocrat;Line6 Aristocrat;;sans_correspondance
+menu-48;3809;0x00144BAA;Line 6 Carillon;Line 6 Carillon;;sans_correspondance
+menu-48;3801;0x00144BDA;Line 6 Voltage;Line 6 Voltage;;sans_correspondance
+menu-48;3807;0x00144C0A;Line 6 Kinetic;Line 6 Kinetic;;sans_correspondance
+menu-48;3813;0x00144C3A;Line 6 Oblivion;Line 6 Oblivion;;sans_correspondance
+menu-48;3779;0x00144C6A;Line 6 Ventoux;Line 6 Ventoux;;sans_correspondance
+menu-48;3827;0x00144C9A;Line 6 Elmsley;Line 6 Elmsley;;sans_correspondance
+menu-48;3393;0x00144CCA;Line 6 Elektrik;Line 6 Elektrik;;sans_correspondance
+menu-48;3396;0x00144CFA;Line 6 Doom;Line 6 Doom;;sans_correspondance
+menu-48;3390;0x00144D2A;Line 6 Epic;Line 6 Epic;;sans_correspondance
+menu-48;3523;0x00144D5A;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+menu-48;3533;0x00144D8A;Line 6 Fatality;Line 6 Fatality;;sans_correspondance
+menu-48;3537;0x00144DBA;Line 6 Litigator;Line 6 Litigator;;sans_correspondance
+menu-48;3572;0x00144DEA;Line 6 Badonk;Line 6 Badonk;;sans_correspondance
+menu-49;3343;0x0014247A;Ampeg B-15NF;Ampeg B15NF Pflx;Ampeg B-15NF Portaflex;renomme
+menu-49;3374;0x001424AA;Ampeg SVT Nrm;Ampeg SVT Nrm;Ampeg SVT (Nrm);identique
+menu-49;3369;0x001424DA;Ampeg SVT Brt;Ampeg SVT Brt;Ampeg SVT (Brt);identique
+menu-49;3703;0x0014250A;Ampeg SVT-4 PRO;Ampeg SVT4 PRO;Ampeg SVT-4 PRO;renomme
+menu-49;3860;0x0014253A;US Dripman Nrm;Fnd Bassman Slvr;Fender Bassman Silverface;renomme
+menu-49;3554;0x0014256A;Woody Blue;Acoustic 360;Acoustic 360;renomme
+menu-49;3832;0x0014259A;Agua Sledge;Aguilar Tone Ham;Aguilar Tone Hammer;renomme
+menu-49;3673;0x001425CA;Agua 51;Aguilar DB51;Aguilar DB51;renomme
+menu-49;3865;0x001425FA;Mandarin Bass200;Orange AD200;Orange AD200 Mk3 Bass Amp;renomme
+menu-49;3435;0x0014262A;Cali Bass;MBgie M9 Carbine;MESABoogie M9 Carbine;renomme
+menu-49;3443;0x0014265A;Cali 400 Ch1;MBgie Bss400+ C1;MESABoogie Bass400+ (Ch1);renomme
+menu-49;3445;0x0014268A;Cali 400 Ch2;MBgie Bss400+ C2;MESABoogie Bass400+ (Ch2);renomme
+menu-49;3412;0x001426BA;G Cougar 800;Gallien GK 800RB;Gallien-Krueger GK 800RB;renomme
+menu-49;3548;0x001426EA;Del Sol 300;Sunn Colise 300;Sunn Coliseum 300;renomme
+menu-49;3644;0x0014271A;Busy One Ch1;Pearce BC1 C1;Pearce BC-1 preamp (Ch 1);renomme
+menu-49;3641;0x0014274A;Busy One Ch2;Pearce BC1 C2;Pearce BC-1 preamp (Ch 2);renomme
+menu-49;3576;0x0014277A;Busy One Jump;Pearce BC1 Jmp;Pearce BC-1 preamp (Jmp);renomme
+menu-52;3321;0x0014CCCE;WhoWatt 100;Hiwatt DR103;Hiwatt DR-103 Brill;renomme
+menu-52;3358;0x0014CCFE;Soup Pro;Supro S6616;Supro S6616;renomme
+menu-52;3355;0x0014CD2E;Stone Age 185;Gibson EH185;Gibson EH-185;renomme
+menu-52;3654;0x0014CD5E;Voltage Queen;Electro King;Victoria Electro King;renomme
+menu-52;3342;0x0014CD8E;Tweed Blues Nrm;Fnd Bassman Nrm;Fender Bassman (Nrm);renomme
+menu-52;3341;0x0014CDBE;Tweed Blues Brt;Fnd Bassman Brt;Fender Bassman (Brt);renomme
+menu-52;3759;0x0014CDEE;Fullerton Nrm;Fnd Tweed DX Nrm;Fender Tweed Deluxe (Nrm);renomme
+menu-52;3757;0x0014CE1E;Fullerton Brt;Fnd Tweed DX Brt;Fender Tweed Deluxe (Brt);renomme
+menu-52;3758;0x0014CE4E;Fullerton Jump;Fnd Tweed DX Jmp;Fender Tweed Deluxe (Jmp);renomme
+menu-52;3750;0x0014CE7E;GrammaticoLG Nrm;Gr LaGrange Nrm;Grammatico LaGrange (Nrm);renomme
+menu-52;3748;0x0014CEAE;GrammaticoLG Brt;Gr LaGrange Brt;Grammatico LaGrange (Brt);renomme
+menu-52;3749;0x0014CEDE;GrammaticoLG Jmp;Gr LaGrange Jmp;Grammatico LaGrange (Jmp);renomme
+menu-52;3324;0x0014CF0E;US Small Tweed;Fnd Champ;Fender Champ;renomme
+menu-52;3766;0x0014CF3E;US Princess;Fnd Prince Rev;Fender Princeton Reverb;renomme
+menu-52;3877;0x0014CF6E;US Super Nrm;Fnd SuperRev Nrm;Fender Super Reverb (Nrm);renomme
+menu-52;3880;0x0014CF9E;US Super Vib;Fnd SuperRev Vib;Fender Super Reverb (Vib);renomme
+menu-52;3336;0x0014CFCE;US Deluxe Nrm;Fnd DX Rev Nrm;Fender Deluxe Rev (Nrm);renomme
+menu-52;3333;0x0014CFFE;US Deluxe Vib;Fnd DX Rev Vib;Fender Deluxe Rev (Vib);renomme
+menu-52;3330;0x0014D02E;US Double Nrm;Fnd Twin Rev Nrm;Fender Twin Reverb (Nrm);renomme
+menu-52;3327;0x0014D05E;US Double Vib;Fnd Twin Rev Vib;Fender Twin Reverb (Vib);renomme
+menu-52;3389;0x0014D08E;Mail Order Twin;Silvertone 1484;Silvertone 1484;renomme
+menu-52;3427;0x0014D0BE;Divided Duo;Div13 JRT 9/15;Div13 JRT 9/15;renomme
+menu-52;3405;0x0014D0EE;Interstate Zed;Dr Z Route 66;Dr Z Route 66;renomme
+menu-52;3649;0x0014D11E;Derailed Ingrid;Trainwreck Xpres;Trainwreck Express;renomme
+menu-52;3859;0x0014D14E;Grammatico GSG;G GSG100;Grammatico GSG100;renomme
+menu-52;3402;0x0014D17E;Jazz Rivet 120;Roland JC120;Roland JC-120 Jazz Chorus;renomme
+menu-52;3421;0x0014D1AE;Essex A15;Vox AC15;Vox AC-15;renomme
+menu-52;3418;0x0014D1DE;Essex A30;Vox AC30 TP;Vox AC-30 with top boost;renomme
+menu-52;3491;0x0014D20E;A30 Fawn Nrm;Vox AC30 Fwn Nrm;Vox AC-30 Fawn (Nrm);renomme
+menu-52;3490;0x0014D23E;A30 Fawn Brt;Vox AC30 Fwn Brt;Vox AC-30 Fawn (Brt);renomme
+menu-52;3503;0x0014D26E;Matchstick Ch1;Matchlss DC30 C1;Matchless DC30 (Ch 1);renomme
+menu-52;3504;0x0014D29E;Matchstick Ch2;Matchlss DC30 C2;Matchless DC30 (Ch 2);renomme
+menu-52;3505;0x0014D2CE;Matchstick Jump;Matchlss DC30Jmp;Matchless DC30 (jumped);renomme
+menu-52;3386;0x0014D2FE;Mandarin 80;Orange OR80;Orange OR80;renomme
+menu-52;3775;0x0014D32E;Mandarin Rocker;Orange RV 100MK3;Orange Rockerverb 100 MK3;renomme
+menu-52;3786;0x0014D35E;Moo)))n Nrm;Sunn Model T Nrm;Sunn Model T (Nrm);renomme
+menu-52;3788;0x0014D38E;Moo)))n Brt;Sunn Model T Brt;Sunn Model T (Bright);renomme
+menu-52;3787;0x0014D3BE;Moo)))n Jump;Sunn Model T Jmp;Sunn Model T (Jmp);renomme
+menu-52;3475;0x0014D3EE;Brit J45 Nrm;Mrshll JTM45 Nrm;Marshall JTM-45 (Nrm);renomme
+menu-52;3474;0x0014D41E;Brit J45 Brt;Mrshll JTM45 Brt;Marshall JTM-45 (Brt);renomme
+menu-52;3672;0x0014D44E;Brit Trem Nrm;Mrshll JTM50 Nrm;Marshall JTM-50 (Nrm);renomme
+menu-52;3670;0x0014D47E;Brit Trem Brt;Mrshll JTM50 Brt;Marshall JTM-50 (Brt);renomme
+menu-52;3671;0x0014D4AE;Brit Trem Jump;Mrshll JTM50 Jmp;Marshall JTM-50 (jumped);renomme
+menu-52;3463;0x0014D4DE;Brit Plexi Nrm;Mrshll SL100 Nrm;Marshall SLead 100 (Nrm);renomme
+menu-52;3461;0x0014D50E;Brit Plexi Brt;Mrshll SL100 Brt;Marshall SLead 100 (Brt);renomme
+menu-52;3462;0x0014D53E;Brit Plexi Jump;Mrshll SL100 Jmp;Marshall SLead 100 (Jmp);renomme
+menu-52;3469;0x0014D56E;Brit P75 Nrm;Park 75 Nrm;Park 75 (Nrm);renomme
+menu-52;3468;0x0014D59E;Brit P75 Brt;Park 75 Brt;Park 75 (Brt);renomme
+menu-52;3872;0x0014D5CE;Brit 2203;Mrshll JCM8 2203;Marshall JCM800 Stck 2203;renomme
+menu-52;3478;0x0014D5FE;Brit 2204;Mrshll JCM800;Marshall JCM-800;renomme
+menu-52;3699;0x0014D62E;Placater Clean;Frdman BE100 CL;Friedman BE-100 (Clean);renomme
+menu-52;3690;0x0014D65E;Placater Dirty;Frdman BE100 OD;Friedman BE-100 (BE/HBE);renomme
+menu-52;3663;0x0014D68E;Cartographer;Cartographer;Ben Adrian Cartographer;identique
+menu-52;3907;0x0014D6BE;German Xtra Blue;Bogner Ecsta Blu;Bogner Ecstasy EL34 Blue;renomme
+menu-52;3906;0x0014D6EE;German Xtra Red;Bogner Ecsta Red;Bogner Ecstasy EL34 Red;renomme
+menu-52;3411;0x0014D71E;German Mahadeva;Bogner Shiva;Bogner Shiva;renomme
+menu-52;3408;0x0014D74E;German Ubersonic;Bogner Uberschll;Bogner Uberschall;renomme
+menu-52;3702;0x0014D77E;Cali Texas Ch 1;MBgie LoneStr CL;MESABoogie LoneStar (Cle);renomme
+menu-52;3696;0x0014D7AE;Cali Texas Ch 2;MBgie LoneStr DR;MESABoogie LoneStar (Drv);renomme
+menu-52;3511;0x0014D7DE;Cali IV Rhythm 1;MBgie Mark IV C1;MESABoogie Mark IV (Ch 1);renomme
+menu-52;3512;0x0014D80E;Cali IV Rhythm 2;MBgie Mark IV C2;MESABoogie Mark IV (Ch 2);renomme
+menu-52;3522;0x0014D83E;Cali IV Lead;MBgie Mark IV LD;MESABoogie Mark IV (Lead);renomme
+menu-52;3434;0x0014D86E;Cali Rectifire;MBgie Dual Rect;MESABoogie Dual Rectifier;renomme
+menu-52;3547;0x0014D89E;Archetype Clean;PRS Archon CL;PRS Archon (Clean);renomme
+menu-52;3542;0x0014D8CE;Archetype Lead;PRS Archon LD;PRS Archon (Lead);renomme
+menu-52;3485;0x0014D8FE;ANGL Meteor;ENGL Firebll 100;ENGL Fireball 100;renomme
+menu-52;3366;0x0014D92E;Solo Lead Clean;Sold SLO100 CL;Soldano SLO-100 (Clean);renomme
+menu-52;3367;0x0014D95E;Solo Lead Crunch;Sold SLO100 CR;Soldano SLO-100 (Crunch);renomme
+menu-52;3361;0x0014D98E;Solo Lead OD;Sold SLO100 OD;Soldano SLO-100 (OD);renomme
+menu-52;3915;0x0014D9BE;EV Panama Blue;EVH 5150III Blu;EVH 5150III 100 6L6 Blue;renomme
+menu-52;3912;0x0014D9EE;EV Panama Red;EVH 5150III Red;EVH 5150III 100 6L6 Red;renomme
+menu-52;3381;0x0014DA1E;PV Panama;Peavey 5150;Peavey 5150;renomme
+menu-52;3873;0x0014DA4E;PV Vitriol Clean;Peavey Invect CL;Peavey Invective (Clean);renomme
+menu-52;3822;0x0014DA7E;PV VitriolCrunch;Peavey Invect CR;Peavey Invective (Crunch);renomme
+menu-52;3821;0x0014DAAE;PV Vitriol Lead;Peavey Invect LD;Peavey Invective (Lead);renomme
+menu-52;3763;0x0014DADE;Revv Gen Purple;Revv Gen 120 pur;Revv Generator 120 (purp);renomme
+menu-52;3760;0x0014DB0E;Revv Gen Red;Revv Gen 120 red;Revv Generator 120 (red);renomme
+menu-52;3772;0x0014DB3E;Das Benzin Mega;Diezel VH4 Mega;Mega channel Diezel VH4;renomme
+menu-52;3769;0x0014DB6E;Das Benzin Lead;Diezel VH4 Lead;Lead channel Diezel VH4;renomme
+menu-52;3819;0x0014DB9E;Line 6 Clarity;Line 6 Clarity;;sans_correspondance
+menu-52;3817;0x0014DBCE;Line6 Aristocrat;Line6 Aristocrat;;sans_correspondance
+menu-52;3818;0x0014DBFE;Line 6 Carillon;Line 6 Carillon;;sans_correspondance
+menu-52;3820;0x0014DC2E;Line 6 Voltage;Line 6 Voltage;;sans_correspondance
+menu-52;3816;0x0014DC5E;Line 6 Kinetic;Line 6 Kinetic;;sans_correspondance
+menu-52;3815;0x0014DC8E;Line 6 Oblivion;Line 6 Oblivion;;sans_correspondance
+menu-52;3776;0x0014DCBE;Line 6 Ventoux;Line 6 Ventoux;;sans_correspondance
+menu-52;3825;0x0014DCEE;Line 6 Elmsley;Line 6 Elmsley;;sans_correspondance
+menu-52;3395;0x0014DD1E;Line 6 Elektrik;Line 6 Elektrik;;sans_correspondance
+menu-52;3399;0x0014DD4E;Line 6 Doom;Line 6 Doom;;sans_correspondance
+menu-52;3392;0x0014DD7E;Line 6 Epic;Line 6 Epic;;sans_correspondance
+menu-52;3536;0x0014DDAE;Line 6 2204 Mod;Line 6 2204 Mod;;sans_correspondance
+menu-52;3535;0x0014DDDE;Line 6 Fatality;Line 6 Fatality;;sans_correspondance
+menu-52;3539;0x0014DE0E;Line 6 Litigator;Line 6 Litigator;;sans_correspondance
+menu-52;3574;0x0014DE3E;Line 6 Badonk;Line 6 Badonk;;sans_correspondance
+menu-53;3352;0x0014C99E;Ampeg B-15NF;Ampeg B15NF Pflx;Ampeg B-15NF Portaflex;renomme
+menu-53;3377;0x0014C9CE;Ampeg SVT Nrm;Ampeg SVT Nrm;Ampeg SVT (Nrm);identique
+menu-53;3376;0x0014C9FE;Ampeg SVT Brt;Ampeg SVT Brt;Ampeg SVT (Brt);identique
+menu-53;3728;0x0014CA2E;Ampeg SVT-4 PRO;Ampeg SVT4 PRO;Ampeg SVT-4 PRO;renomme
+menu-53;3864;0x0014CA5E;US Dripman Nrm;Fnd Bassman Slvr;Fender Bassman Silverface;renomme
+menu-53;3571;0x0014CA8E;Woody Blue;Acoustic 360;Acoustic 360;renomme
+menu-53;3830;0x0014CABE;Agua Sledge;Aguilar Tone Ham;Aguilar Tone Hammer;renomme
+menu-53;3677;0x0014CAEE;Agua 51;Aguilar DB51;Aguilar DB51;renomme
+menu-53;3874;0x0014CB1E;Mandarin Bass200;Orange AD200;Orange AD200 Mk3 Bass Amp;renomme
+menu-53;3442;0x0014CB4E;Cali Bass;MBgie M9 Carbine;MESABoogie M9 Carbine;renomme
+menu-53;3447;0x0014CB7E;Cali 400 Ch1;MBgie Bss400+ C1;MESABoogie Bass400+ (Ch1);renomme
+menu-53;3448;0x0014CBAE;Cali 400 Ch2;MBgie Bss400+ C2;MESABoogie Bass400+ (Ch2);renomme
+menu-53;3414;0x0014CBDE;G Cougar 800;Gallien GK 800RB;Gallien-Krueger GK 800RB;renomme
+menu-53;3551;0x0014CC0E;Del Sol 300;Sunn Colise 300;Sunn Coliseum 300;renomme
+menu-53;3646;0x0014CC3E;Busy One Ch1;Pearce BC1 C1;Pearce BC-1 preamp (Ch 1);renomme
+menu-53;3643;0x0014CC6E;Busy One Ch2;Pearce BC1 C2;Pearce BC-1 preamp (Ch 2);renomme
+menu-53;3640;0x0014CC9E;Busy One Jump;Pearce BC1 Jmp;Pearce BC-1 preamp (Jmp);renomme
+menu-54;3290;0x0014DE6E;Studio Tube Pre;Requisite Y7;Requisite Y7 mic preamp;renomme
+menu-56;2270;0x0014733A;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+menu-56;2294;0x0014736A;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+menu-56;2158;0x0014739A;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+menu-56;2278;0x001473CA;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+menu-56;2101;0x001473FA;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+menu-56;2129;0x0014742A;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+menu-56;2195;0x0014745A;1x12 Open Cast;1x12 OpBck EVM;1x12 Open Back EVM12L;renomme
+menu-56;2193;0x0014748A;1x12 Open Cream;1x12 OpBck G12;1x12 Open Back G12M-65;renomme
+menu-56;2169;0x001474BA;1x12 Cali EXT;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme
+menu-56;2302;0x001474EA;1x12 Cali IV;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme
+menu-56;2184;0x0014751A;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+menu-56;2123;0x0014754A;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+menu-56;2182;0x0014757A;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+menu-56;2191;0x001475AA;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+menu-56;2189;0x001475DA;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+menu-56;2126;0x0014760A;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+menu-56;2268;0x0014763A;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+menu-56;2099;0x0014766A;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+menu-56;2104;0x0014769A;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+menu-56;2115;0x001476CA;2x12 Mandarin30;2x12 Orange V30;2x12 Orange PPC212 V30;renomme
+menu-56;2131;0x001476FA;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+menu-56;2314;0x0014772A;4x10 US Super;Fnd Super Reverb;Fender Super Reverb;renomme
+menu-56;2305;0x0014775A;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+menu-56;2186;0x0014778A;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme+collision
+menu-56;2143;0x001477BA;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+menu-56;2272;0x001477EA;4x12 Greenback30;4x12 Mrshll G12;4x12 Marshall G12H-30;renomme+collision
+menu-56;2106;0x0014781A;4x12 1960A T75;4x12 Mrshll 1960;4x12 Marshall 1960A T75;renomme
+menu-56;2119;0x0014784A;4x12 Blackback30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme
+menu-56;2111;0x0014787A;4x12 Brit V30;4x12 Mrshall V30;4x12 Marshall 1960AV V30;renomme
+menu-56;2109;0x001478AA;4x12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+menu-56;2048;0x001478DA;4x12 Mandarin EM;4x12 Orange;4x12 Orange Eminence;renomme
+menu-56;2113;0x0014790A;4x12 MOO)))N T75;4x12 Sunn w/G75T;4x12 Sunn Cab w/G75T;renomme
+menu-56;2319;0x0014793A;4x12 Cartog Guv;Cartographer Guv;Cartographer (Guv);renomme
+menu-56;2321;0x0014796A;4x12 Cartog C90;Cartographer C90;Cartographer (C90);renomme
+menu-56;2096;0x0014799A;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+menu-56;2121;0x001479CA;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+menu-56;2117;0x001479FA;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+menu-56;2317;0x00147A2A;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+menu-56;2180;0x00147A5A;1x12 Epicenter;1x12 Epifa Ulite;1x12 Epifani Ultralight;renomme
+menu-56;2163;0x00147A8A;1x15 Ampeg B-15;1x15 Ampeg B15;1x15 Ampeg B-15;renomme
+menu-56;2160;0x00147ABA;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+menu-56;2299;0x00147AEA;2x15 US Dripman;2x15 Fnd BssD130;2x15 Fender Bassman D130;renomme
+menu-56;2166;0x00147B1A;4x10 Garden;4x10 Eden D410;4x10 Eden D410XLT;renomme
+menu-56;2178;0x00147B4A;4x10 Ampeg Pro;4x10 Ampeg PR410;4x10 Ampeg PR-410HLF;renomme
+menu-56;2296;0x00147B7A;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+menu-56;2145;0x00147BAA;8x10 SVT AV;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme
+menu-57;3275;0x00146A9A;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+menu-57;3280;0x00146ACA;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+menu-57;3249;0x00146AFA;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+menu-57;3276;0x00146B2A;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+menu-57;3245;0x00146B5A;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+menu-57;3243;0x00146B8A;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+menu-57;3272;0x00146BBA;1x12 Open Cast;1x12 OpBck EVM;1x12 Open Back EVM12L;renomme
+menu-57;3271;0x00146BEA;1x12 Open Cream;1x12 OpBck G12;1x12 Open Back G12M-65;renomme
+menu-57;3263;0x00146C1A;1x12 Cali EXT;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme
+menu-57;3277;0x00146C4A;1x12 Cali IV;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme
+menu-57;3268;0x00146C7A;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+menu-57;3244;0x00146CAA;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+menu-57;3264;0x00146CDA;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+menu-57;3269;0x00146D0A;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+menu-57;3270;0x00146D3A;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+menu-57;3252;0x00146D6A;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+menu-57;3273;0x00146D9A;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+menu-57;3258;0x00146DCA;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+menu-57;3260;0x00146DFA;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+menu-57;3262;0x00146E2A;2x12 Mandarin30;2x12 Orange V30;2x12 Orange PPC212 V30;renomme
+menu-57;3257;0x00146E5A;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+menu-57;3282;0x00146E8A;4x10 US Super;Fnd Super Reverb;Fender Super Reverb;renomme
+menu-57;3281;0x00146EBA;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+menu-57;3266;0x00146EEA;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme+collision
+menu-57;3256;0x00146F1A;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+menu-57;3274;0x00146F4A;4x12 Greenback30;4x12 Mrshll G12;4x12 Marshall G12H-30;renomme+collision
+menu-57;3251;0x00146F7A;4x12 1960A T75;4x12 Mrshll 1960;4x12 Marshall 1960A T75;renomme
+menu-57;3247;0x00146FAA;4x12 Blackback30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme
+menu-57;3246;0x00146FDA;4x12 Brit V30;4x12 Mrshall V30;4x12 Marshall 1960AV V30;renomme
+menu-57;3250;0x0014700A;4x12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+menu-57;3248;0x0014703A;4x12 Mandarin EM;4x12 Orange;4x12 Orange Eminence;renomme
+menu-57;3253;0x0014706A;4x12 MOO)))N T75;4x12 Sunn w/G75T;4x12 Sunn Cab w/G75T;renomme
+menu-57;3285;0x0014709A;4x12 Cartog Guv;Cartographer Guv;Cartographer (Guv);renomme
+menu-57;3284;0x001470CA;4x12 Cartog C90;Cartographer C90;Cartographer (C90);renomme
+menu-57;3254;0x001470FA;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+menu-57;3261;0x0014712A;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+menu-57;3242;0x0014715A;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+menu-57;3283;0x0014718A;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+menu-57;3265;0x001471BA;1x12 Epicenter;1x12 Epifa Ulite;1x12 Epifani Ultralight;renomme
+menu-57;3241;0x001471EA;1x15 Ampeg B-15;1x15 Ampeg B15;1x15 Ampeg B-15;renomme
+menu-57;3239;0x0014721A;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+menu-57;3278;0x0014724A;2x15 US Dripman;2x15 Fnd BssD130;2x15 Fender Bassman D130;renomme
+menu-57;3259;0x0014727A;4x10 Garden;4x10 Eden D410;4x10 Eden D410XLT;renomme
+menu-57;3267;0x001472AA;4x10 Ampeg Pro;4x10 Ampeg PR410;4x10 Ampeg PR-410HLF;renomme
+menu-57;3279;0x001472DA;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+menu-57;3255;0x0014730A;8x10 SVT AV;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme
+menu-58;3193;0x00147BDA;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+menu-58;3194;0x00147C0A;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+menu-58;3233;0x00147C3A;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+menu-58;3186;0x00147C6A;1x12 Field Coil;1x12 Gibs EH185;1x12 Gibson EH185;renomme
+menu-58;3231;0x00147C9A;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+menu-58;3232;0x00147CCA;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+menu-58;3190;0x00147CFA;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+menu-58;3234;0x00147D2A;1x12 US Princess;1x12 Fnd Pri Blu;1x12 Fender Princeton Blu;renomme
+menu-58;3184;0x00147D5A;1x12 Celest 12H;1x12 Div13 G12;1x12 Div13 JRT 9/15 G12;renomme
+menu-58;3179;0x00147D8A;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+menu-58;3188;0x00147DBA;1x12 Lead 80;1x12 Bogner Shiv;1x12 Bogner Shiva CL80;renomme
+menu-58;3224;0x00147DEA;1x12 Cali IV;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme
+menu-58;3223;0x00147E1A;1x12 Cali EXT;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme
+menu-58;3196;0x00147E4A;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+menu-58;3199;0x00147E7A;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+menu-58;3197;0x00147EAA;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+menu-58;3198;0x00147EDA;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+menu-58;3200;0x00147F0A;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+menu-58;3195;0x00147F3A;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+menu-58;3227;0x00147F6A;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+menu-58;3226;0x00147F9A;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+menu-58;3204;0x00147FCA;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+menu-58;3218;0x00147FFA;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+menu-58;3213;0x0014802A;4x12 Mandarin EM;4x12 Orange;4x12 Orange Eminence;renomme
+menu-58;3212;0x0014805A;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+menu-58;3211;0x0014808A;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme
+menu-58;3207;0x001480BA;4x12 Blackback30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme
+menu-58;3205;0x001480EA;4x12 1960 T75;4x12 Mrshll 1960;4x12 Marshall 1960 AT75;renomme
+menu-58;3217;0x0014811A;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+menu-58;3216;0x0014814A;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+menu-58;3209;0x0014817A;4x12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+menu-58;3219;0x001481AA;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+menu-58;3215;0x001481DA;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+menu-58;3225;0x0014820A;1x12 Del Sol;1x12 Sunn Colis;1x12 Sunn Coliseum;renomme
+menu-58;3191;0x0014823A;1x15 Ampeg B-15;1x15 Ampeg B15;1x15 Ampeg B-15;renomme
+menu-58;3228;0x0014826A;1x18 Del Sol;1x18 Sunn Colis;1x18 Sunn Coliseum;renomme
+menu-58;3229;0x0014829A;1x18 Woody Blue;1x18 Acstic 360;1x18 Acoustic 360;renomme
+menu-58;3201;0x001482CA;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+menu-58;3202;0x001482FA;4x10 Ampeg HLF;4x10 Ampeg SVT;4x10 Ampeg SVT 410HLF;renomme
+menu-58;3220;0x0014832A;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+menu-58;3221;0x0014835A;8x10 Ampeg SVT E;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme
+menu-59;3193;0x001462EA;Soup Pro Ellipse;1x6 Supro S6616;1x6x9 Supro S6616;renomme
+menu-59;3194;0x0014631A;1x8 Small Tweed;1x8 Fnd Champ;1x8 Fender Champ;renomme
+menu-59;3233;0x0014634A;1x10 US Princess;1x10 Fnd Pri Rev;1x10 Fender Princeton Rev;renomme
+menu-59;3186;0x0014637A;1x12 Field Coil;1x12 Gibs EH185;1x12 Gibson EH185;renomme
+menu-59;3231;0x001463AA;1x12 Fullerton;1x12 Fnd Twd DX;1x12 Fender Tweed Deluxe;renomme
+menu-59;3232;0x001463DA;1x12 Grammatico;1x12 G LaGrange;1x12 Grammatico LaGrange;renomme
+menu-59;3190;0x0014640A;1x12 US Deluxe;1x12 Fnd DX Oxf;1x12 Fender Deluxe Oxford;renomme
+menu-59;3234;0x0014643A;1x12 US Princess;1x12 Fnd Pri Blu;1x12 Fender Princeton Blu;renomme
+menu-59;3184;0x0014646A;1x12 Celest 12H;1x12 Div13 G12;1x12 Div13 JRT 9/15 G12;renomme
+menu-59;3179;0x0014649A;1x12 Blue Bell;1x12 Vox AC15 Bl;1x12 Vox AC-15 Blue Aln;renomme
+menu-59;3188;0x001464CA;1x12 Lead 80;1x12 Bogner Shiv;1x12 Bogner Shiva CL80;renomme
+menu-59;3224;0x001464FA;1x12 Cali IV;1x12 MBgie Mk IV;1x12 MESABoogie Mk IV;renomme
+menu-59;3223;0x0014652A;1x12 Cali EXT;1x12 MBgie EVM;1x12 MESABoogie EVM12L;renomme
+menu-59;3196;0x0014655A;2x12 Double C12N;2x12 Fnd Twin;2x12 Fender Twin C12N;renomme
+menu-59;3199;0x0014658A;2x12 Mail C12Q;2x12 Silvertone;2x12 Silvertone 1484;renomme
+menu-59;3197;0x001465BA;2x12 Interstate;2x12 DrZ V30;2x12 Dr Z Z Best V30;renomme
+menu-59;3198;0x001465EA;2x12 Jazz Rivet;2x12 Rlnd JC120;2x12 Roland JC-120;renomme
+menu-59;3200;0x0014661A;2x12 Silver Bell;2x12 AC30TB Silv;2x12 Vox AC-30TB Silver;renomme
+menu-59;3195;0x0014664A;2x12 Blue Bell;2x12 AC30Fwn Blu;2x12 Vox AC-30 Fawn Blue;renomme
+menu-59;3227;0x0014667A;2x12 Match H30;1x12 Match DC30;1x12 Matchless DC-30 G12;renomme
+menu-59;3226;0x001466AA;2x12 Match G25;1x12 Match DC30G;1x12 Match DC-30 Gback 25;renomme
+menu-59;3204;0x001466DA;4x10 Tweed P10R;4x10 Fnd Bassman;4x10 Fender Bassman P10R;renomme
+menu-59;3218;0x0014670A;4x12 WhoWatt 100;4x12 Hiwatt AP;4x12 Hiwatt AP Fane;renomme
+menu-59;3213;0x0014673A;4x12 Mandarin EM;4x12 Orange;4x12 Orange Eminence;renomme
+menu-59;3212;0x0014676A;4x12 Greenback25;4x12 Mrshll Gb25;4x12 Marshall Greenback25;renomme
+menu-59;3211;0x0014679A;4x12 Greenback20;4x12 Mrshll G12;4x12 Marshall G12M-20;renomme
+menu-59;3207;0x001467CA;4x12 Blackback30;4x12 Park 75 H30;4x12 Park 75 G12 H30;renomme
+menu-59;3205;0x001467FA;4x12 1960 T75;4x12 Mrshll 1960;4x12 Marshall 1960 AT75;renomme
+menu-59;3217;0x0014682A;4x12 Uber V30;4x12 Bogner V30;4x12 Bogner Uberkab V30;renomme
+menu-59;3216;0x0014685A;4x12 Uber T75;4x12 Bogner T75;4x12 Bogner Uberkab T75;renomme
+menu-59;3209;0x0014688A;4x12 Cali V30;4x12 MBgie V30;4x12 MESABoogie 4FB V30;renomme
+menu-59;3219;0x001468BA;4x12 XXL V30;4x12 ENGL XXL;4x12 ENGL XXL V30;renomme
+menu-59;3215;0x001468EA;4x12 SoloLead EM;4x12 Sold;4x12 Soldano;renomme
+menu-59;3225;0x0014691A;1x12 Del Sol;1x12 Sunn Colis;1x12 Sunn Coliseum;renomme
+menu-59;3191;0x0014694A;1x15 Ampeg B-15;1x15 Ampeg B15;1x15 Ampeg B-15;renomme
+menu-59;3228;0x0014697A;1x18 Del Sol;1x18 Sunn Colis;1x18 Sunn Coliseum;renomme
+menu-59;3229;0x001469AA;1x18 Woody Blue;1x18 Acstic 360;1x18 Acoustic 360;renomme
+menu-59;3201;0x001469DA;2x15 Brute;2x15 MBgie EV;2x15 MESA/Boogie 2x15 EV;renomme
+menu-59;3202;0x00146A0A;4x10 Ampeg HLF;4x10 Ampeg SVT;4x10 Ampeg SVT 410HLF;renomme
+menu-59;3220;0x00146A3A;6x10 Cali Power;6x10 MBgie Power;6x10 MESABoogie PowerHous;renomme
+menu-59;3221;0x00146A6A;8x10 Ampeg SVT E;8x10 Ampeg SVT;8x10 Ampeg SVT;renomme
+menu-60;700;0x0014B28E;1024-sample IR;1024-sample IR;;sans_correspondance
+menu-60;709;0x0014B2BE;2048-sample IR;2048-sample IR;;sans_correspondance
+menu-61;3094;0x0014B25E;1024-sample IR;1024-sample IR;;sans_correspondance
+menu-64;199;0x0014E76E;Volume Pedal;Volume Pedal;;sans_correspondance
+menu-64;273;0x0014E79E;Gain;Gain;;sans_correspondance
+menu-65;2365;0x0014E7CE;Volume Pedal;Volume Pedal;;sans_correspondance
+menu-65;2494;0x0014E7FE;Gain;Gain;;sans_correspondance
+menu-65;2358;0x0014E82E;Pan;Pan;;sans_correspondance
+menu-65;2799;0x0014E85E;Stereo Width;Stereo Width;;sans_correspondance
+menu-65;3014;0x0014E88E;Stereo Imager;Stereo Imager;;sans_correspondance
+menu-68;235;0x0014E5BE;Send 1;Send 1;;sans_correspondance
+menu-68;244;0x0014E5EE;Send 2;Send 2;;sans_correspondance
+menu-68;250;0x0014E61E;Return 1;Return 1;;sans_correspondance
+menu-68;256;0x0014E64E;Return 2;Return 2;;sans_correspondance
+menu-68;262;0x0014E67E;FX Loop 1;FX Loop 1;;sans_correspondance
+menu-68;265;0x0014E6AE;FX Loop 2;FX Loop 2;;sans_correspondance
+menu-69;2477;0x0014E6DE;Send 1/2;Send 1/2;;sans_correspondance
+menu-69;2483;0x0014E70E;Return 1/2;Return 1/2;;sans_correspondance
+menu-69;2489;0x0014E73E;FX Loop 1/2;FX Loop 1/2;;sans_correspondance
+menu-72;3949;0x0014B2EE;6 Switch Looper;6 Switch Looper;;sans_correspondance
+menu-72;3976;0x0014B31E;1 Switch Looper;1 Switch Looper;;sans_correspondance
+menu-72;3993;0x0014B34E;Shuffling Looper;Shuffling Looper;;sans_correspondance
+menu-73;3973;0x0014B37E;6 Switch Looper;6 Switch Looper;;sans_correspondance
+menu-73;3977;0x0014B3AE;1 Switch Looper;1 Switch Looper;;sans_correspondance
+menu-73;3990;0x0014B3DE;Shuffling Looper;Shuffling Looper;;sans_correspondance
+micro-1;3164;0x000AE524;57 Dynamic;Shure SM57;Shure SM57;renomme
+micro-2;3164;0x0013F658;57 Dynamic;Shure SM57;Shure SM57;renomme
+micro-1;3172;0x000AE538;409 Dynamic;409 Dynamic;;sans_correspondance
+micro-2;3172;0x0013F670;409 Dynamic;409 Dynamic;;sans_correspondance
+micro-1;3173;0x000AE54C;421 Dynamic;Sennhsr MD421;Sennhsr MD421;renomme
+micro-2;3173;0x0013F688;421 Dynamic;Sennhsr MD421;Sennhsr MD421;renomme
+micro-1;3174;0x000AE560;30 Dynamic;Heil Snd PR30;Heil Snd PR30;renomme
+micro-2;3174;0x0013F6A0;30 Dynamic;Heil Snd PR30;Heil Snd PR30;renomme
+micro-1;3175;0x000AE574;20 Dynamic;20 Dynamic;;sans_correspondance
+micro-2;3175;0x0013F6B8;20 Dynamic;20 Dynamic;;sans_correspondance
+micro-1;3165;0x000AE588;121 Ribbon;Royer R-121;Royer R-121;renomme
+micro-2;3165;0x0013F6D0;121 Ribbon;Royer R-121;Royer R-121;renomme
+micro-1;3171;0x000AE59C;160 Ribbon;Beyerdyn M160;Beyerdyn M160;renomme
+micro-2;3171;0x0013F6E8;160 Ribbon;Beyerdyn M160;Beyerdyn M160;renomme
+micro-1;3166;0x000AE5B0;4038 Ribbon;Coles 4038;Coles 4038;renomme
+micro-2;3166;0x0013F700;4038 Ribbon;Coles 4038;Coles 4038;renomme
+micro-1;3167;0x000AE5C4;414 Cond;AKG C414 XLS;AKG C414 XLS;renomme
+micro-2;3167;0x0013F718;414 Cond;AKG C414 XLS;AKG C414 XLS;renomme
+micro-1;3170;0x000AE5D8;84 Cond;84 Cond;;sans_correspondance
+micro-2;3170;0x0013F730;84 Cond;84 Cond;;sans_correspondance
+micro-1;3178;0x000AE5EC;67 Cond;Neumann U67;Neumann U67;renomme
+micro-2;3178;0x0013F748;67 Cond;Neumann U67;Neumann U67;renomme
+micro-1;3163;0x000AE600;87 Cond;87 Cond;;sans_correspondance
+micro-2;3163;0x0013F760;87 Cond;87 Cond;;sans_correspondance
+micro-1;3177;0x000AE614;47 Cond;47 Cond;;sans_correspondance
+micro-2;3177;0x0013F778;47 Cond;47 Cond;;sans_correspondance
+micro-1;3168;0x000AE628;112 Dynamic;AKG D112;AKG D112;renomme
+micro-2;3168;0x0013F790;112 Dynamic;AKG D112;AKG D112;renomme
+micro-1;3169;0x000AE63C;12 Dynamic;12 Dynamic;;sans_correspondance
+micro-2;3169;0x0013F7A8;12 Dynamic;12 Dynamic;;sans_correspondance
+micro-1;3176;0x000AE650;7 Dynamic;Shure SM7;Shure SM7;renomme
+micro-2;3176;0x0013F7C0;7 Dynamic;Shure SM7;Shure SM7;renomme
+micro-moderne;2054;0x0001201C;57 Dynamic;Shure SM57;Shure SM57;renomme
+micro-moderne-court;2069;0x000120CD;57 Dyn;SM57;Shure SM57;renomme
+micro-moderne;2055;0x00012027;421 Dynamic;Sennhsr MD421;Sennhsr MD421;renomme
+micro-moderne-court;2070;0x000120D4;421 Dyn;421-U;Sennhsr MD421;renomme
+micro-moderne;2056;0x00012033;7 Dynamic;Shure SM7;Shure SM7;renomme
+micro-moderne-court;2071;0x000120DC;7 Dyn;SM7;Shure SM7;renomme
+micro-moderne;2057;0x0001203D;906 Dynamic;Sennhsr e906;Sennhsr e906;renomme
+micro-moderne-court;2072;0x000120E2;906 Dyn;e906;Sennhsr e906;renomme
+micro-moderne;2058;0x00012049;30 Dynamic;Heil Snd PR30;Heil Snd PR30;renomme
+micro-moderne-court;2073;0x000120EA;30 Dyn;PR30;Heil Snd PR30;renomme
+micro-moderne;2059;0x00012054;121 Ribbon;Royer R-121;Royer R-121;renomme
+micro-moderne-court;2074;0x000120F1;121 Ribn;R-121;Royer R-121;renomme
+micro-moderne;2060;0x0001205F;160 Ribbon;Beyerdyn M160;Beyerdyn M160;renomme
+micro-moderne-court;2075;0x000120FA;160 Ribn;M160;Beyerdyn M160;renomme
+micro-moderne;2061;0x0001206A;4038 Ribbon;Coles 4038;Coles 4038;renomme
+micro-moderne-court;2076;0x00012103;4038 Ribn;4038;Coles 4038;renomme
+micro-moderne;2062;0x00012076;84 Ribbon;AEA R84;AEA R84;renomme
+micro-moderne-court;2077;0x0001210D;84 Ribn;R84;AEA R84;renomme
+micro-moderne;2063;0x00012080;414 Cond;AKG C414 XLS;AKG C414 XLS;renomme
+micro-moderne-court;2078;0x00012115;414 Cnd;C414 XLS;AKG C414 XLS;renomme
+micro-moderne;2064;0x00012089;47 Cond FET;Neumann U47;Neumann U47;renomme
+micro-moderne-court;2079;0x0001211D;47 Cnd;U47;Neumann U47;renomme
+micro-moderne;2065;0x00012095;67 Cond;Neumann U67;Neumann U67;renomme
+micro-moderne-court;2080;0x00012124;67 Cnd;U67;Neumann U67;renomme
+micro-moderne;2146;0x0001253C;88 Dynamic;Beyerdyn M88;Beyerdyn M88;renomme
+micro-moderne-court;2151;0x00012574;88 Dyn;M88TG;Beyerdyn M88;renomme
+micro-moderne;2147;0x00012547;52 Dynamic;Shure B52A;Shure B52A;renomme
+micro-moderne-court;2152;0x0001257B;52 Dyn;52A;Shure B52A;renomme
+micro-moderne;2148;0x00012552;112 Dynamic;AKG D112;AKG D112;renomme
+micro-moderne-court;2153;0x00012582;112 Dyn;D112;AKG D112;renomme
+micro-moderne;2149;0x0001255E;D6 Dynamic;Audix D6;Audix D6;renomme
+micro-moderne-court;2154;0x0001258A;D6 Dyn;D6;Audix D6;renomme
+micro-moderne;2150;0x00012569;40 Dynamic;Heil Snd PR40;Heil Snd PR40;renomme
+micro-moderne-court;2155;0x00012591;40 Dyn;PR40;Heil Snd PR40;renomme

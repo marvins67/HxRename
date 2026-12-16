@@ -8,10 +8,9 @@ Exclusivement Helix LT, firmware ORIGINAL 3.80.0 :
 Les autres versions et appareils sont refusés pour le patch. Le programme
 ne flashe pas le pédalier. Aucun firmware n'est fourni dans le dépôt.
 
-ATTENTION : outil expérimental, les trois canaries sont validés sur le
-Helix LT réel. La version complète 1.2.1 est validée sur le pédalier ;
-certains noms de microphones dépassaient de leur zone d'affichage.
-La version 1.2.2 raccourcit ces noms et reste à tester sur le matériel. Un firmware
+ATTENTION : la version 1.2.2 et les CSV finaux ont été validés par
+l'utilisateur sur son Helix LT le 16 décembre 2026. Cette validation ne
+constitue pas une garantie pour tous les appareils. Un firmware
 modifié peut empêcher le démarrage et compromettre la garantie. Sauvegardez
 vos presets et IR et conservez le firmware officiel. Vérifiez la procédure
 de récupération auprès de Line 6 avant tout essai. Commencez par le canary,
@@ -110,23 +109,32 @@ verify_hxf.py utilise un parseur et un calcul Fletcher pondéré distincts.
 Avec --stock, il vérifie aussi que seuls les champs autorisés et les sommes
 de contrôle changent.
 
-RÉSULTATS 1.2.2 (contrôles hors matériel)
---------------------------------------
-Catalogue : 295/295 correspondances ; 543 noms courts, 771 menus renommés.
-Micros : 17/17 correspondances ; 20 champs Legacy, 34 champs modernes.
-Total : 1 334 champs Entry 0 + 34 Entry 4 = 1 368 champs.
-Aucune troncature ; 33 alertes de collision (28 courts, 5 menus).
-Les 1 056 libellés de menu ne dépassent pas 16 octets.
-Les noms longs des micros modernes ne dépassent pas 13 caractères.
-Par rapport à la 1.2.1, seuls 6 champs Legacy (3 micros dans 2 tables)
-et 7 libellés modernes changent, ainsi que leurs données de stockage
-et les sommes de contrôle. Les 17 abréviations sont identiques.
-Les 14 autres entrées restent strictement identiques.
-MD5 patch complet : a4d3f976899bcbff44e0d8a06310a1c0
-Le flux zlib peut varier selon sa version ; les données décompressées sont
-la référence. Comparaison indépendante réussie.
-La version 1.2.1 est validée sur le matériel selon les tests de l'utilisateur.
-La version 1.2.2 reste à tester sur Helix LT. Voir docs/AUDIT_1.2.md.
+RÉSULTATS 1.2.2 — version stable de référence
+--------------------------------------------
+Validation matérielle finale : 16 décembre 2026, Helix LT 3.80.0.
+Les effets, amplis, préamplis, enceintes et microphones renommés
+fonctionnent. Les noms courts des modèles corrigent le défaut des listes.
+Les derniers noms de micros raccourcis corrigent les débordements signalés.
+Le firmware de test final a été nommé 1.2.2b ; la version du programme
+reste 1.2.2.
+
+Configuration finale :
+  txt/trad_catalog.csv : a4c3816cc8130a34c70a5b4a0bc6d2d88acedab2
+  txt/trad_controls.csv : b7e29273dfdc560d0817b65519edbe1ce57da7d5
+Les 17 noms de microphones du CSV comptent au plus 11 caractères.
+Les 17 abréviations internes modernes restent celles de modern_mics.py
+en l'absence de troisième colonne. Six micros Legacy sans correspondance
+exacte restent inchangés.
+
+Le précédent audit binaire de la 1.2.2 (CSV antérieurs) comptait
+295/295 correspondances catalogue et 17/17 micros, 1 368 champs modifiés,
+33 alertes de collision et aucune troncature. Le dernier changement du
+catalogue ne touche que la colonne longue de Jet Flanger (inutilisée pour
+l'affichage des modèles depuis 1.2.1). Les nouveaux noms de micros sont
+plus courts. Les anciens MD5 de HXF ne s'appliquent pas au fichier final ;
+aucun nouveau MD5 du HXF final n'a été calculé lors de cette mise à jour
+documentaire. Générer et vérifier localement avec les commandes ci-dessus.
+Voir docs/AUDIT_1.2.md et docs/RELEASE_v1.2.2.md.
 
 RÉFÉRENCES
 ----------
